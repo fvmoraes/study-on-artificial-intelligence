@@ -1,66 +1,6 @@
 {
-  "edition": "2026-12-for-dummies",
+  "edition": "2026-12-expanded",
   "chapters": [
-    [
-      "ESP32 e ambiente Ubuntu",
-      "ESP32 and Ubuntu environment",
-      [
-        [
-          "Entenda a ideia",
-          "Understand the idea",
-          [
-            [
-              "Um pequeno computador no mundo físico",
-              "A small computer in the physical world",
-              "O ESP32 é um microcontrolador: um computador compacto destinado a controlar coisas, como luzes e sensores. Diferentemente de um notebook, costuma executar um único programa principal, chamado firmware. A placa de desenvolvimento inclui componentes que facilitam a alimentação e a comunicação. Ubuntu é o sistema operacional do computador usado para preparar o firmware; Go é uma linguagem de programação e Arduino IDE é uma ferramenta para escrever e enviar programas à placa. Não é necessário conhecer eletrônica para entender o fluxo inicial.",
-              "The ESP32 is a microcontroller: a compact computer designed to control things such as lights and sensors. Unlike a laptop, it typically runs one main program called firmware. A development board includes components that make power and communication easier. Ubuntu is the operating system on the computer used to prepare firmware; Go is a programming language and Arduino IDE is a tool for writing and uploading programs to the board. No electronics background is needed to understand the initial workflow."
-            ],
-            [
-              "A oficina e o manual de instruções",
-              "The workshop and its instruction manual",
-              "Imagine uma oficina que recebe um manual. O notebook escreve o manual; o cabo USB entrega as instruções; o ESP32 executa o trabalho. A flash guarda o manual mesmo sem energia, enquanto a RAM é a bancada temporária. O GPIO é uma porta de entrada ou saída elétrica. A comunicação serial é um canal de mensagens entre a oficina e o computador. Alimentação e comunicação são funções diferentes, embora o mesmo cabo USB possa transportar ambas.",
-              "Imagine a workshop receiving an instruction manual. The laptop writes the manual; the USB cable delivers instructions; the ESP32 performs the work. Flash stores the manual even without power, while RAM is the temporary workbench. A GPIO is an electrical input or output. Serial communication is a message channel between workshop and computer. Power and communication are different functions even when the same USB cable carries both."
-            ],
-            [
-              "!iso",
-              "!iso",
-              "PC | USB | ESP32 | LED",
-              "PC | USB | ESP32 | LED"
-            ]
-          ]
-        ],
-        [
-          "Exemplo e fixação",
-          "Example and reinforcement",
-          [
-            [
-              "Exemplo: uma luz que pisca",
-              "Example: a blinking light",
-              "Imagine conectar a placa com um cabo USB de dados. O computador detecta sua interface serial. Um firmware de demonstração é preparado e gravado; a placa reinicia e alterna o LED integrado. O monitor serial mostra mensagens sobre o estado lógico. Depois de gravado, o programa pode continuar executando mesmo com a IDE fechada, enquanto houver alimentação. Uma luz acesa na placa não prova que o cabo transmite dados.",
-              "Imagine connecting the board with a USB data cable. The computer detects its serial interface. A demonstration firmware is prepared and uploaded; the board restarts and toggles the onboard LED. The serial monitor displays logical-state messages. Once uploaded, the program can continue running even with the IDE closed, as long as power remains. A power light on the board does not prove that the cable transmits data."
-            ],
-            [
-              "Palavras que você vai encontrar",
-              "Words you will encounter",
-              "Firmware: programa executado na placa. Flash: armazenamento persistente. RAM: espaço de trabalho temporário. GPIO: pino de entrada ou saída. UART: comunicação serial. BOOT e EN: botões relacionados ao modo de gravação e reinício, conforme a placa. A lógica do ESP32 clássico usa 3,3 V; não injete 5 V em seus GPIOs. Neste curso, a primeira experiência usa apenas USB e LED integrado, sem instalações elétricas externas.",
-              "Firmware: program executed on the board. Flash: persistent storage. RAM: temporary workspace. GPIO: input or output pin. UART: serial communication. BOOT and EN: buttons related to upload mode and reset, depending on the board. Classic ESP32 logic uses 3.3 V; do not apply 5 V to its GPIOs. The first course experiment uses only USB and the onboard LED, with no external electrical installation."
-            ],
-            [
-              "Perguntas de fixação",
-              "Knowledge check",
-              "1. Quem executa o firmware? 2. A flash perde o conteúdo ao desligar? 3. Por que um cabo de carga pode não servir?",
-              "1. Who executes firmware? 2. Does flash lose its contents at power-off? 3. Why might a charge-only cable be unsuitable?"
-            ],
-            [
-              "Respostas e atividade de fixação",
-              "Answers and reinforcement activity",
-              "1. O ESP32. 2. Não, a flash é persistente. 3. Pode fornecer energia sem transportar dados. Para fixar: desenhe o computador, o cabo, a placa e o LED; indique o sentido das instruções e das mensagens de retorno.",
-              "1. The ESP32. 2. No, flash is persistent. 3. It may supply power without transmitting data. To reinforce: draw the computer, cable, board and LED; indicate the direction of instructions and return messages."
-            ]
-          ]
-        ]
-      ]
-    ],
     [
       "Matemática computacional",
       "Computational mathematics",
@@ -86,6 +26,12 @@
               "!iso",
               "Número | Vetor | Matriz | Tensor",
               "Number | Vector | Matrix | Tensor"
+            ],
+            [
+              "Quando os números ganham significado",
+              "When numbers acquire meaning",
+              "Imagine acompanhar a temperatura, umidade e luminosidade de uma sala durante uma semana. Cada leitura tem unidade e ocupa uma posição na tabela. Um vetor descreve uma observação; uma matriz reúne muitas; um tensor acrescenta eixos quando necessário. Se o treino usa Celsius e a aplicação envia Fahrenheit, os pesos recebem valores incompatíveis com o aprendizado. A representação, portanto, é tão importante quanto o cálculo. Um modelo não conhece automaticamente o significado humano dos números. Os pesos expressam contribuições aprendidas, a perda avalia a previsão e o gradiente indica como ela responde aos ajustes.\nA inteligência artificial reúne métodos para percepção, busca, previsão e decisão. Machine learning aprende a partir de exemplos; deep learning emprega redes em várias camadas. IA generativa produz conteúdo, enquanto um Transformer é uma arquitetura e um LLM é um modelo de linguagem de grande escala. Ao longo do livro veremos como essas ideias se encaixam, desde números isolados até representações de linguagem.",
+              "Imagine tracking temperature, humidity and brightness in a room for a week. Each reading has a unit and a place in a table. A vector describes one observation; a matrix collects many; a tensor adds axes when needed. If training uses Celsius and deployment supplies Fahrenheit, weights encounter values incompatible with what was learned. Representation matters as much as computation. A model does not automatically know the human meaning of numbers. Weights express learned contributions, loss evaluates predictions and gradients indicate how it responds to adjustments.\nArtificial intelligence encompasses methods for perception, search, prediction and decision-making. Machine learning learns from examples; deep learning employs multilayer networks. Generative AI produces content, while a Transformer is an architecture and an LLM is a large-scale language model. Throughout the book we will see how these ideas fit together, from isolated numbers to language representations."
             ]
           ]
         ],
@@ -146,6 +92,12 @@
               "!iso",
               "Exemplos | Ajuste | Previsão",
               "Examples | Fitting | Prediction"
+            ],
+            [
+              "Aprender é mais do que decorar",
+              "Learning is more than memorization",
+              "Uma previsão nasce de uma hipótese sobre o mundo. Estimar consumo a partir de temperatura supõe uma relação útil, mas não demonstra causalidade. Se coletarmos apenas dias quentes, talvez a relação não funcione no inverno. Imagine dois estudantes que acertam uma prova conhecida: um decorou respostas, o outro aprendeu a resolver problemas semelhantes. Uma prova inédita permite distingui-los. Treino, validação e teste cumprem papéis parecidos.\nAlém de regressão, há aprendizado supervisionado de categorias, agrupamento sem rótulos e aprendizado por reforço, em que ações são avaliadas por recompensas. A tarefa determina quais dados e avaliações fazem sentido. Se o objetivo for encontrar grupos de clientes, não precisamos de uma resposta correta por cliente; se for prever o consumo de amanhã, precisamos de observações históricas e de uma avaliação que respeite o tempo. A qualidade do aprendizado depende da escolha dos exemplos tanto quanto da arquitetura.",
+              "A prediction begins with a hypothesis about the world. Estimating consumption from temperature assumes a useful relationship but does not establish causation. If we collect only hot days, that relationship may fail in winter. Imagine two students acing a familiar exam: one memorized answers, the other learned to solve similar problems. An unseen exam distinguishes them. Training, validation and test sets play similar roles.\nBeyond regression, supervised learning can predict categories, clustering finds groups without labels, and reinforcement learning evaluates actions through rewards. The task determines which data and evaluations make sense. Finding customer groups does not require a correct answer for each customer; forecasting tomorrow's consumption needs historical observations and time-aware evaluation. Learning quality depends on example selection as much as architecture."
             ]
           ]
         ],
@@ -206,6 +158,12 @@
               "!iso",
               "Entrada | Classes | Decisão",
               "Input | Classes | Decision"
+            ],
+            [
+              "Uma previsão não é uma autorização",
+              "Prediction is not authorization",
+              "Quando um sistema encontra uma categoria provável, é tentador agir imediatamente. Porém, errar uma fotografia tem consequências diferentes de bloquear uma transação legítima. A previsão é uma estimativa; a decisão considera custos e permissões. Imagine mil equipamentos, dos quais dez têm defeito. Dizer que todos estão normais produz alta acurácia, mas não encontra defeito algum. Precisão pergunta quantos alertas eram corretos; recall pergunta quantas falhas foram encontradas.\nA matriz de confusão revela o que uma única porcentagem esconde. Aumentar um limiar de alerta pode reduzir os alarmes falsos e, ao mesmo tempo, deixar passar falhas reais. Não há limiar universalmente ideal. Em uma previsão de chuva, por exemplo, a mesma probabilidade pode justificar levar um guarda-chuva, mas não cancelar um evento. Escolher métricas e políticas faz parte da definição do problema, não apenas do relatório final.",
+              "When a system finds a likely category, it is tempting to act immediately. Yet misclassifying a photograph differs from blocking a legitimate transaction. Prediction is an estimate; decisions consider costs and permissions. Imagine a thousand devices, ten of which are faulty. Calling all normal yields high accuracy but detects no faults. Precision asks how many alerts were correct; recall asks how many faults were found.\nA confusion matrix reveals what one percentage hides. Raising an alert threshold may reduce false alarms while missing real faults. No threshold is universally ideal. In a rain forecast, for example, the same probability may justify taking an umbrella but not canceling an event. Choosing metrics and policies is part of problem definition, not merely final reporting."
             ]
           ]
         ],
@@ -266,6 +224,12 @@
               "!iso",
               "Entradas | Camada oculta | Saída",
               "Inputs | Hidden layer | Output"
+            ],
+            [
+              "Por dentro de uma rede que aprende",
+              "Inside a learning network",
+              "Uma rede neural lembra uma linha de produção. Uma estação transforma ingredientes, outra combina resultados e a última entrega o prato. Se a qualidade for ruim, precisamos descobrir quais etapas contribuíram. Na rede, as operações são matemáticas e os pesos ajustáveis. A ativação não linear impede que muitas camadas sejam apenas uma transformação linear disfarçada. A retropropagação calcula como mudanças nos parâmetros influenciariam a perda; o otimizador modifica os valores.\nA rede não começa com uma enciclopédia de conhecimentos. O treino altera números para resolver um objetivo. Uma rede treinada para reconhecer gatos não adquire automaticamente a habilidade de traduzir frases. A função de perda define o que se considera um bom resultado, e os dados delimitam o que poderá ser aprendido. Essa distinção explica por que dois modelos com arquitetura igual podem ter comportamentos muito diferentes.",
+              "A neural network resembles a production line. One station transforms ingredients, another combines results and the last serves the meal. If quality is poor, we must identify which stages contributed. In a network, operations are mathematical and weights adjustable. Nonlinear activation prevents many layers from becoming merely a disguised linear transformation. Backpropagation calculates how parameter changes would influence loss; the optimizer modifies values.\nA network does not begin with an encyclopedia of knowledge. Training changes numbers to solve an objective. A network trained to recognize cats does not automatically acquire translation skills. The loss function defines what counts as a good result, and data delimit what can be learned. This distinction explains why two models with identical architecture can behave very differently."
             ]
           ]
         ],
@@ -276,8 +240,8 @@
             [
               "Exemplo: a regra XOR",
               "Example: the XOR rule",
-              "Considere dois botões. Uma luz deve acender quando apenas um deles estiver pressionado, e ficar apagada quando nenhum ou ambos estiverem pressionados. Isso é XOR. Uma única fronteira linear não separa corretamente as quatro combinações. Uma camada oculta com ativação não linear pode criar uma representação que distingue esses casos. No curso Advanced, uma rede pequena aprende essa regra a partir de quatro exemplos.",
-              "Consider two buttons. A light should turn on when only one is pressed, and stay off when neither or both are pressed. This is XOR. A single linear boundary cannot correctly separate all four combinations. A hidden layer with nonlinear activation can create a representation that distinguishes them. In the Advanced course, a small network learns this rule from four examples."
+              "Considere dois botões. Uma luz deve acender quando apenas um deles estiver pressionado, e ficar apagada quando nenhum ou ambos estiverem pressionados. Isso é XOR. Uma única fronteira linear não separa corretamente as quatro combinações. Uma camada oculta com ativação não linear pode criar uma representação que distingue esses casos. Uma rede pequena pode aprender essa regra a partir de quatro exemplos.",
+              "Consider two buttons. A light should turn on when only one is pressed, and stay off when neither or both are pressed. This is XOR. A single linear boundary cannot correctly separate all four combinations. A hidden layer with nonlinear activation can create a representation that distinguishes them. A small network can learn this rule from four examples."
             ],
             [
               "O ciclo de aprendizado",
@@ -326,6 +290,12 @@
               "!iso",
               "Rede profunda | Erro | Otimizador",
               "Deep network | Error | Optimizer"
+            ],
+            [
+              "Por que profundidade exige cuidado",
+              "Why depth requires care",
+              "Mais camadas oferecem novas possibilidades de representação, mas também tornam o treinamento delicado. Imagine uma mensagem passando por uma longa cadeia de pessoas: se cada uma repete apenas uma parte, a informação enfraquece; se exagera, distorce-se. Gradientes também podem diminuir ou crescer através das camadas. Inicialização, normalização e caminhos residuais ajudam a manter o fluxo.\nO otimizador define como usar essa informação. É como ajustar várias partes de uma câmera: foco, exposição e contraste podem exigir intensidades diferentes. Uma configuração ruim pode produzir resultados instáveis mesmo com dados adequados. Nenhum otimizador garante a melhor solução para todo problema. É necessário acompanhar a perda de treino, a avaliação em exemplos inéditos e os custos de memória e tempo. Uma rede maior só vale a pena quando melhora um objetivo relevante.",
+              "More layers offer representational possibilities but also make training delicate. Imagine a message passing through a long chain of people: if each repeats only part, information weakens; if each exaggerates, it distorts. Gradients can likewise shrink or grow through layers. Initialization, normalization and residual paths help maintain flow.\nThe optimizer determines how to use this information. It resembles adjusting several camera settings: focus, exposure and contrast may require different adjustment intensities. Poor settings may produce unstable results even with suitable data. No optimizer guarantees the best solution to every problem. Monitor training loss, evaluation on unseen examples, and memory and time costs. A larger network is worthwhile only when it improves a relevant objective."
             ]
           ]
         ],
@@ -386,6 +356,12 @@
               "!iso",
               "Sinal | Amostras | Filtro",
               "Signal | Samples | Filter"
+            ],
+            [
+              "A realidade que cabe numa janela",
+              "Reality inside a window",
+              "Um sensor registra medições em instantes separados, e a escolha desses instantes determina quais detalhes permanecem. Amostras distantes podem esconder mudanças rápidas ou criar um ritmo aparente enganoso. Uma janela longa reúne mais contexto, mas aumenta a espera; uma curta responde cedo, porém pode perder o padrão.\nDois motores podem ter vibrações com médias semelhantes e ritmos diferentes. Intensidade e frequência respondem a perguntas distintas. Um filtro pode destacar mudanças, suavizar ruído ou reconhecer padrões locais, dependendo dos seus valores. Em imagens, o mesmo princípio examina regiões vizinhas. Em áudio, pequenas janelas permitem acompanhar frequências ao longo do tempo. Processar sinais é construir uma representação útil para a tarefa; uma rede não consegue garantir a recuperação de informação que nunca foi medida.",
+              "A sensor records measurements at separate moments, and their timing determines which details remain. Widely spaced samples may hide rapid changes or create misleading apparent rhythms. A long window gathers more context but increases waiting time; a short one responds early yet may miss the pattern.\nTwo motors can have vibrations with similar means and different rhythms. Intensity and frequency answer different questions. A filter can highlight changes, smooth noise or recognize local patterns, depending on its values. In images, the same principle examines neighboring regions. In audio, short windows track frequencies over time. Signal processing builds a useful representation for the task; a network cannot guarantee recovery of information never measured."
             ]
           ]
         ],
@@ -422,8 +398,8 @@
       ]
     ],
     [
-      "TinyML e reconhecimento de gestos",
-      "TinyML and gesture recognition",
+      "Reconhecimento de gestos e padrões temporais",
+      "Gesture recognition and temporal patterns",
       [
         [
           "Entenda a ideia",
@@ -432,8 +408,8 @@
             [
               "Ensinar um dispositivo a reconhecer movimentos",
               "Teaching a device to recognize motion",
-              "TinyML é a aplicação de modelos pequenos em equipamentos com memória, energia e processamento limitados. Um acelerômetro mede aceleração em eixos; um giroscópio mede velocidade angular. Para reconhecer gestos, o sistema captura uma janela de movimento, transforma suas leituras em características e usa um modelo para estimar a classe. A placa ESP32 comum não inclui necessariamente esses sensores; o curso usa sinais sintéticos antes de aquisição real.",
-              "TinyML applies small models to equipment with limited memory, power and processing. An accelerometer measures acceleration along axes; a gyroscope measures angular velocity. To recognize gestures, a system captures a motion window, transforms readings into features and uses a model to estimate the class. A typical ESP32 development board does not necessarily include these sensors; the course uses synthetic signals before real acquisition."
+              "TinyML é a aplicação de modelos pequenos em equipamentos com memória, energia e processamento limitados. Um acelerômetro mede aceleração em eixos; um giroscópio mede velocidade angular. Para reconhecer gestos, o sistema captura uma janela de movimento, transforma suas leituras em características e usa um modelo para estimar a classe. Esses dados podem vir de sensores ou de gravações previamente coletadas.",
+              "TinyML applies small models to equipment with limited memory, power and processing. An accelerometer measures acceleration along axes; a gyroscope measures angular velocity. To recognize gestures, a system captures a motion window, transforms readings into features and uses a model to estimate the class. These data may come from sensors or previously collected recordings."
             ],
             [
               "O controle de videogame",
@@ -446,6 +422,12 @@
               "!iso",
               "Movimento | Sensor | Classe",
               "Motion | Sensor | Class"
+            ],
+            [
+              "Reconhecer também significa saber rejeitar",
+              "Recognition also means knowing when to reject",
+              "Imagine um videogame que percebe movimentos da mão. O gesto parece simples para nós, mas para um dispositivo é uma série de leituras influenciada por velocidade, orientação e gravidade. Se coletarmos somente dois gestos, qualquer movimento desconhecido poderá ser encaixado em uma das classes. Repouso e movimentos comuns são exemplos importantes.\nO aprendizado de padrões temporais também aparece em esportes, interfaces de acessibilidade, análise de movimento e monitoramento industrial. Um modelo pode resumir cada trecho por características escolhidas ou aprender filtros temporais. Em ambos os casos, dados de diferentes pessoas e sessões ajudam a verificar se o padrão aprendido é robusto. A rejeição de entradas desconhecidas não garante segurança, mas evita tratar toda observação como se pertencesse às categorias previstas.",
+              "Imagine a video game sensing hand movement. A gesture seems simple to us, but for a device it is a series of readings influenced by speed, orientation and gravity. If we collect only two gestures, any unfamiliar movement may be assigned to one of the classes. Rest and ordinary motions are important examples.\nLearning temporal patterns also appears in sports, accessibility interfaces, movement analysis and industrial monitoring. A model may summarize each segment with selected features or learn temporal filters. In either case, data from different people and sessions help verify robustness. Rejecting unfamiliar inputs does not guarantee safety, but avoids treating every observation as if it belonged to expected categories."
             ]
           ]
         ],
@@ -456,14 +438,14 @@
             [
               "Exemplo: acionar uma luz com gesto",
               "Example: turning on a light with a gesture",
-              "Um dispositivo portátil poderia interpretar um movimento horizontal como ligar e um vertical como desligar. Primeiro, coletaríamos gestos rotulados e exemplos de repouso. Depois, o modelo aprenderia padrões em janelas e produziria uma categoria. Gestos diagonais ou não conhecidos deveriam ser rejeitados. Antes de controlar uma luz de verdade, testaríamos em várias posições, pessoas e sessões, usando um LED de demonstração ou simulador.",
-              "A portable device could interpret a horizontal motion as on and a vertical motion as off. First, we would collect labeled gestures and rest examples. Then a model would learn window patterns and output a category. Diagonal or unknown gestures should be rejected. Before controlling a real light, we would test different positions, people and sessions using a demonstration LED or simulator."
+              "Um dispositivo portátil poderia interpretar um movimento horizontal como ligar e um vertical como desligar. Primeiro, coletaríamos gestos rotulados e exemplos de repouso. Depois, o modelo aprenderia padrões em janelas e produziria uma categoria. Gestos diagonais ou não conhecidos deveriam ser rejeitados. Antes de usar o classificador em uma aplicação, testaríamos diferentes posições, pessoas e sessões.",
+              "A portable device could interpret a horizontal motion as on and a vertical motion as off. First, we would collect labeled gestures and rest examples. Then a model would learn window patterns and output a category. Diagonal or unknown gestures should be rejected. Before using the classifier in an application, we would test different positions, people and sessions."
             ],
             [
               "O que é necessário para sair da simulação",
               "What is needed beyond simulation",
-              "Calibração corrige desvios conhecidos do sensor. Janelas organizam sequências de medidas. Uma rede Conv1D pode aprender padrões temporais, enquanto um modelo por features usa resumos escolhidos por alguém. Latência inclui esperar os dados, processá-los e decidir. Dados da mesma gravação não são testes verdadeiramente independentes. O laboratório Advanced usa gestos simulados; um sensor real e avaliação independente ainda são necessários.",
-              "Calibration corrects known sensor deviations. Windows organize measurement sequences. A Conv1D network can learn temporal patterns, while a feature-based model uses summaries chosen by a person. Latency includes waiting for data, processing and deciding. Data from the same recording are not truly independent tests. The Advanced lab uses simulated gestures; a real sensor and independent evaluation are still necessary."
+              "Calibração corrige desvios conhecidos do sensor. Janelas organizam sequências de medidas. Uma rede Conv1D pode aprender padrões temporais, enquanto um modelo por features usa resumos escolhidos por alguém. Latência inclui esperar os dados, processá-los e decidir. Dados da mesma gravação não são testes verdadeiramente independentes. Dados simulados ajudam a entender o mecanismo, mas avaliações independentes são necessárias para aplicações reais.",
+              "Calibration corrects known sensor deviations. Windows organize measurement sequences. A Conv1D network can learn temporal patterns, while a feature-based model uses summaries chosen by a person. Latency includes waiting for data, processing and deciding. Data from the same recording are not truly independent tests. Simulated data help explain the mechanism, but independent evaluation is necessary for real applications."
             ],
             [
               "Perguntas de fixação",
@@ -506,6 +488,12 @@
               "!iso",
               "Pixels | Filtro | Categoria",
               "Pixels | Filter | Category"
+            ],
+            [
+              "A máquina vê padrões, não intenções",
+              "Machines see patterns, not intentions",
+              "Uma fotografia parece uma cena contínua, mas é registrada como intensidades e cores em uma grade. Redimensionar, recortar e normalizar modifica a informação disponível. Imagine treinar reconhecimento de chaves usando apenas fotos de chaves sobre uma toalha azul e outros objetos sobre toalha branca. O modelo pode aprender o fundo em vez da chave. Mudar a toalha revela o atalho.\nReconhecer uma imagem inteira, localizar objetos e delimitar suas regiões são problemas distintos. Uma câmera de trânsito pode precisar localizar vários carros; uma aplicação de fotografias pode precisar apenas de uma categoria; uma ferramenta de edição pode precisar delimitar cada pixel. A arquitetura e a avaliação devem refletir essa necessidade. Filtros convolucionais e Transformers de visão são maneiras diferentes de construir representações, e nenhuma delas dispensa dados representativos.",
+              "A photograph looks continuous but is recorded as intensities and colors in a grid. Resizing, cropping and normalization change available information. Imagine training key recognition using only pictures of keys on blue cloth and other objects on white cloth. The model may learn background instead of keys. Changing cloth reveals the shortcut.\nRecognizing a whole image, locating objects and outlining regions are distinct problems. A traffic camera may need to locate several cars; a photo application may need only a category; an editing tool may need pixel boundaries. Architecture and evaluation should reflect that need. Convolutional filters and vision Transformers are different ways to build representations, and neither eliminates the need for representative data."
             ]
           ]
         ],
@@ -516,14 +504,14 @@
             [
               "Exemplo: linha vertical ou horizontal",
               "Example: vertical or horizontal line",
-              "Imagine duas imagens pequenas, uma contendo uma linha vertical e outra uma horizontal. Um filtro que compara pixels da esquerda e direita encontra mudanças fortes ao atravessar a linha vertical. Um filtro na direção de cima para baixo responde mais à linha horizontal. O laboratório Advanced usa imagens sintéticas desse tipo. Reconhecer linhas controladas é muito diferente de reconhecer objetos reais com sombras, fundos e ângulos variados.",
-              "Imagine two small images, one containing a vertical line and the other a horizontal line. A filter comparing left and right pixels finds strong changes when crossing a vertical line. A top-to-bottom filter responds more to the horizontal line. The Advanced lab uses synthetic images of this kind. Recognizing controlled lines is very different from recognizing real objects with shadows, backgrounds and varied angles."
+              "Imagine duas imagens pequenas, uma contendo uma linha vertical e outra uma horizontal. Um filtro que compara pixels da esquerda e direita encontra mudanças fortes ao atravessar a linha vertical. Um filtro na direção de cima para baixo responde mais à linha horizontal. Reconhecer linhas controladas é muito diferente de reconhecer objetos reais com sombras, fundos e ângulos variados.",
+              "Imagine two small images, one containing a vertical line and the other a horizontal line. A filter comparing left and right pixels finds strong changes when crossing a vertical line. A top-to-bottom filter responds more to the horizontal line. Recognizing controlled lines is very different from recognizing real objects with shadows, backgrounds and varied angles."
             ],
             [
               "Por que imagens exigem tantos recursos",
               "Why images require so many resources",
-              "Cada pixel e cada mapa de características ocupa memória. CNNs usam filtros compartilhados, ativações e reduções espaciais; convoluções separáveis podem reduzir operações. Redimensionar uma imagem ou reduzir canais pode ajudar, mas também elimina informação. Um ESP32 comum não é uma câmera por si só. Para uma aplicação real, é preciso adquirir imagens adequadas, separar sessões e objetos entre conjuntos e testar mudanças de iluminação e fundo.",
-              "Each pixel and each feature map occupies memory. CNNs use shared filters, activations and spatial reductions; separable convolutions may reduce operations. Resizing images or reducing channels can help, but also removes information. A common ESP32 is not a camera by itself. A real application requires suitable image acquisition, separating sessions and objects across datasets, and testing changes in lighting and background."
+              "Cada pixel e cada mapa de características ocupa memória. CNNs usam filtros compartilhados, ativações e reduções espaciais; convoluções separáveis podem reduzir operações. Redimensionar uma imagem ou reduzir canais pode ajudar, mas também elimina informação. Para uma aplicação real, é preciso adquirir imagens adequadas, separar sessões e objetos entre conjuntos e testar mudanças de iluminação e fundo.",
+              "Each pixel and each feature map occupies memory. CNNs use shared filters, activations and spatial reductions; separable convolutions may reduce operations. Resizing images or reducing channels can help, but also removes information. A real application requires suitable image acquisition, separating sessions and objects across datasets, and testing changes in lighting and background."
             ],
             [
               "Perguntas de fixação",
@@ -566,6 +554,12 @@
               "!iso",
               "Normal | Desvio | Alerta",
               "Normal | Deviation | Alert"
+            ],
+            [
+              "Quando o normal muda de significado",
+              "When normal changes meaning",
+              "Uma geladeira pode consumir mais energia por alguns minutos após a porta ficar aberta. O mesmo consumo mantido durante uma noite inteira talvez mereça investigação. Uma observação isolada não conta toda a história; duração, horário e estado do equipamento ajudam a interpretá-la.\nUm detector de anomalias é como um observador que percebe quando algo sai do padrão, mas não necessariamente conhece a causa. Ele pode identificar uma vibração incomum sem saber qual peça está desgastada. A referência pode vir de estatísticas simples, previsões temporais ou representações aprendidas. A escolha depende da disponibilidade de exemplos normais e falhas. Um comportamento raro não é automaticamente ruim, e um comportamento frequente não é automaticamente saudável. Transformar o alerta em diagnóstico exige evidências adicionais.",
+              "A refrigerator may consume more energy for a few minutes after its door is opened. The same consumption lasting all night may warrant investigation. An isolated observation does not tell the whole story; duration, time and equipment state help interpret it.\nAn anomaly detector resembles an observer noticing departures without necessarily knowing their cause. It may identify unusual vibration without knowing which part is worn. The baseline may come from simple statistics, temporal forecasts or learned representations. The choice depends on available normal and fault examples. Rare behavior is not automatically bad, and frequent behavior is not automatically healthy. Turning alerts into diagnoses requires additional evidence."
             ]
           ]
         ],
@@ -626,6 +620,12 @@
               "!iso",
               "Som | Microfone | Espectro | Classe",
               "Sound | Microphone | Spectrum | Class"
+            ],
+            [
+              "A fala é uma história que se desenrola no tempo",
+              "Speech is a story unfolding in time",
+              "Ouvir uma palavra é perceber uma sequência de sons. O microfone registra mudanças de pressão, mas não entrega letras prontas. Um sistema de reconhecimento transforma ondas em representações que revelam características e associa padrões a palavras ou unidades de texto. Reconhecer uma palavra isolada é um problema menor que transcrever uma conversa inteira.\nImagine duas pessoas dizendo a mesma palavra, uma perto do microfone e outra do outro lado da sala. As ondas não são idênticas, embora o pedido possa ser semelhante. Gravações representativas precisam incluir sotaques, velocidades, distâncias e ruídos diversos. Um assistente de voz ainda combina reconhecimento de fala, interpretação da linguagem e, eventualmente, síntese de áudio. Essas funções podem usar modelos separados. Uma transcrição correta não garante que a intenção tenha sido compreendida.",
+              "Hearing a word means perceiving a sequence of sounds. A microphone records pressure changes but does not supply ready-made letters. A recognition system transforms waves into representations revealing features and associates patterns with words or text units. Recognizing an isolated keyword is a smaller problem than transcribing an entire conversation.\nImagine two people saying the same word, one close to the microphone and another across the room. Their waves differ even if the request is similar. Representative recordings need accents, speeds, distances and varied noise. A voice assistant also combines speech recognition, language interpretation and possibly audio synthesis. These functions may use separate models. Correct transcription does not guarantee that intent was understood."
             ]
           ]
         ],
@@ -636,20 +636,20 @@
             [
               "Exemplo: de dois apitos a comandos de voz",
               "Example: from two whistles to voice commands",
-              "Um apito grave e um apito agudo podem ser distinguidos pela frequência dominante. O laboratório de áudio Advanced demonstra essa ideia com tons sintéticos. Mas as palavras ligar e desligar têm vários sons e durações, e podem ser ditas por pessoas diferentes. Um sistema de voz real precisaria de gravações autorizadas, exemplos de silêncio e palavras desconhecidas, além de testes com locutores não vistos no treino.",
-              "A low whistle and a high whistle can be distinguished by dominant frequency. The Advanced audio lab demonstrates this idea with synthetic tones. But the words ligar and desligar contain several sounds and durations and may be spoken by different people. A real speech system would need authorized recordings, silence and unknown-word examples, plus tests with speakers unseen during training."
+              "Um apito grave e um apito agudo podem ser distinguidos pela frequência dominante. Esse exemplo simples ajuda a compreender a análise de frequência. Mas as palavras ligar e desligar têm vários sons e durações, e podem ser ditas por pessoas diferentes. Um sistema de voz real precisaria de gravações autorizadas, exemplos de silêncio e palavras desconhecidas, além de testes com locutores não vistos no treino.",
+              "A low whistle and a high whistle can be distinguished by dominant frequency. This simple example helps explain frequency analysis. But the words ligar and desligar contain several sounds and durations and may be spoken by different people. A real speech system would need authorized recordings, silence and unknown-word examples, plus tests with speakers unseen during training."
             ],
             [
               "Como o áudio se torna uma entrada útil",
               "How audio becomes useful input",
-              "PCM representa amostras digitais. Janelas dividem o sinal em pequenos trechos. A transformação de frequência revela energia por faixa; a escala mel agrupa frequências de forma inspirada na percepção auditiva. Log-mel e MFCC são representações comuns para modelos de áudio. Um wake word pode indicar que o usuário quer interagir, mas não garante autorização. O projeto final deste curso começa com texto; fala real é uma extensão, não uma função já implementada.",
-              "PCM represents digital samples. Windows split a signal into short segments. Frequency transforms reveal energy by band; the mel scale groups frequencies in a way inspired by hearing perception. Log-mel and MFCC are common audio-model representations. A wake word may indicate a user wants to interact, but does not guarantee authorization. The course capstone starts with text; real speech is an extension, not an implemented feature."
+              "PCM representa amostras digitais. Janelas dividem o sinal em pequenos trechos. A transformação de frequência revela energia por faixa; a escala mel agrupa frequências de forma inspirada na percepção auditiva. Log-mel e MFCC são representações comuns para modelos de áudio. Um wake word pode indicar que o usuário quer interagir, mas não garante autorização. Um sistema completo pode combinar reconhecimento de fala e interpretação textual.",
+              "PCM represents digital samples. Windows split a signal into short segments. Frequency transforms reveal energy by band; the mel scale groups frequencies in a way inspired by hearing perception. Log-mel and MFCC are common audio-model representations. A wake word may indicate a user wants to interact, but does not guarantee authorization. A complete system may combine speech recognition and textual interpretation."
             ],
             [
               "Perguntas de fixação",
               "Knowledge check",
-              "1. KWS transcreve frases livres? 2. O que mostra um espectrograma? 3. O laboratório de tons comprova reconhecimento de fala?",
-              "1. Does KWS transcribe unrestricted sentences? 2. What does a spectrogram show? 3. Does the tone lab prove speech recognition?"
+              "1. KWS transcreve frases livres? 2. O que mostra um espectrograma? 3. Distinguir dois tons comprova reconhecimento de fala?",
+              "1. Does KWS transcribe unrestricted sentences? 2. What does a spectrogram show? 3. Does distinguishing two tones prove speech recognition?"
             ],
             [
               "Respostas e atividade de fixação",
@@ -686,6 +686,12 @@
               "!iso",
               "Texto | Tokens | Embeddings",
               "Text | Tokens | Embeddings"
+            ],
+            [
+              "A distância entre letras e significado",
+              "The distance between letters and meaning",
+              "Ao escrever uma frase, enxergamos palavras e relações gramaticais. Para o computador, o primeiro passo é uma representação numérica. O tokenizador decide como dividir texto e atribuir identificadores. Esses IDs são rótulos arbitrários; a tabela de embeddings oferece vetores que podem aprender relações estatísticas.\nPense em banco de praça e banco de dinheiro. O mesmo token pode aparecer em contextos muito diferentes. Seu embedding inicial pode ser igual, mas transformações posteriores podem criar representações dependentes do contexto. Por isso, o sentido não se resume a uma posição no dicionário. NLP inclui tarefas como classificação de texto, tradução, extração de entidades, busca semântica e geração. Nem todas precisam de um LLM; às vezes uma abordagem simples e especializada é mais adequada.",
+              "When writing a sentence, we see words and grammatical relationships. For a computer, the first step is numeric representation. The tokenizer decides how to split text and assign identifiers. IDs are arbitrary labels; the embedding table provides vectors that may learn statistical relationships.\nThink of bank as a river bank or a financial institution. The same token may occur in very different contexts. Its initial embedding may be identical, but later transformations can create context-dependent representations. Meaning therefore cannot be reduced to dictionary position. NLP includes text classification, translation, entity extraction, semantic search and generation. Not all require an LLM; sometimes a simple specialized approach is more suitable."
             ]
           ]
         ],
@@ -746,6 +752,12 @@
               "!iso",
               "Tokens | Q / K / V | Atenção | Saída",
               "Tokens | Q / K / V | Attention | Output"
+            ],
+            [
+              "A atenção como uma conversa entre posições",
+              "Attention as a conversation between positions",
+              "Leia: a lâmpada do quarto está acesa, mas a da sala está apagada. Para responder sobre o quarto, precisamos relacionar o ambiente com a parte correta. Um Transformer oferece operações que combinam informações de posições diferentes, com projeções aprendidas em vez de regras escritas para cada relação linguística.\nA analogia da biblioteca ajuda, mas tem limite: uma busca devolve documentos identificáveis, enquanto a atenção combina vetores ponderados e encaminha o resultado para outras transformações. As queries indicam o que uma posição procura; keys são representações para comparação; values carregam a informação combinada. Cabeças diferentes podem enfatizar aspectos distintos, sem garantia de que cada uma tenha um papel humano claro. Uma máscara causal impede acesso a posições futuras durante previsão; a rede feed-forward transforma cada representação. O bloco inteiro, não apenas a atenção, produz o resultado.",
+              "Read: the bedroom lamp is on, but the living room lamp is off. To answer about the bedroom, we need to relate the room to the correct part. A Transformer offers operations combining information across positions, with learned projections rather than handwritten rules for each linguistic relation.\nThe library analogy helps but has a limit: search returns identifiable documents, whereas attention combines weighted vectors and sends the result through more transformations. Queries indicate what a position seeks; keys are representations for comparison; values carry the information being combined. Different heads may emphasize different aspects, without a guarantee that each has a clear human role. A causal mask prevents access to future positions during prediction; the feed-forward network transforms each representation. The full block, not attention alone, produces the outcome."
             ]
           ]
         ],
@@ -806,6 +818,12 @@
               "!iso",
               "Corpus | Treino | Pesos | Modelo",
               "Corpus | Training | Weights | Model"
+            ],
+            [
+              "De um corpus a um modelo de linguagem",
+              "From a corpus to a language model",
+              "Um modelo de linguagem aprende regularidades nas sequências que recebe. Ele pode produzir continuações úteis, mas suas probabilidades não são uma base de fatos verificados. A qualidade depende da cobertura, diversidade, limpeza e licença dos dados, da arquitetura e da avaliação.\nÉ útil distinguir três maneiras de oferecer informação. Pré-treinamento altera pesos com muitos exemplos. Ajustes posteriores especializam o comportamento, modificando parâmetros. Recuperação externa fornece documentos durante a consulta sem mudar pesos. Essas abordagens podem se complementar. Modelos generativos ainda podem inventar fatos, repetir vieses ou falhar em perguntas novas. Para avaliar um modelo, não basta observar uma resposta bonita: é necessário medir desempenho em tarefas definidas, testar situações inéditas e verificar respostas com fontes quando a factualidade importa.",
+              "A language model learns regularities in sequences it receives. It may produce useful continuations, but its probabilities are not a database of verified facts. Quality depends on coverage, diversity, cleanliness and licensing of data, architecture and evaluation.\nIt helps to distinguish three ways of supplying information. Pretraining changes weights using many examples. Later tuning specializes behavior by modifying parameters. External retrieval supplies documents at query time without changing weights. These approaches may complement each other. Generative models may still invent facts, reproduce bias or fail on new questions. To evaluate a model, a beautiful answer is not enough: measure performance on defined tasks, test unseen situations and verify against sources when factuality matters."
             ]
           ]
         ],
@@ -866,6 +884,12 @@
               "!iso",
               "Pedido | Modelo | Resposta",
               "Request | Model | Response"
+            ],
+            [
+              "Um modelo não é uma aplicação inteira",
+              "A model is not an entire application",
+              "Um arquivo de pesos não responde sozinho a solicitações. Uma aplicação recebe a entrada, converte-a ao formato esperado, executa o modelo, interpreta a saída e devolve uma resposta. Imagine pedir um prato em um restaurante: a cozinha pode ser rápida, mas a espera inclui fila, entrega do pedido e serviço. A latência de uma aplicação também pode ser dominada por etapas externas ao cálculo neural.\nUm gerador de texto trabalha token por token. O contexto inicial é processado e, depois, novas continuações são escolhidas. Um cache pode reaproveitar cálculos, consumindo memória adicional. A temperatura muda a distribuição de escolhas, mas não transforma uma resposta em verdade. Para tarefas que exigem precisão, a aplicação pode validar formato, consultar fontes e rejeitar respostas inadequadas. O modelo é uma peça de um sistema, não o sistema inteiro.",
+              "A weights file does not answer requests by itself. An application receives input, converts it to the expected format, runs the model, interprets output and returns a response. Imagine ordering a meal: the kitchen may be fast, but waiting includes queues, order delivery and service. Application latency may likewise be dominated by stages outside neural computation.\nA text generator works token by token. Initial context is processed, then new continuations are selected. A cache may reuse calculations at the cost of additional memory. Temperature changes the distribution of choices but cannot turn an answer into truth. For accuracy-sensitive tasks, the application may validate formats, consult sources and reject unsuitable responses. The model is one part of a system, not the whole system."
             ]
           ]
         ],
@@ -926,6 +950,12 @@
               "!iso",
               "Pesos FP32 | Pesos INT8 | Hardware",
               "FP32 weights | INT8 weights | Hardware"
+            ],
+            [
+              "Menor não é automaticamente melhor",
+              "Smaller is not automatically better",
+              "Todo modelo precisa de espaço para parâmetros e recursos para transformar entradas. Ao reduzir precisão, economizamos representação, mas alteramos números. Se uma previsão está perto de uma fronteira, um pequeno erro pode mudar a categoria. É por isso que quantizar exige comparar qualidade antes e depois.\nImagine transferir uma caixa de ferramentas para uma maleta menor. Talvez tudo caiba, mas o trabalho não ficará necessariamente mais rápido se algumas ferramentas precisarem ser montadas antes do uso. Uma CPU é versátil, uma GPU explora paralelismo e uma NPU acelera operações neurais compatíveis. Um acelerador especializado só ajuda quando as operações e formatos são suportados. Além do tamanho dos pesos, memória de trabalho, largura de banda e energia influenciam o desempenho. A escolha adequada resulta de medições no ambiente real, não apenas da quantidade de bits.",
+              "Every model needs space for parameters and resources to transform inputs. Reducing precision saves representation space but changes numbers. When a prediction is near a boundary, a small error can change its category. Quantization therefore requires comparing quality before and after.\nImagine transferring a toolbox into a smaller case. Everything may fit, but work will not necessarily become faster if some tools require assembly first. A CPU is versatile, a GPU exploits parallelism, and an NPU accelerates compatible neural operations. A specialized accelerator helps only when operations and formats are supported. Besides weight size, working memory, bandwidth and energy affect performance. The appropriate choice follows measurements in the real environment, not just bit count."
             ]
           ]
         ],
@@ -936,8 +966,8 @@
             [
               "Exemplo: guardar os pesos de uma rede",
               "Example: storing network weights",
-              "Imagine uma caixa de peças que precisa caber em uma mochila. Embalagens menores liberam espaço, mas se forem incompatíveis com as ferramentas disponíveis, o trabalho pode ficar mais lento. Pesos quantizados ocupam menos espaço, porém uma CPU que precisa convertê-los repetidamente pode não ganhar velocidade. O ESP32 clássico tem recursos limitados e não possui GPU ou NPU dedicada; medir memória e tempo é melhor que presumir ganhos.",
-              "Imagine a box of parts that must fit into a backpack. Smaller packages free up space, but if they are incompatible with available tools, work may become slower. Quantized weights take less space, yet a CPU that must repeatedly convert them may not gain speed. The classic ESP32 has limited resources and no dedicated GPU or NPU; measuring memory and time is better than assuming gains."
+              "Imagine uma caixa de peças que precisa caber em uma mochila. Embalagens menores liberam espaço, mas se forem incompatíveis com as ferramentas disponíveis, o trabalho pode ficar mais lento. Pesos quantizados ocupam menos espaço, porém uma CPU que precisa convertê-los repetidamente pode não ganhar velocidade. Medir memória e tempo na plataforma de destino é melhor que presumir ganhos.",
+              "Imagine a box of parts that must fit into a backpack. Smaller packages free up space, but if they are incompatible with available tools, work may become slower. Quantized weights take less space, yet a CPU that must repeatedly convert them may not gain speed. Measuring memory and timing on the target platform is better than assuming gains."
             ],
             [
               "CPU, GPU, NPU e ASIC",
@@ -960,201 +990,73 @@
           ]
         ]
       ]
-    ],
-    [
-      "TinyML: inferência no ESP32",
-      "TinyML: inference on ESP32",
-      [
-        [
-          "Entenda a ideia",
-          "Understand the idea",
-          [
-            [
-              "Treinar em um lugar, executar em outro",
-              "Train in one place, run in another",
-              "Um microcontrolador pode executar uma rede pequena sem precisar treiná-la. O computador realiza o treinamento e exporta os pesos aprendidos. O firmware implementa as mesmas operações de inferência. Esse modelo de trabalho é útil porque treinamento normalmente exige mais recursos que inferência. O dispositivo pode processar entradas localmente, sem enviar cada leitura para um servidor distante.",
-              "A microcontroller can run a small network without needing to train it. The computer performs training and exports learned weights. Firmware implements the same inference operations. This workflow is useful because training usually requires more resources than inference. The device may process inputs locally without sending every reading to a distant server."
-            ],
-            [
-              "Uma receita enviada para uma cozinha pequena",
-              "A recipe sent to a small kitchen",
-              "Imagine que um laboratório desenvolveu uma receita com medidas e ordem de preparo. Depois envia essas informações para uma cozinha menor, que só precisa executar o procedimento. O arquivo de pesos é como as medidas e o firmware é como a receita operacional. Se a cozinha usar unidades diferentes ou trocar a ordem dos ingredientes, o prato poderá mudar mesmo com a receita original.",
-              "Imagine a laboratory develops a recipe with measurements and preparation order. It then sends that information to a smaller kitchen, which only needs to execute the procedure. The weights file is like the measurements and firmware is like the operating recipe. If the kitchen uses different units or swaps ingredient order, the dish may change even with the original recipe."
-            ],
-            [
-              "!iso",
-              "!iso",
-              "Treino no PC | Pesos | ESP32 | Resultado",
-              "PC training | Weights | ESP32 | Result"
-            ]
-          ]
-        ],
-        [
-          "Exemplo e fixação",
-          "Example and reinforcement",
-          [
-            [
-              "Exemplo: a rede XOR embarcada",
-              "Example: the embedded XOR network",
-              "O curso Advanced treina uma pequena rede no computador em Go. Seus nove parâmetros são exportados para um arquivo de cabeçalho usado pelo firmware C++. Quando o ESP32 recebe duas entradas binárias pela serial, executa a rede e devolve probabilidade, categoria e tempo de inferência. O LED representa a decisão lógica. A placa real precisa ser testada: pino, polaridade, precisão numérica e comportamento podem variar.",
-              "The Advanced course trains a small network on the computer in Go. Its nine parameters are exported to a header file used by C++ firmware. When ESP32 receives two binary inputs over serial, it executes the network and returns probability, category and inference time. The LED represents the logical decision. The physical board must be tested: pin, polarity, numeric precision and behavior may vary."
-            ],
-            [
-              "O que muda ao levar IA para a borda",
-              "What changes when AI moves to the edge",
-              "Edge AI realiza processamento perto de onde os dados surgem. Isso pode reduzir comunicação e latência, mas não elimina limites de energia ou memória. Os pesos podem ficar em armazenamento; entradas, ativações e buffers precisam de espaço durante a execução. Um runtime de TinyML pode organizar operações e memória; neste curso, operações pequenas são implementadas diretamente para fins didáticos. Comparar resultados no PC e na placa ajuda a descobrir diferenças de implementação.",
-              "Edge AI processes information close to where data originates. This may reduce communication and latency, but does not eliminate energy or memory limits. Weights may reside in storage; inputs, activations and buffers need space during execution. A TinyML runtime can organize operations and memory; this course implements small operations directly for teaching. Comparing PC and board results helps discover implementation differences."
-            ],
-            [
-              "Perguntas de fixação",
-              "Knowledge check",
-              "1. O ESP32 precisa treinar para executar XOR? 2. Por que comparar probabilidades, além das classes? 3. O LED prova o estado físico de uma lâmpada externa?",
-              "1. Must ESP32 train to run XOR? 2. Why compare probabilities as well as classes? 3. Does the LED prove an external lamp's physical state?"
-            ],
-            [
-              "Respostas e atividade de fixação",
-              "Answers and reinforcement activity",
-              "1. Não. 2. Pequenas diferenças podem existir antes de mudar a classe. 3. Não; é apenas uma demonstração lógica. Para fixar: desenhe o caminho dos dados de treino até o firmware e explique por que as operações devem ser equivalentes.",
-              "1. No. 2. Small differences may exist before the class changes. 3. No; it is only a logical demonstration. To reinforce: draw the path from training data to firmware and explain why operations must be equivalent."
-            ]
-          ]
-        ]
-      ]
-    ],
-    [
-      "Projeto final: assistente residencial local",
-      "Capstone: local home automation assistant",
-      [
-        [
-          "Entenda a ideia",
-          "Understand the idea",
-          [
-            [
-              "Uma inteligência especializada para a casa",
-              "Specialized intelligence for the home",
-              "O projeto final reúne linguagem, redes neurais, treinamento, inferência e ESP32. Uma pessoa digita uma frase em português; um pequeno modelo Transformer treinado no computador interpreta a intenção e propõe um token de ação: ON, OFF, STATUS ou UNKNOWN. Um programa independente valida a proposta. O ESP32 recebe apenas comandos definidos para o LED integrado. O modelo não é um assistente geral e não conversa livremente como um LLM de grande escala.",
-              "The capstone combines language, neural networks, training, inference and ESP32. A person types a Portuguese sentence; a tiny Transformer model trained on the computer interprets intent and proposes an action token: ON, OFF, STATUS or UNKNOWN. An independent program validates the proposal. ESP32 receives only defined commands for its onboard LED. The model is not a general assistant and does not converse freely like a large-scale LLM."
-            ],
-            [
-              "O atendente e o operador",
-              "The clerk and the operator",
-              "Imagine que um atendente ouve um pedido e o traduz para uma ordem de serviço. Um operador separado verifica se essa ordem é permitida e só então atua. Se o pedido for contraditório ou desconhecido, recusa a execução. Depois, o operador confirma o estado. O atendente não controla diretamente a máquina. O modelo faz o papel do intérprete; o software e o firmware delimitam as ações.",
-              "Imagine a clerk hearing a request and translating it into a work order. A separate operator checks whether that order is allowed and only then acts. If the request is contradictory or unknown, execution is rejected. Afterwards, the operator confirms state. The clerk does not directly control the machine. The model acts as interpreter; software and firmware constrain actions."
-            ],
-            [
-              "!iso",
-              "!iso",
-              "Frase | Modelo | Validação | LED",
-              "Sentence | Model | Validation | LED"
-            ]
-          ]
-        ],
-        [
-          "Exemplo e fixação",
-          "Example and reinforcement",
-          [
-            [
-              "Exemplo: uma conversa curta",
-              "Example: a short conversation",
-              "Pedido: acenda a luz. O modelo propõe ON, o validador autoriza e o dispositivo responde STATE ON. Pedido: qual o estado da luz? O sistema consulta STATUS e usa a resposta real do dispositivo. Pedido: apague a luz. OFF é enviado e o dispositivo confirma STATE OFF. Pedido: nao ligue a luz. A política deve rejeitar a negação e não executar. Esses exemplos representam uma demonstração textual e lógica, não controle de instalações elétricas reais.",
-              "Request: acenda a luz (turn on the light). The model proposes ON, the validator authorizes it and the device returns STATE ON. Request: qual o estado da luz (what is the light status)? The system queries STATUS and uses the actual device response. Request: apague a luz (turn off the light). OFF is sent and the device confirms STATE OFF. Request: nao ligue a luz (do not turn on the light). The policy should reject the negation and not execute. These examples are a text and logic demonstration, not control of real electrical installations."
-            ],
-            [
-              "O que já existe e o que pode evoluir",
-              "What exists and what may evolve",
-              "O repositório Advanced contém treino em Go, salvamento de pesos, interface textual, simulador e firmware serial. O modelo usa vocabulário português, embeddings, atenção e quatro classes. O teste pequeno de desenvolvimento não comprova generalização ampla; a placa física ainda precisa de validação. Voz real, API, múltiplos dispositivos e automação de rede são possíveis extensões, não entregas já implementadas. Dispositivos físicos de risco exigem projeto seguro, autorização e confirmação. Nunca ligue cargas de rede ao protótipo didático.",
-              "The Advanced repository contains Go training, weight saving, text interface, simulator and serial firmware. The model uses Portuguese vocabulary, embeddings, attention and four classes. Its small development test does not establish broad generalization; physical board validation remains necessary. Real speech, API, multiple devices and network automation are possible extensions, not implemented deliverables. Risky physical devices require safe design, authorization and confirmation. Never connect mains loads to the educational prototype."
-            ],
-            [
-              "Perguntas de fixação",
-              "Knowledge check",
-              "1. Onde roda o modelo textual? 2. Quem valida a ação? 3. STATUS deve inventar o estado? 4. O que acontece com UNKNOWN?",
-              "1. Where does the text model run? 2. Who validates the action? 3. Should STATUS invent state? 4. What happens to UNKNOWN?"
-            ],
-            [
-              "Respostas e atividade de fixação",
-              "Answers and reinforcement activity",
-              "1. No computador. 2. Uma camada de software independente do modelo, seguida pelo protocolo do firmware. 3. Não; consulta o dispositivo. 4. Nenhum comando é enviado. Para fixar: explique toda a arquitetura para outra pessoa, do texto ao LED, sem usar código. Depois compare com o capítulo final da edição Advanced.",
-              "1. On the computer. 2. A software layer independent of the model, followed by the firmware protocol. 3. No; it queries the device. 4. No command is sent. To reinforce: explain the entire architecture to someone else, from text to LED, without using code. Then compare with the final chapter of the Advanced edition."
-            ]
-          ]
-        ]
-      ]
     ]
   ],
   "references": [
     [
       "1",
-      "Espressif. ESP32 chip series comparison and hardware specifications.",
-      "https://docs.espressif.com/projects/esp-idf/en/v5.0.2/esp32/hw-reference/chip-series-comparison.html"
-    ],
-    [
-      "2",
-      "Espressif. Establish Serial Connection with ESP32; Arduino-ESP32 installation.",
-      "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/establish-serial-connection.html",
-      "https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html"
-    ],
-    [
-      "3",
-      "Arduino Help Center. Fix port access on Linux.",
-      "https://support.arduino.cc/hc/en-us/articles/360016495679-Fix-port-access-on-Linux"
-    ],
-    [
-      "4",
       "Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016. Ch. 2-9.",
       "https://www.deeplearningbook.org/"
     ],
     [
-      "5",
+      "2",
       "Stanford CS229. Machine Learning: lecture notes and course materials.",
       "https://see.stanford.edu/Course/CS229"
     ],
     [
-      "6",
+      "3",
       "Kingma, D. P.; Ba, J. Adam: A Method for Stochastic Optimization. 2014/2015.",
       "https://arxiv.org/abs/1412.6980"
     ],
     [
-      "7",
+      "4",
       "Sennrich, R.; Haddow, B.; Birch, A. Neural Machine Translation of Rare Words with Subword Units. 2016.",
       "https://arxiv.org/abs/1508.07909"
     ],
     [
-      "8",
+      "5",
       "Vaswani, A. et al. Attention Is All You Need. NeurIPS, 2017.",
       "https://arxiv.org/abs/1706.03762"
     ],
     [
-      "9",
+      "6",
       "Hoffmann, J. et al. Training Compute-Optimal Large Language Models. 2022.",
       "https://arxiv.org/abs/2203.15556"
     ],
     [
-      "10",
+      "7",
       "Warden, P. Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition. 2018.",
       "https://arxiv.org/abs/1804.03209"
     ],
     [
-      "11",
+      "8",
       "Jacob, B. et al. Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference. CVPR, 2018.",
       "https://arxiv.org/abs/1712.05877"
     ],
     [
-      "12",
-      "Espressif. ESP-DSP and ESP-DL quantization documentation.",
-      "https://docs.espressif.com/projects/esp-dsp/en/latest/esp32/index.html",
-      "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html"
-    ],
-    [
-      "13",
+      "9",
       "Williams, S.; Waterman, A.; Patterson, D. Roofline: An Insightful Visual Performance Model. 2009.",
       "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-134.html"
     ],
     [
-      "14",
-      "The Go Project. Download and install; language documentation.",
-      "https://go.dev/doc/install",
-      "https://go.dev/doc/"
+      "10",
+      "Google for Developers. Machine Learning Crash Course.",
+      "https://developers.google.com/machine-learning/crash-course"
+    ],
+    [
+      "11",
+      "Google Cloud. Guidelines for developing high-quality predictive ML solutions.",
+      "https://docs.cloud.google.com/architecture/guidelines-for-developing-high-quality-ml-solutions"
+    ],
+    [
+      "12",
+      "Hugging Face. LLM Course.",
+      "https://huggingface.co/learn/llm-course/chapter1/1"
+    ],
+    [
+      "13",
+      "PyTorch. Quantization overview.",
+      "https://docs.pytorch.org/executorch/stable/quantization-overview.html"
     ]
   ]
 }

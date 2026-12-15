@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-revised",
+  "edition": "2026-12-expanded",
   "chapters": [
     [
       "ESP32 e ambiente Ubuntu",
@@ -32,6 +32,12 @@
               "Bridge to intermediate and advanced material",
               "Você estará pronto para a etapa técnica quando distinguir 5 V de alimentação, lógica de 3,3 V, flash e SRAM, e souber explicar por que firmware não é o mesmo que o programa Go do host. A seguir, aprenderá a configurar o ambiente, gravar e depurar a primeira aplicação.",
               "You are ready for the technical stage when you distinguish 5 V supply, 3.3 V logic, flash and SRAM, and can explain why firmware is not the same as the host Go program. Next, configure the environment, flash and debug the first application."
+            ],
+            [
+              "A inteligência artificial como campo de estudo",
+              "Artificial intelligence as a field of study",
+              "Uma regra que acende uma lâmpada às sete horas não precisa aprender coisa alguma. Já um sistema que observa hábitos e estima quando alguém desejará luz enfrenta uma tarefa de aprendizado. A inteligência artificial é um campo amplo, que inclui busca, planejamento, regras e métodos baseados em dados. Machine learning ajusta modelos a exemplos; deep learning utiliza redes com várias camadas. IA generativa produz conteúdo, enquanto um Transformer é uma arquitetura e um LLM é um modelo de linguagem de grande escala. Esses conceitos não são sinônimos. A placa executa ações físicas; o modelo pode funcionar em outro computador. A separação permite escolher a solução mais simples para cada problema.",
+              "A rule turning a lamp on at seven need not learn anything. A system observing habits and estimating when someone wants light faces a learning task. Artificial intelligence is a broad field including search, planning, rules and data-driven methods. Machine learning fits models to examples; deep learning uses multilayer networks. Generative AI produces content, whereas a Transformer is an architecture and an LLM is a large-scale language model. These concepts are not synonyms. The board performs physical actions; the model may run on another computer. This separation helps choose the simplest solution to each problem."
             ]
           ]
         ],
@@ -92,6 +98,12 @@
               "Cumulative review and solution",
               "Por que uma placa acesa pode não aparecer no Linux? Porque um cabo de carga pode fornecer energia sem transportar dados. Por que a mensagem serial é uma referência melhor que o LED? A pinagem muda entre placas. Antes de prosseguir, registre modelo, porta, baud rate e resultado da gravação. Instale Go 1.22+ em go.dev/doc/install e confirme go version; clone o repositório e trabalhe na raiz. Os laboratórios Go não dependem de bibliotecas de IA.",
               "Why can a powered board be missing from Linux? A charge-only cable may provide power without data. Why is the serial message a better reference than the LED? Pinout differs between boards. Before proceeding, record model, port, baud rate and upload result. Install Go 1.22+ from go.dev/doc/install and confirm go version; clone the repository and work from its root. Go labs do not depend on AI libraries."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "Registre o modelo do chip, a porta, a versão do core e a saída serial do Blink. Se o LED não alternar, confirme primeiro a pinagem e polaridade; se não houver porta, teste cabo de dados e permissões. Separe falhas de alimentação, transporte e firmware antes de acrescentar a rede.",
+              "Record chip model, port, core version and Blink serial output. If the LED fails to alternate, check pinout and polarity first; if there is no port, test the data cable and permissions. Separate power, transport and firmware failures before adding a network."
             ]
           ]
         ]
@@ -128,6 +140,12 @@
               "Bridge to intermediate and advanced material",
               "Agora generalize de um vetor para um lote e de uma variação para o gradiente de uma função de perda. Na etapa intermediária, deduza operações matriciais; no aprofundamento, compare derivadas analíticas e numéricas, probabilidades, entropia e estabilidade de ponto flutuante.",
               "Now generalize from one vector to a batch and from one change to the gradient of a loss. At the intermediate stage derive matrix operations; in the deeper stage compare analytic and numerical derivatives, probabilities, entropy and floating-point stability."
+            ],
+            [
+              "Quando os números ganham significado",
+              "When numbers acquire meaning",
+              "Imagine acompanhar a temperatura, umidade e luminosidade de uma sala durante uma semana. Cada leitura tem unidade e ocupa uma posição na tabela. Um vetor descreve uma observação; uma matriz reúne muitas; um tensor acrescenta eixos quando necessário. Se o treino usa Celsius e a aplicação envia Fahrenheit, os pesos recebem valores incompatíveis com o aprendizado. A representação, portanto, é tão importante quanto o cálculo. Um modelo não conhece automaticamente o significado humano dos números. Os pesos expressam contribuições aprendidas, a perda avalia a previsão e o gradiente indica como ela responde aos ajustes.\nA inteligência artificial reúne métodos para percepção, busca, previsão e decisão. Machine learning aprende a partir de exemplos; deep learning emprega redes em várias camadas. IA generativa produz conteúdo, enquanto um Transformer é uma arquitetura e um LLM é um modelo de linguagem de grande escala. Ao longo do livro veremos como essas ideias se encaixam, desde números isolados até representações de linguagem.",
+              "Imagine tracking temperature, humidity and brightness in a room for a week. Each reading has a unit and a place in a table. A vector describes one observation; a matrix collects many; a tensor adds axes when needed. If training uses Celsius and deployment supplies Fahrenheit, weights encounter values incompatible with what was learned. Representation matters as much as computation. A model does not automatically know the human meaning of numbers. Weights express learned contributions, loss evaluates predictions and gradients indicate how it responds to adjustments.\nArtificial intelligence encompasses methods for perception, search, prediction and decision-making. Machine learning learns from examples; deep learning employs multilayer networks. Generative AI produces content, while a Transformer is an architecture and an LLM is a large-scale language model. Throughout the book we will see how these ideas fit together, from isolated numbers to language representations."
             ]
           ]
         ],
@@ -194,6 +212,12 @@
               "Cumulative review",
               "Execute o Lab 02: z=0.500000, p=0.622459 e gradientes analítico e numérico=-4. Analogia: a descida é como caminhar em uma superfície inclinada usando apenas a inclinação local. Pergunta: por que a flash não resolve gradientes grandes? Resposta: os tensores ativos e intermediários precisam de memória acessível e as operações têm custo; capacidade de armazenamento não é throughput. [4,5]",
               "Run Lab 02: z=0.500000, p=0.622459 and analytic/numeric gradients=-4. Analogy: descent resembles walking on a sloped surface using only local slope. Why does flash not solve large gradients? Active and intermediate tensors need accessible memory, and operations have a cost; storage capacity is not throughput. [4,5]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "Implemente A=[[1,2],[3,4]] vezes B=[[2,0],[1,2]] e confira [[4,4],[10,8]]. Compare derivada analítica com diferenças centrais para eps 1e-2, 1e-5 e 1e-10. Registre erro absoluto e relativo; eps muito pequeno pode amplificar cancelamento numérico.",
+              "Implement A=[[1,2],[3,4]] times B=[[2,0],[1,2]] and verify [[4,4],[10,8]]. Compare analytic derivatives with central differences for eps 1e-2, 1e-5 and 1e-10. Record absolute and relative errors; very small eps may amplify numerical cancellation."
             ]
           ]
         ]
@@ -230,6 +254,12 @@
               "Bridge to intermediate and advanced material",
               "O próximo passo é substituir tentativa manual por gradientes, usando o capítulo 2. Aprenda a derivar mínimos quadrados, escolher taxa de aprendizado e separar treino, validação e teste. A parte avançada discute posto, condicionamento, regularização e viés-variância.",
               "The next step replaces manual trial with gradients using chapter 2. Derive least squares, choose learning rates and split training, validation and test. Advanced material discusses rank, conditioning, regularization and bias-variance."
+            ],
+            [
+              "Aprender é mais do que decorar",
+              "Learning is more than memorization",
+              "Uma previsão nasce de uma hipótese sobre o mundo. Estimar consumo a partir de temperatura supõe uma relação útil, mas não demonstra causalidade. Se coletarmos apenas dias quentes, talvez a relação não funcione no inverno. Imagine dois estudantes que acertam uma prova conhecida: um decorou respostas, o outro aprendeu a resolver problemas semelhantes. Uma prova inédita permite distingui-los. Treino, validação e teste cumprem papéis parecidos.\nAlém de regressão, há aprendizado supervisionado de categorias, agrupamento sem rótulos e aprendizado por reforço, em que ações são avaliadas por recompensas. A tarefa determina quais dados e avaliações fazem sentido. Se o objetivo for encontrar grupos de clientes, não precisamos de uma resposta correta por cliente; se for prever o consumo de amanhã, precisamos de observações históricas e de uma avaliação que respeite o tempo. A qualidade do aprendizado depende da escolha dos exemplos tanto quanto da arquitetura.",
+              "A prediction begins with a hypothesis about the world. Estimating consumption from temperature assumes a useful relationship but does not establish causation. If we collect only hot days, that relationship may fail in winter. Imagine two students acing a familiar exam: one memorized answers, the other learned to solve similar problems. An unseen exam distinguishes them. Training, validation and test sets play similar roles.\nBeyond regression, supervised learning can predict categories, clustering finds groups without labels, and reinforcement learning evaluates actions through rewards. The task determines which data and evaluations make sense. Finding customer groups does not require a correct answer for each customer; forecasting tomorrow's consumption needs historical observations and time-aware evaluation. Learning quality depends on example selection as much as architecture."
             ]
           ]
         ],
@@ -290,6 +320,12 @@
               "Cumulative review and solution",
               "Se o teste recebe a média calculada usando todos os dados, há vazamento mesmo sem usar rótulos? Sim: a distribuição futura participou da transformação. Se o gradiente de w vale -17, aumentar w localmente reduz J. Antes de redes neurais, confirme shapes e diferenças finitas do capítulo anterior. [4,5]",
               "If the test uses a mean fitted on all data, is there leakage even without labels? Yes: the future distribution participated in preprocessing. If the w gradient is -17, increasing w locally reduces J. Before neural networks, confirm shapes and finite differences from the preceding chapter. [4,5]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 03, registre w, b e MSE iniciais e finais. Compare com y=2x+1 e alvo 9 para x=4. Repita com diferentes taxas e a mesma inicialização. Separe exemplos inéditos antes de introduzir ruído e ajuste normalização somente no treino. Experimente uma regressão com duas features e L2.",
+              "In Lab 03, record initial and final w, b and MSE. Compare with y=2x+1 and target 9 at x=4. Repeat with different rates and identical initialization. Hold out unseen examples before introducing noise and fit normalization on training only. Try two-feature regression with L2."
             ]
           ]
         ]
@@ -326,6 +362,12 @@
               "Bridge to intermediate and advanced material",
               "A regressão logística combina a transformação afim do capítulo 2 com a sigmoide. A seguir, derive a perda binária e seu gradiente, compare classes e limiares e estude calibração e decisões de custo desigual. Não interprete toda probabilidade como confiança calibrada.",
               "Logistic regression combines chapter 2's affine map with sigmoid. Next derive binary loss and its gradient, compare classes and thresholds, and study calibration and unequal-cost decisions. Do not interpret every probability as calibrated confidence."
+            ],
+            [
+              "Uma previsão não é uma autorização",
+              "Prediction is not authorization",
+              "Quando um sistema encontra uma categoria provável, é tentador agir imediatamente. Porém, errar uma fotografia tem consequências diferentes de bloquear uma transação legítima. A previsão é uma estimativa; a decisão considera custos e permissões. Imagine mil equipamentos, dos quais dez têm defeito. Dizer que todos estão normais produz alta acurácia, mas não encontra defeito algum. Precisão pergunta quantos alertas eram corretos; recall pergunta quantas falhas foram encontradas.\nA matriz de confusão revela o que uma única porcentagem esconde. Aumentar um limiar de alerta pode reduzir os alarmes falsos e, ao mesmo tempo, deixar passar falhas reais. Não há limiar universalmente ideal. Em uma previsão de chuva, por exemplo, a mesma probabilidade pode justificar levar um guarda-chuva, mas não cancelar um evento. Escolher métricas e políticas faz parte da definição do problema, não apenas do relatório final.",
+              "When a system finds a likely category, it is tempting to act immediately. Yet misclassifying a photograph differs from blocking a legitimate transaction. Prediction is an estimate; decisions consider costs and permissions. Imagine a thousand devices, ten of which are faulty. Calling all normal yields high accuracy but detects no faults. Precision asks how many alerts were correct; recall asks how many faults were found.\nA confusion matrix reveals what one percentage hides. Raising an alert threshold may reduce false alarms while missing real faults. No threshold is universally ideal. In a rain forecast, for example, the same probability may justify taking an umbrella but not canceling an event. Choosing metrics and policies is part of problem definition, not merely final reporting."
             ]
           ]
         ],
@@ -380,6 +422,12 @@
               "Lab and review",
               "Lab 04 gera duas distribuições gaussianas com médias 0 e 3, sementes distintas para treino e teste. Refaça com distância 1 entre médias; a sobreposição aumenta e as métricas devem cair. Varie o limiar, registre FP e FN, e não ajuste o limiar pelo teste final. Exercício: TP=8, FP=2, FN=12, TN=78. Resposta: precision=0.8, recall=0.4, F1=0.533. Compare à regressão: a classificação estima uma distribuição e usa entropia cruzada; regressão estima valor contínuo e usa erro como MSE. [4,5]",
               "Lab 04 generates two Gaussian distributions with means 0 and 3, with separate training and test seeds. Repeat with mean distance 1; overlap grows and metrics should decline. Vary the threshold, record FP and FN, and do not tune the threshold on the final test. Exercise: TP=8, FP=2, FN=12, TN=78. Answer: precision=0.8, recall=0.4, F1=0.533. Compare with regression: classification estimates a distribution and uses cross-entropy; regression estimates a continuous value and uses an error such as MSE. [4,5]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 04, preserve linhas reais e colunas previstas. Recalcule as métricas e varie o limiar em validação, sem retreinar. Observe FP e FN. Documente denominadores zero. Reduza a distância entre médias gaussianas e explique por que aumenta a sobreposição.",
+              "In Lab 04, preserve actual rows and predicted columns. Recalculate metrics and vary thresholds on validation without retraining. Observe FP and FN. Document zero denominators. Reduce distance between Gaussian means and explain why overlap increases."
             ]
           ]
         ]
@@ -416,6 +464,12 @@
               "Bridge to intermediate and advanced material",
               "Por que não empilhar somente somas e produtos? Porque mapas afins compostos continuam afins. A ativação não linear permite representar XOR. Em seguida prove essa limitação, calcule forward e backward com a regra da cadeia e exporte os nove parâmetros do Lab 05.",
               "Why not stack only sums and products? Composed affine maps remain affine. Nonlinear activation makes XOR representable. Next prove this limitation, calculate forward and backward using the chain rule, and export Lab 05's nine parameters."
+            ],
+            [
+              "Por dentro de uma rede que aprende",
+              "Inside a learning network",
+              "Uma rede neural lembra uma linha de produção. Uma estação transforma ingredientes, outra combina resultados e a última entrega o prato. Se a qualidade for ruim, precisamos descobrir quais etapas contribuíram. Na rede, as operações são matemáticas e os pesos ajustáveis. A ativação não linear impede que muitas camadas sejam apenas uma transformação linear disfarçada. A retropropagação calcula como mudanças nos parâmetros influenciariam a perda; o otimizador modifica os valores.\nA rede não começa com uma enciclopédia de conhecimentos. O treino altera números para resolver um objetivo. Uma rede treinada para reconhecer gatos não adquire automaticamente a habilidade de traduzir frases. A função de perda define o que se considera um bom resultado, e os dados delimitam o que poderá ser aprendido. Essa distinção explica por que dois modelos com arquitetura igual podem ter comportamentos muito diferentes.",
+              "A neural network resembles a production line. One station transforms ingredients, another combines results and the last serves the meal. If quality is poor, we must identify which stages contributed. In a network, operations are mathematical and weights adjustable. Nonlinear activation prevents many layers from becoming merely a disguised linear transformation. Backpropagation calculates how parameter changes would influence loss; the optimizer modifies values.\nA network does not begin with an encyclopedia of knowledge. Training changes numbers to solve an objective. A network trained to recognize cats does not automatically acquire translation skills. The loss function defines what counts as a good result, and data delimit what can be learned. This distinction explains why two models with identical architecture can behave very differently."
             ]
           ]
         ],
@@ -470,6 +524,12 @@
               "Lab and review",
               "Observe loss e as quatro probabilidades; o programa verifica classes e exporta weights.h. Experimente remover uma unidade oculta; a capacidade pode deixar de ser suficiente para XOR. Mude a semente e compare convergência. Teste um peso com diferenças centrais como no Lab 02. Pergunta: por que o firmware não precisa de backpropagation? Ele só calcula h e p com pesos fixos. Pergunta: treinar em quatro exemplos prova generalização? Não: XOR tem domínio discreto conhecido e o teste cobre a tabela; problemas reais têm distribuições e domínios diferentes. [4,5]",
               "Observe loss and the four probabilities; the program checks classes and exports weights.h. Try removing one hidden unit; capacity may no longer suffice for XOR. Change the seed and compare convergence. Check a weight with central differences as in Lab 02. Why does firmware not need backpropagation? It only computes h and p with fixed weights. Does training on four samples prove generalization? No: XOR has a known discrete domain and testing covers the table; real problems have different distributions and domains. [4,5]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "Execute Lab 05 no próprio diretório, preserve weights.h e registre as quatro probabilidades. Compare a derivada de um peso oculto com diferença central antes do SGD. Mude a semente e observe convergência. XOR verifica representação, não generalização real.",
+              "Run Lab 05 in its own directory, preserve weights.h and record four probabilities. Compare one hidden-weight derivative against a central difference before SGD. Change seed and observe convergence. XOR verifies representation, not real generalization."
             ]
           ]
         ]
@@ -506,6 +566,12 @@
               "Bridge to intermediate and advanced material",
               "O aprofundamento explica por que gradientes se tornam pequenos ou grandes ao atravessar camadas, como inicialização, normalização e residuals ajudam, e como SGD, momentum e Adam se comportam em uma função mal condicionada. Antes de otimizar, verifique o gradiente.",
               "The deeper material explains why gradients become small or large across layers, how initialization, normalization and residuals help, and how SGD, momentum and Adam behave on an ill-conditioned function. Before optimizing, check the gradient."
+            ],
+            [
+              "Por que profundidade exige cuidado",
+              "Why depth requires care",
+              "Mais camadas oferecem novas possibilidades de representação, mas também tornam o treinamento delicado. Imagine uma mensagem passando por uma longa cadeia de pessoas: se cada uma repete apenas uma parte, a informação enfraquece; se exagera, distorce-se. Gradientes também podem diminuir ou crescer através das camadas. Inicialização, normalização e caminhos residuais ajudam a manter o fluxo.\nO otimizador define como usar essa informação. É como ajustar várias partes de uma câmera: foco, exposição e contraste podem exigir intensidades diferentes. Uma configuração ruim pode produzir resultados instáveis mesmo com dados adequados. Nenhum otimizador garante a melhor solução para todo problema. É necessário acompanhar a perda de treino, a avaliação em exemplos inéditos e os custos de memória e tempo. Uma rede maior só vale a pena quando melhora um objetivo relevante.",
+              "More layers offer representational possibilities but also make training delicate. Imagine a message passing through a long chain of people: if each repeats only part, information weakens; if each exaggerates, it distorts. Gradients can likewise shrink or grow through layers. Initialization, normalization and residual paths help maintain flow.\nThe optimizer determines how to use this information. It resembles adjusting several camera settings: focus, exposure and contrast may require different adjustment intensities. Poor settings may produce unstable results even with suitable data. No optimizer guarantees the best solution to every problem. Monitor training loss, evaluation on unseen examples, and memory and time costs. A larger network is worthwhile only when it improves a relevant objective."
             ]
           ]
         ],
@@ -560,6 +626,12 @@
               "Diagnosis and cumulative review",
               "Registre loss de treino e validação, norma de gradiente e tempo por passo. Se loss vira NaN, inspecione logits, divisões e taxa. Se treino cai e validação piora, investigue sobreajuste/vazamento. Se ambos estão altos, confira representação, labels e capacidade. Exercício: primeiro passo Adam com g=10 e eta=0.01, momentos zero, eps desprezível. mhat=10, vhat=100; atualização=-0.01. Compare com SGD, atualização=-0.1. Analogia: momentum é inércia de uma bola numa ravina; Adam ajusta o comprimento do passo por coordenada. Reutilize o gradient check de XOR antes de escalar.",
               "Record training and validation loss, gradient norm and time per step. If loss becomes NaN, inspect logits, divisions and rate. If training falls while validation worsens, investigate overfitting/leakage. If both are high, check representation, labels and capacity. Exercise: first Adam step with g=10 and eta=0.01, zero moments and negligible eps. mhat=10, vhat=100; update=-0.01. Compare SGD's update=-0.1. Analogy: momentum is a ball's inertia in a ravine; Adam adjusts step length per coordinate. Reuse XOR gradient checking before scaling."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 06, compare J por passo. A Hessiana tem curvaturas 2 e 200; uma taxa pode ser lenta em x e instável em y. Registre hiperparâmetros. Clipping global preserva direção; clipping por componente pode alterá-la. Lab 14 usa este último.",
+              "In Lab 06, compare J per step. Hessian curvatures are 2 and 200; one rate may be slow in x and unstable in y. Record hyperparameters. Global clipping preserves direction; componentwise clipping may change it. Lab 14 uses the latter."
             ]
           ]
         ]
@@ -596,6 +668,12 @@
               "Bridge to intermediate and advanced material",
               "Em seguida calcule taxa de amostragem, duração e bins de frequência; derive DFT, aliasing e dimensões de convolução. Relacione o número de operações e a memória de ativações aos limites do ESP32, retomando os capítulos 1 e 2.",
               "Next calculate sample rate, duration and frequency bins; derive DFT, aliasing and convolution dimensions. Relate operation counts and activation memory to ESP32 limits, revisiting chapters 1 and 2."
+            ],
+            [
+              "A realidade que cabe numa janela",
+              "Reality inside a window",
+              "Um sensor registra medições em instantes separados, e a escolha desses instantes determina quais detalhes permanecem. Amostras distantes podem esconder mudanças rápidas ou criar um ritmo aparente enganoso. Uma janela longa reúne mais contexto, mas aumenta a espera; uma curta responde cedo, porém pode perder o padrão.\nDois motores podem ter vibrações com médias semelhantes e ritmos diferentes. Intensidade e frequência respondem a perguntas distintas. Um filtro pode destacar mudanças, suavizar ruído ou reconhecer padrões locais, dependendo dos seus valores. Em imagens, o mesmo princípio examina regiões vizinhas. Em áudio, pequenas janelas permitem acompanhar frequências ao longo do tempo. Processar sinais é construir uma representação útil para a tarefa; uma rede não consegue garantir a recuperação de informação que nunca foi medida.",
+              "A sensor records measurements at separate moments, and their timing determines which details remain. Widely spaced samples may hide rapid changes or create misleading apparent rhythms. A long window gathers more context but increases waiting time; a short one responds early yet may miss the pattern.\nTwo motors can have vibrations with similar means and different rhythms. Intensity and frequency answer different questions. A filter can highlight changes, smooth noise or recognize local patterns, depending on its values. In images, the same principle examines neighboring regions. In audio, short windows track frequencies over time. Signal processing builds a useful representation for the task; a network cannot guarantee recovery of information never measured."
             ]
           ]
         ],
@@ -650,6 +728,12 @@
               "Lab and cumulative review",
               "Treine a classificação de senoides com três features: média, RMS e diferença média. Mude frequência, ruído e amplitude; crie semente independente para avaliação (o programa base usa a sequência de PRNG contínua). Compare features com DFT. Em dados reais, agrupe janelas da mesma gravação no mesmo split: janelas sobrepostas não são observações independentes. Analogia: o kernel é um estêncil que percorre a imagem procurando a mesma borda. Pergunta: por que uma convolução pode consumir muita RAM mesmo com poucos pesos? Resposta: mapas de ativação são grandes; os parâmetros são compartilhados, mas a saída ocupa espaço por posição. Essa é a ponte entre álgebra, classificação e hardware.",
               "Train sine-wave classification using three features: mean, RMS and average difference. Change frequency, noise and amplitude; create an independent evaluation seed (the base program uses one continuous PRNG stream). Compare features with DFT. For real data, keep windows from the same recording in the same split: overlapping windows are not independent observations. Analogy: the kernel is a stencil scanning the image for the same edge. Why can convolution consume substantial RAM with few weights? Activation maps are large; parameters are shared but output uses memory per position. This bridges algebra, classification and hardware."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 07, modifique amplitude e frequência separadamente e observe RMS e diferença média. Gere senoides com aliasing na mesma taxa. Calcule memória de janelas e ativações; em aquisição real, registre frequência efetiva e jitter.",
+              "In Lab 07, change amplitude and frequency separately and observe RMS and mean differences. Generate sine waves aliasing at the same rate. Calculate window and activation memory; in real acquisition record effective rate and jitter."
             ]
           ]
         ]
@@ -686,6 +770,12 @@
               "Bridge to intermediate and advanced material",
               "No aprofundamento, compare features manuais e Conv1D, estime latência e memória e separe sessões de treino e teste. O Lab 08 comprova apenas comportamento em simulação. A aquisição real exige sensor compatível, dados de diferentes orientações e testes independentes.",
               "In the deeper material compare hand-engineered features with Conv1D, estimate latency and memory, and separate training and test sessions. Lab 08 demonstrates only simulated behavior. Real acquisition needs a compatible sensor, data from different orientations and independent tests."
+            ],
+            [
+              "Reconhecer também significa saber rejeitar",
+              "Recognition also means knowing when to reject",
+              "Imagine um videogame que percebe movimentos da mão. O gesto parece simples para nós, mas para um dispositivo é uma série de leituras influenciada por velocidade, orientação e gravidade. Se coletarmos somente dois gestos, qualquer movimento desconhecido poderá ser encaixado em uma das classes. Repouso e movimentos comuns são exemplos importantes.\nO aprendizado de padrões temporais também aparece em esportes, interfaces de acessibilidade, análise de movimento e monitoramento industrial. Um modelo pode resumir cada trecho por características escolhidas ou aprender filtros temporais. Em ambos os casos, dados de diferentes pessoas e sessões ajudam a verificar se o padrão aprendido é robusto. A rejeição de entradas desconhecidas não garante segurança, mas evita tratar toda observação como se pertencesse às categorias previstas.",
+              "Imagine a video game sensing hand movement. A gesture seems simple to us, but for a device it is a series of readings influenced by speed, orientation and gravity. If we collect only two gestures, any unfamiliar movement may be assigned to one of the classes. Rest and ordinary motions are important examples.\nLearning temporal patterns also appears in sports, accessibility interfaces, movement analysis and industrial monitoring. A model may summarize each segment with selected features or learn temporal filters. In either case, data from different people and sessions help verify robustness. Rejecting unfamiliar inputs does not guarantee safety, but avoids treating every observation as if it belonged to expected categories."
             ]
           ]
         ],
@@ -740,6 +830,12 @@
               "Review and solution",
               "A 100 Hz, uma janela de 64 amostras dura 0.64 s; com stride 16, uma decisão ocorre a cada 0.16 s, depois de preencher a janela. Latência real inclui aquisição, pré-processamento e inferência. Pergunta: por que 200 janelas sobrepostas da mesma gravação não substituem 200 sessões? Porque compartilham eventos e ruído, violando independência. Pergunta: qual técnica do capítulo de classificação evita confundir precisão com confiabilidade? Matriz de confusão, métricas por classe e avaliação agrupada. O produto desta etapa é um classificador de padrão, não uma linguagem.",
               "At 100 Hz, a 64-sample window lasts 0.64 s; with stride 16, a decision occurs every 0.16 s after filling the window. Real latency includes acquisition, preprocessing and inference. Why do 200 overlapping windows from one recording not replace 200 sessions? They share events and noise, violating independence. Which technique from classification prevents confusing accuracy with reliability? Confusion matrices, per-class metrics and grouped evaluation. The product of this stage is a pattern classifier, not a language model."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 08, varie ruído e inverta eixos apenas em avaliação. Separe sessões completas antes de criar janelas reais. Compare RMS por eixo com magnitude e features temporais. Reporte resultados sintéticos e reais separadamente; aquisição física é extensão.",
+              "In Lab 08, vary noise and swap axes only in evaluation. Split full sessions before creating real windows. Compare per-axis RMS with magnitude and temporal features. Report synthetic and real results separately; physical acquisition is an extension."
             ]
           ]
         ]
@@ -776,6 +872,12 @@
               "Bridge to intermediate and advanced material",
               "Use a convolução do capítulo 7 para calcular mapas e parâmetros de CNN. Compare filtros densos e separáveis e contabilize memória de pixels e ativações. Só depois avance para câmeras e validação real, distinguindo o baseline sintético de detecção ou segmentação.",
               "Use chapter 7's convolution to calculate CNN maps and parameters. Compare dense and separable filters and account for pixel and activation memory. Only then move to cameras and real validation, distinguishing the synthetic baseline from detection or segmentation."
+            ],
+            [
+              "A máquina vê padrões, não intenções",
+              "Machines see patterns, not intentions",
+              "Uma fotografia parece uma cena contínua, mas é registrada como intensidades e cores em uma grade. Redimensionar, recortar e normalizar modifica a informação disponível. Imagine treinar reconhecimento de chaves usando apenas fotos de chaves sobre uma toalha azul e outros objetos sobre toalha branca. O modelo pode aprender o fundo em vez da chave. Mudar a toalha revela o atalho.\nReconhecer uma imagem inteira, localizar objetos e delimitar suas regiões são problemas distintos. Uma câmera de trânsito pode precisar localizar vários carros; uma aplicação de fotografias pode precisar apenas de uma categoria; uma ferramenta de edição pode precisar delimitar cada pixel. A arquitetura e a avaliação devem refletir essa necessidade. Filtros convolucionais e Transformers de visão são maneiras diferentes de construir representações, e nenhuma delas dispensa dados representativos.",
+              "A photograph looks continuous but is recorded as intensities and colors in a grid. Resizing, cropping and normalization change available information. Imagine training key recognition using only pictures of keys on blue cloth and other objects on white cloth. The model may learn background instead of keys. Changing cloth reveals the shortcut.\nRecognizing a whole image, locating objects and outlining regions are distinct problems. A traffic camera may need to locate several cars; a photo application may need only a category; an editing tool may need pixel boundaries. Architecture and evaluation should reflect that need. Convolutional filters and vision Transformers are different ways to build representations, and neither eliminates the need for representative data."
             ]
           ]
         ],
@@ -830,6 +932,12 @@
               "Cumulative review",
               "Exercício: uma entrada 28x28x1 passa por 8 filtros 3x3 sem padding, stride 1. Saída=26x26x8, pesos=8*(9+1)=80; ativações FP32=21632 bytes. O cálculo retoma o capítulo de sinais. Por que separar fotos quase idênticas do mesmo objeto entre treino/teste é ruim? A rede pode memorizar a cena; dividir por objeto e sessão testa generalização melhor. Compare a CNN proposta ao baseline dx/dy em custo e métricas, e só escolha CNN se houver ganho comprovado.",
               "Exercise: a 28x28x1 input passes through 8 3x3 filters without padding, stride 1. Output=26x26x8, weights=8*(9+1)=80; FP32 activations=21632 bytes. This revisits the signal chapter. Why is splitting nearly identical pictures of one object across train/test bad? The network may memorize the scene; object/session splits test generalization better. Compare proposed CNN with the dx/dy baseline in cost and metrics; choose CNN only if improvement is demonstrated."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 08, uma linha vertical interior perfeita tem feature horizontal 16/56 e vertical zero. Teste uma diagonal fora das classes. Em imagens reais, agrupe quase duplicatas, preserve divisão por objeto/sessão e registre HWC ou CHW. Não confunda linhas sintéticas com detecção real.",
+              "In Lab 08, a perfect interior vertical line has horizontal feature 16/56 and vertical zero. Test an out-of-class diagonal. In real images, group near-duplicates, split by object/session and record HWC or CHW. Do not confuse synthetic lines with real detection."
             ]
           ]
         ]
@@ -866,6 +974,12 @@
               "Bridge to intermediate and advanced material",
               "A etapa técnica formaliza z-score, estatísticas robustas, covariância, autoencoders e modelos temporais. Reutilize a matriz de confusão do capítulo 4 e compare frequência de alertas por janela e por evento; considere drift e prevalência rara.",
               "The technical stage formalizes z-scores, robust statistics, covariance, autoencoders and temporal models. Reuse chapter 4's confusion matrix and compare alert frequency per window and per event; consider drift and rare prevalence."
+            ],
+            [
+              "Quando o normal muda de significado",
+              "When normal changes meaning",
+              "Uma geladeira pode consumir mais energia por alguns minutos após a porta ficar aberta. O mesmo consumo mantido durante uma noite inteira talvez mereça investigação. Uma observação isolada não conta toda a história; duração, horário e estado do equipamento ajudam a interpretá-la.\nUm detector de anomalias é como um observador que percebe quando algo sai do padrão, mas não necessariamente conhece a causa. Ele pode identificar uma vibração incomum sem saber qual peça está desgastada. A referência pode vir de estatísticas simples, previsões temporais ou representações aprendidas. A escolha depende da disponibilidade de exemplos normais e falhas. Um comportamento raro não é automaticamente ruim, e um comportamento frequente não é automaticamente saudável. Transformar o alerta em diagnóstico exige evidências adicionais.",
+              "A refrigerator may consume more energy for a few minutes after its door is opened. The same consumption lasting all night may warrant investigation. An isolated observation does not tell the whole story; duration, time and equipment state help interpret it.\nAn anomaly detector resembles an observer noticing departures without necessarily knowing their cause. It may identify unusual vibration without knowing which part is worn. The baseline may come from simple statistics, temporal forecasts or learned representations. The choice depends on available normal and fault examples. Rare behavior is not automatically bad, and frequent behavior is not automatically healthy. Turning alerts into diagnoses requires additional evidence."
             ]
           ]
         ],
@@ -920,6 +1034,12 @@
               "Cumulative review and answer",
               "Se prevalência é 1%, recall 90%, FPR 5%, em 10000 eventos há 90 TP e 495 FP; precision=90/585=15.38%. Isso recupera métricas e mostra por que um detector com boa recall pode gerar fadiga. Pergunta: quando escolher autoencoder em vez de z-score? Quando relações multivariadas e não lineares justificam complexidade e há dados normais representativos, com ganho em avaliação temporal. Não confunda detecção de anomalia com diagnóstico causal ou previsão de tempo até falha.",
               "If prevalence is 1%, recall 90%, FPR 5%, in 10000 events there are 90 TP and 495 FP; precision=90/585=15.38%. This revisits metrics and shows why a high-recall detector can cause alert fatigue. When choose an autoencoder over z-score? When multivariate nonlinear relationships justify complexity and representative normal data exists, with gain on temporal evaluation. Do not confuse anomaly detection with causal diagnosis or prediction of remaining useful life."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 08, estime baseline só com normais. Reduza deslocamento de anomalias e compare recall e FP. Simule drift e regra de três janelas consecutivas. Registre atraso e falsos alertas por evento. Trate sigma zero e compare mediana/MAD.",
+              "In Lab 08, estimate the baseline from normal samples only. Reduce anomaly shift and compare recall and FP. Simulate drift and a three-consecutive-window rule. Record delay and false alerts per event. Handle zero sigma and compare median/MAD."
             ]
           ]
         ]
@@ -956,6 +1076,12 @@
               "Bridge to intermediate and advanced material",
               "Aprofunde janelas Hann, DFT, log-mel, MFCC, datasets por locutor e rejeição de comandos desconhecidos. A captura de voz real e ASR não estão implementados no laboratório; não confunda as métricas de tons sintéticos com qualidade de reconhecimento de fala.",
               "Study Hann windows, DFT, log-mel, MFCC, speaker-separated datasets and rejection of unknown commands. Real voice capture and ASR are not implemented in the lab; do not confuse synthetic-tone metrics with speech recognition quality."
+            ],
+            [
+              "A fala é uma história que se desenrola no tempo",
+              "Speech is a story unfolding in time",
+              "Ouvir uma palavra é perceber uma sequência de sons. O microfone registra mudanças de pressão, mas não entrega letras prontas. Um sistema de reconhecimento transforma ondas em representações que revelam características e associa padrões a palavras ou unidades de texto. Reconhecer uma palavra isolada é um problema menor que transcrever uma conversa inteira.\nImagine duas pessoas dizendo a mesma palavra, uma perto do microfone e outra do outro lado da sala. As ondas não são idênticas, embora o pedido possa ser semelhante. Gravações representativas precisam incluir sotaques, velocidades, distâncias e ruídos diversos. Um assistente de voz ainda combina reconhecimento de fala, interpretação da linguagem e, eventualmente, síntese de áudio. Essas funções podem usar modelos separados. Uma transcrição correta não garante que a intenção tenha sido compreendida.",
+              "Hearing a word means perceiving a sequence of sounds. A microphone records pressure changes but does not supply ready-made letters. A recognition system transforms waves into representations revealing features and associates patterns with words or text units. Recognizing an isolated keyword is a smaller problem than transcribing an entire conversation.\nImagine two people saying the same word, one close to the microphone and another across the room. Their waves differ even if the request is similar. Representative recordings need accents, speeds, distances and varied noise. A voice assistant also combines speech recognition, language interpretation and possibly audio synthesis. These functions may use separate models. Correct transcription does not guarantee that intent was understood."
             ]
           ]
         ],
@@ -1010,6 +1136,12 @@
               "Review and success criteria",
               "Exercício: 2 segundos mono a 16 kHz e PCM16 ocupam 64000 bytes de amostras, sem cabeçalho WAV. Para reduzir RAM, processe janelas em buffer circular. O classificador de tons não recebe letras e não pode gerar transcrição. No projeto final, texto é entrada inicial; voz exige KWS ou ASR treinado/testado separadamente. Um wake word e confirmação podem reduzir acionamentos acidentais, mas não garantem segurança. Meça recall por comando, rejeição UNKNOWN e falsos acionamentos por hora em áudio contínuo. [10]",
               "Exercise: 2 seconds of mono 16 kHz PCM16 take 64000 bytes of samples, excluding WAV header. To reduce RAM, process windows in a ring buffer. The tone classifier receives no letters and cannot produce transcripts. In the capstone, text is initial input; voice needs separately trained/tested KWS or ASR. A wake word and confirmation can reduce accidental actuation but do not guarantee safety. Measure per-command recall, UNKNOWN rejection and false triggers per hour in continuous audio. [10]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 13, bins 8 e 32 equivalem a 250 e 1000 Hz para fs=8000 e N=256. Varie fase, amplitude, ruído e frequência. Para extensão, valide WAV PCM, separe locutores e sessões e compare features log-mel. Tons não validam fala.",
+              "In Lab 13, bins 8 and 32 equal 250 and 1000 Hz for fs=8000 and N=256. Vary phase, amplitude, noise and frequency. For an extension, validate PCM WAV, separate speakers and sessions and compare log-mel features. Tones do not validate speech."
             ]
           ]
         ]
@@ -1046,6 +1178,12 @@
               "Bridge to intermediate and advanced material",
               "Em seguida compare palavras, bytes e BPE, calcule tamanho de tabelas, similaridade e entropia cruzada, e aprenda por que um bigrama perde contexto distante. Isso prepara os tensores e o objetivo de próximo token usados no Transformer.",
               "Next compare words, bytes and BPE, calculate table sizes, similarity and cross-entropy, and learn why bigrams lose distant context. This prepares the tensors and next-token objective used in Transformers."
+            ],
+            [
+              "A distância entre letras e significado",
+              "The distance between letters and meaning",
+              "Ao escrever uma frase, enxergamos palavras e relações gramaticais. Para o computador, o primeiro passo é uma representação numérica. O tokenizador decide como dividir texto e atribuir identificadores. Esses IDs são rótulos arbitrários; a tabela de embeddings oferece vetores que podem aprender relações estatísticas.\nPense em banco de praça e banco de dinheiro. O mesmo token pode aparecer em contextos muito diferentes. Seu embedding inicial pode ser igual, mas transformações posteriores podem criar representações dependentes do contexto. Por isso, o sentido não se resume a uma posição no dicionário. NLP inclui tarefas como classificação de texto, tradução, extração de entidades, busca semântica e geração. Nem todas precisam de um LLM; às vezes uma abordagem simples e especializada é mais adequada.",
+              "When writing a sentence, we see words and grammatical relationships. For a computer, the first step is numeric representation. The tokenizer decides how to split text and assign identifiers. IDs are arbitrary labels; the embedding table provides vectors that may learn statistical relationships.\nThink of bank as a river bank or a financial institution. The same token may occur in very different contexts. Its initial embedding may be identical, but later transformations can create context-dependent representations. Meaning therefore cannot be reduced to dictionary position. NLP includes text classification, translation, entity extraction, semantic search and generation. Not all require an LLM; sometimes a simple specialized approach is more suitable."
             ]
           ]
         ],
@@ -1100,6 +1238,12 @@
               "Cumulative review",
               "Um vocabulário de 50000 tokens com d=768 tem 38.4 milhões de valores só na tabela. Qual o custo FP16? 76.8 MB decimais. Se loss=ln(4), perplexity=4; não significa exatamente quatro palavras possíveis em cada posição. Pergunta: por que um bigrama não aprende dependências distantes? A condição é só o token anterior. O Transformer utiliza atenção para acessar posições relevantes, e seus pesos são aprendidos por gradientes como no MLP.",
               "A vocabulary of 50000 tokens with d=768 has 38.4 million values in its table alone. FP16 cost? 76.8 decimal MB. If loss=ln(4), perplexity=4; this does not mean exactly four possible words at each position. Why cannot a bigram learn long dependencies? It conditions only on the previous token. A Transformer uses attention to access relevant positions, and its weights are learned by gradients as in the MLP."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 09, confirme que cada linha de transições suavizadas soma um. Reserve texto antes de criar contagens e compare entropia cruzada com uniforme. Como extensão, implemente BPE determinístico e testes de acentos, espaços e tokens desconhecidos. Lab 14 usa palavras, não BPE.",
+              "In Lab 09, verify each smoothed transition row sums to one. Hold out text before counting and compare cross-entropy against uniform. As an extension, implement deterministic BPE and tests for accents, whitespace and unknown tokens. Lab 14 uses words, not BPE."
             ]
           ]
         ]
@@ -1136,6 +1280,12 @@
               "Bridge to intermediate and advanced material",
               "Agora derive Q, K, V, produto escalar escalado, softmax, máscara, multi-head e FFN. Na parte avançada calcule custo quadrático, parâmetros e gradientes da atenção. O Lab 10 usa um modelo minúsculo com diferenças finitas; Lab 14 aplica backward analítico.",
               "Now derive Q, K, V, scaled dot products, softmax, masking, multi-head and FFN. In advanced material calculate quadratic cost, parameters and attention gradients. Lab 10 uses a tiny finite-difference model; Lab 14 applies analytic backward."
+            ],
+            [
+              "A atenção como uma conversa entre posições",
+              "Attention as a conversation between positions",
+              "Leia: a lâmpada do quarto está acesa, mas a da sala está apagada. Para responder sobre o quarto, precisamos relacionar o ambiente com a parte correta. Um Transformer oferece operações que combinam informações de posições diferentes, com projeções aprendidas em vez de regras escritas para cada relação linguística.\nA analogia da biblioteca ajuda, mas tem limite: uma busca devolve documentos identificáveis, enquanto a atenção combina vetores ponderados e encaminha o resultado para outras transformações. As queries indicam o que uma posição procura; keys são representações para comparação; values carregam a informação combinada. Cabeças diferentes podem enfatizar aspectos distintos, sem garantia de que cada uma tenha um papel humano claro. Uma máscara causal impede acesso a posições futuras durante previsão; a rede feed-forward transforma cada representação. O bloco inteiro, não apenas a atenção, produz o resultado.",
+              "Read: the bedroom lamp is on, but the living room lamp is off. To answer about the bedroom, we need to relate the room to the correct part. A Transformer offers operations combining information across positions, with learned projections rather than handwritten rules for each linguistic relation.\nThe library analogy helps but has a limit: search returns identifiable documents, whereas attention combines weighted vectors and sends the result through more transformations. Queries indicate what a position seeks; keys are representations for comparison; values carry the information being combined. Different heads may emphasize different aspects, without a guarantee that each has a clear human role. A causal mask prevents access to future positions during prediction; the feed-forward network transforms each representation. The full block, not attention alone, produces the outcome."
             ]
           ]
         ],
@@ -1214,6 +1364,12 @@
               "Lab and cumulative review",
               "Lab 10 tem V=4, T=2, d=2, embedding=8, posição=4, projeções Q/K/V/O=16, FFN=8 e saída=8: 44 parâmetros, sem biases/normalização. Prediz o próximo token de oito triplas sintéticas; treinamento usa 88 forwards por gradiente (diferenças centrais), além de avaliações. A geração greedy desliza janela de dois tokens. Modifique exemplos e compare loss; não interprete como linguagem humana. Revise gradiente, embeddings, softmax e residual. O Lab 14 estende a ideia com backward analítico; é um decoder simplificado de tokens de ação, não um LLM geral.",
               "Lab 10 has V=4, T=2, d=2, embeddings=8, positions=4, Q/K/V/O=16, FFN=8 and output=8: 44 parameters without biases/normalization. It predicts the next token of eight synthetic triples; training uses 88 forwards per gradient (central differences), plus evaluations. Greedy generation slides a two-token window. Modify examples and compare loss; do not interpret it as human language. Review gradients, embeddings, softmax and residuals. Lab 14 extends the idea with analytic backward; it is a simplified action-token decoder, not a general LLM."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 10, confira offsets dos 44 parâmetros e soma da softmax. A última posição pode atender a ambas; isso não testa a matriz causal completa. Como extensão, calcule todas as posições e teste invariância a tokens futuros. Compare gradientes Q/K/V por diferenças centrais e execute testes do Lab 14.",
+              "In Lab 10, verify offsets of all 44 parameters and softmax sum. The final position may attend to both tokens; this does not test the full causal matrix. As an extension, compute all positions and test invariance to future tokens. Compare Q/K/V gradients via central differences and run Lab 14 tests."
             ]
           ]
         ]
@@ -1250,6 +1406,12 @@
               "Bridge to intermediate and advanced material",
               "A seguir aprofunde teacher forcing, splits, batches, mixed precision, checkpoints, custo em FLOPs, estados do Adam, paralelismo, SFT, LoRA e RAG. O Lab 14 treina um pequeno preditor de ações; não é pré-treinamento de um LLM geral.",
               "Next study teacher forcing, splits, batches, mixed precision, checkpoints, FLOP cost, Adam states, parallelism, SFT, LoRA and RAG. Lab 14 trains a small action predictor; it is not pretraining a general LLM."
+            ],
+            [
+              "De um corpus a um modelo de linguagem",
+              "From a corpus to a language model",
+              "Um modelo de linguagem aprende regularidades nas sequências que recebe. Ele pode produzir continuações úteis, mas suas probabilidades não são uma base de fatos verificados. A qualidade depende da cobertura, diversidade, limpeza e licença dos dados, da arquitetura e da avaliação.\nÉ útil distinguir três maneiras de oferecer informação. Pré-treinamento altera pesos com muitos exemplos. Ajustes posteriores especializam o comportamento, modificando parâmetros. Recuperação externa fornece documentos durante a consulta sem mudar pesos. Essas abordagens podem se complementar. Modelos generativos ainda podem inventar fatos, repetir vieses ou falhar em perguntas novas. Para avaliar um modelo, não basta observar uma resposta bonita: é necessário medir desempenho em tarefas definidas, testar situações inéditas e verificar respostas com fontes quando a factualidade importa.",
+              "A language model learns regularities in sequences it receives. It may produce useful continuations, but its probabilities are not a database of verified facts. Quality depends on coverage, diversity, cleanliness and licensing of data, architecture and evaluation.\nIt helps to distinguish three ways of supplying information. Pretraining changes weights using many examples. Later tuning specializes behavior by modifying parameters. External retrieval supplies documents at query time without changing weights. These approaches may complement each other. Generative models may still invent facts, reproduce bias or fail on new questions. To evaluate a model, a beautiful answer is not enough: measure performance on defined tasks, test unseen situations and verify against sources when factuality matters."
             ]
           ]
         ],
@@ -1298,6 +1460,12 @@
               "Cumulative exercise and solution",
               "Para P=10 milhões, N=100 milhões, aproximação de treino=6e15 FLOPs. Memória dos estados FP32 com Adam~160 MB, antes de ativações. Por que a inferência usa menos memória? Não precisa gradientes, momentos e ativações de todas as camadas para backward, embora cache KV e buffers continuem. Proponha no PC um corpus pequeno autorizado com tokenizer e Transformer ampliado; meça perplexity de validação, tempo e memória. Compare com bigrama e mantenha avaliação separada. O exercício é extensão, não código de pré-treino de grande escala fornecido.",
               "For P=10 million, N=100 million, estimated training=6e15 FLOPs. FP32 Adam state memory~160 MB before activations. Why does inference use less memory? It needs no gradients, moments or every layer's activations for backward, although KV cache and buffers remain. Propose a small authorized corpus on PC with tokenizer and expanded Transformer; measure validation perplexity, time and memory. Compare with bigram and keep evaluation separate. This is an extension, not supplied large-scale pretraining code."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "Registre corpus, licença, hash, split por documento, tokenizer, seed, parâmetros, batch e tokens vistos. Separe pesos, gradientes, estados Adam e ativações; 16P bytes FP32 exclui ativações. Compare perplexidade usando mesmo tokenizer. Lab 14 treina ação especializada, não um LLM geral.",
+              "Record corpus, license, hash, document split, tokenizer, seed, parameters, batch and tokens seen. Separate weights, gradients, Adam states and activations; 16P FP32 bytes excludes activations. Compare perplexity using the same tokenizer. Lab 14 trains specialized actions, not a general LLM."
             ]
           ]
         ]
@@ -1334,6 +1502,12 @@
               "Bridge to intermediate and advanced material",
               "Aprofunde prefill, decode, cache KV, temperatura, top-k/top-p, contratos de artefato, latência de cauda e throughput. Retome a separação treino/inferência do capítulo 3 e a atenção do capítulo 13. Meça gargalos antes de escolher otimizações.",
               "Study prefill, decode, KV cache, temperature, top-k/top-p, artifact contracts, tail latency and throughput. Revisit chapter 3's training/inference distinction and chapter 13's attention. Measure bottlenecks before choosing optimizations."
+            ],
+            [
+              "Um modelo não é uma aplicação inteira",
+              "A model is not an entire application",
+              "Um arquivo de pesos não responde sozinho a solicitações. Uma aplicação recebe a entrada, converte-a ao formato esperado, executa o modelo, interpreta a saída e devolve uma resposta. Imagine pedir um prato em um restaurante: a cozinha pode ser rápida, mas a espera inclui fila, entrega do pedido e serviço. A latência de uma aplicação também pode ser dominada por etapas externas ao cálculo neural.\nUm gerador de texto trabalha token por token. O contexto inicial é processado e, depois, novas continuações são escolhidas. Um cache pode reaproveitar cálculos, consumindo memória adicional. A temperatura muda a distribuição de escolhas, mas não transforma uma resposta em verdade. Para tarefas que exigem precisão, a aplicação pode validar formato, consultar fontes e rejeitar respostas inadequadas. O modelo é uma peça de um sistema, não o sistema inteiro.",
+              "A weights file does not answer requests by itself. An application receives input, converts it to the expected format, runs the model, interprets output and returns a response. Imagine ordering a meal: the kitchen may be fast, but waiting includes queues, order delivery and service. Application latency may likewise be dominated by stages outside neural computation.\nA text generator works token by token. Initial context is processed, then new continuations are selected. A cache may reuse calculations at the cost of additional memory. Temperature changes the distribution of choices but cannot turn an answer into truth. For accuracy-sensitive tasks, the application may validate formats, consult sources and reject unsuitable responses. The model is one part of a system, not the whole system."
             ]
           ]
         ],
@@ -1382,6 +1556,12 @@
               "Proposed experiment and review",
               "Use go test -bench e time para comparar buffers novos versus reutilizados; se criar benchmark, separe inicialização do loop e registre alocações. Em firmware, micros() mede passagem direta; Serial.printf e USB não devem entrar na mesma medição sem intenção. Compare saída Go e C++ de pesos idênticos; tolerância depende de FP32/FP64. Pergunta: quantos bytes KV usa ao dobrar T? O dobro, enquanto cálculo de atenção densa sobre todo prompt cresce aproximadamente ao quadrado. Pergunta: status de luz deve ser gerado livremente? Não; deve ser obtido de resposta do dispositivo. Essa separação será usada no capstone.",
               "Use go test -bench and time to compare fresh versus reused buffers; if creating a benchmark, separate initialization from the loop and record allocations. In firmware, micros() measures the forward pass; Serial.printf and USB should not enter that measurement unintentionally. Compare Go and C++ outputs using identical weights; tolerance depends on FP32/FP64. How many KV bytes if T doubles? Twice as many, while dense attention over the entire prompt grows roughly quadratically. Should light status be freely generated? No; obtain it from the device response. This separation is used in the capstone."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 14, meça tokenização, forward, validação e comunicação separadamente com aquecimento e frases fixas. Registre p50/p95 e alocações. O classificador não gera texto livre nem tem cache KV. Verifique equivalência após recarga; timeout implica estado desconhecido.",
+              "In Lab 14, measure tokenization, forward, validation and communication separately with warmup and fixed sentences. Record p50/p95 and allocations. The classifier neither generates unrestricted text nor uses KV cache. Verify reload equivalence; timeout means unknown state."
             ]
           ]
         ]
@@ -1418,6 +1598,12 @@
               "Bridge to intermediate and advanced material",
               "Na etapa técnica derive escala, zero point, acumulação e requantização, compare PTQ e QAT e calcule limites de overflow. Depois use roofline para compreender banda, compute e escolha de CPU/GPU/NPU. Lab 11 demonstra reconstrução de pesos, não inferência inteira completa.",
               "In the technical stage derive scale, zero point, accumulation and requantization, compare PTQ and QAT, and calculate overflow limits. Then use roofline to understand bandwidth, compute and CPU/GPU/NPU choice. Lab 11 demonstrates weight reconstruction, not full integer inference."
+            ],
+            [
+              "Menor não é automaticamente melhor",
+              "Smaller is not automatically better",
+              "Todo modelo precisa de espaço para parâmetros e recursos para transformar entradas. Ao reduzir precisão, economizamos representação, mas alteramos números. Se uma previsão está perto de uma fronteira, um pequeno erro pode mudar a categoria. É por isso que quantizar exige comparar qualidade antes e depois.\nImagine transferir uma caixa de ferramentas para uma maleta menor. Talvez tudo caiba, mas o trabalho não ficará necessariamente mais rápido se algumas ferramentas precisarem ser montadas antes do uso. Uma CPU é versátil, uma GPU explora paralelismo e uma NPU acelera operações neurais compatíveis. Um acelerador especializado só ajuda quando as operações e formatos são suportados. Além do tamanho dos pesos, memória de trabalho, largura de banda e energia influenciam o desempenho. A escolha adequada resulta de medições no ambiente real, não apenas da quantidade de bits.",
+              "Every model needs space for parameters and resources to transform inputs. Reducing precision saves representation space but changes numbers. When a prediction is near a boundary, a small error can change its category. Quantization therefore requires comparing quality before and after.\nImagine transferring a toolbox into a smaller case. Everything may fit, but work will not necessarily become faster if some tools require assembly first. A CPU is versatile, a GPU exploits parallelism, and an NPU accelerates compatible neural operations. A specialized accelerator helps only when operations and formats are supported. Besides weight size, working memory, bandwidth and energy affect performance. The appropriate choice follows measurements in the real environment, not just bit count."
             ]
           ]
         ],
@@ -1472,6 +1658,12 @@
               "Review and extension",
               "Implemente dot int8 com acumulador int32 e compare contra float64 com muitas amostras; inclua valores extremos e caso escala zero (todos pesos zero). Refaça XOR quantizando pesos, compare classes e erro absoluto de p. Use tolerância baseada na tarefa; se acurácia cai, considere calibração, grupos ou QAT. Para acelerar, investigue ESP-DSP e ESP-DL somente depois de entender operação. Pergunta: por que reduzir de 32 para 8 bits não garante 4x velocidade? Kernel pode desquantizar para float, memória/acesso podem dominar, hardware pode não ter instruções eficientes. [12]",
               "Implement int8 dot with int32 accumulator and compare against float64 across many samples; include extremes and zero-scale case (all weights zero). Redo XOR with quantized weights and compare classes and absolute p error. Use task-based tolerances; if accuracy falls, consider calibration, groups or QAT. For acceleration, investigate ESP-DSP and ESP-DL only after understanding the operation. Why does 32-to-8-bit reduction not guarantee 4x speed? Kernel may dequantize to float, memory/access may dominate, or hardware may lack efficient instructions. [12]"
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 11, registre erro máximo e médio de reconstrução. Trate max(abs(w))=0 com escala segura e inteiros nulos. Como extensão, implemente produto int8 com acumulador int32 e limite de overflow; compare saídas float. O lab não implementa inferência inteira completa.",
+              "In Lab 11, record maximum and mean reconstruction error. Handle max(abs(w))=0 with a safe scale and zero integers. As an extension, implement int8 dot product with int32 accumulator and overflow bound; compare float outputs. The lab does not implement full integer inference."
             ]
           ]
         ]
@@ -1508,6 +1700,12 @@
               "Bridge to intermediate and advanced material",
               "O aprofundamento trata shapes, contrato de exportação, buffers, heap, tempo de inferência e testes Go/C++. A placa física ainda precisa ser validada pelo estudante. Use somente USB e LED integrado; o projeto seguinte separa o modelo textual no host do atuador.",
               "Deeper material covers shapes, export contracts, buffers, heap, inference time and Go/C++ tests. The physical board still needs learner validation. Use only USB and onboard LED; the next project separates the host text model from the actuator."
+            ],
+            [
+              "Quando o aprendizado sai do computador",
+              "When learning leaves the computer",
+              "A ideia de levar um modelo a um dispositivo pequeno se torna mais clara quando separamos descobrir parâmetros de utilizá-los. A primeira atividade exige muitos exemplos e cálculos repetidos; a segunda aplica operações conhecidas. É como desenvolver uma receita em uma cozinha de testes e enviar medidas a uma cozinha menor. O arquivo de pesos só é útil quando firmware, ordem dos valores e processamento de entradas são equivalentes. Antes de ligar sensores ou atuar, teste entradas conhecidas e compare saídas numéricas. Assim distinguimos falhas do modelo de falhas de comunicação ou hardware.",
+              "Moving a model to a small device becomes clearer when we separate discovering parameters from using them. The first activity requires examples and repeated calculations; the second applies known operations. It resembles developing a recipe in a test kitchen and sending measurements to a smaller kitchen. Weights are useful only when firmware, value ordering and input processing are equivalent. Before connecting sensors or actuating, test known inputs and compare numeric outputs. This distinguishes model faults from communication or hardware faults."
             ]
           ]
         ],
@@ -1562,6 +1760,12 @@
               "Analogy and review",
               "Exportar um modelo é como transferir uma receita com medidas e ordem de etapas; mudar unidades ou trocar ingrediente altera resultado. Exercício: 10000 pesos FP32=40000 bytes, int8=10000 bytes mais metadados. Se 64x64 imagem cinza FP32 entra no modelo, só entrada custa 16384 bytes. Qual deve ser o primeiro teste? Vetores conhecidos e equivalência numérica antes de sensor real. Por que manter classes 0/1 e medir p? Classe pode coincidir apesar de erro numérico crescente; p detecta divergência antes de cruzar limiar. O próximo projeto usa o ESP32 como atuador e executa modelo de linguagem no PC.",
               "Exporting a model is like transferring a recipe with measures and operation order; changing units or swapping ingredients changes the result. Exercise: 10000 FP32 weights=40000 bytes, int8=10000 bytes plus metadata. If a 64x64 grayscale FP32 image enters the model, input alone costs 16384 bytes. First test? Known vectors and numerical equivalence before real sensors. Why retain classes 0/1 and measure p? Classes can match despite rising numerical error; p reveals divergence before crossing threshold. The next project uses the ESP32 as actuator and runs the language model on PC."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 12, preserve quatro probabilidades Go e compare com a serial, inicialmente com tolerância absoluta 1e-4. Confira classes, rejeição de entradas inválidas e reset. Registre heap, tamanho compilado, core e latência sem impressão serial. A placa física exige validação.",
+              "In Lab 12, preserve four Go probabilities and compare with serial output, initially with absolute tolerance 1e-4. Verify classes, invalid input rejection and reset. Record heap, compiled size, core and latency excluding serial printing. Physical board validation is required."
             ]
           ]
         ]
@@ -1598,6 +1802,12 @@
               "Bridge to intermediate and advanced material",
               "A seguir acompanhe o cálculo de parâmetros, SEP, atenção e backward analítico, critérios de rejeição e protocolo USB. Compare com um baseline simples e só então conecte a placa. O resultado de dez exemplos de desenvolvimento não mede robustez geral; voz, REST e hardware de automação real permanecem extensões.",
               "Next follow parameter counts, SEP, attention and analytic backward, rejection criteria and USB protocol. Compare with a simple baseline and only then connect the board. Ten development examples do not measure general robustness; voice, REST and real automation hardware remain extensions."
+            ],
+            [
+              "A casa como sistema de decisões",
+              "The home as a decision system",
+              "Chegamos ao ponto em que os conceitos deixam de parecer peças isoladas. Uma frase é tokenizada; os tokens ganham representações; atenção e pesos aprendidos estimam intenção. Tudo isso ocorre no computador. Um software separado verifica se a intenção pertence às ações permitidas; somente depois a mensagem chega ao ESP32. Pedir para ligar exige alterar estado; perguntar se está ligada exige uma consulta. O modelo não deve inventar o estado. Se a comunicação falhar, o sistema precisa admitir que não sabe. Essa separação mostra que IA útil depende também de contratos, limites e confirmação.",
+              "We have reached the point where concepts stop looking isolated. A sentence is tokenized; tokens gain representations; attention and learned weights estimate intent. All this runs on the computer. Separate software checks whether intent is allowed; only then does a message reach ESP32. Asking to turn on requires changing state; asking whether it is on requires a query. The model must not invent state. If communication fails, the system needs to admit it does not know. This separation shows that useful AI also depends on contracts, limits and confirmation."
             ]
           ]
         ],
@@ -1688,6 +1898,12 @@
               "Final review and completion criterion",
               "Documente: shapes e parâmetros, gradient check, seed, perda, matriz de confusão bruta e com política, checksum do checkpoint, latência, firmware, porta e estado observado. Explique por que weights.h é inferência embarcada no Lab 12, enquanto no Lab 14 pesos ficam no PC. O projeto se conclui quando o estudante reproduz treino, recarrega pesos, testa entradas inéditas, confirma estado simulado e depois valida os comandos na placa real. Se o modelo errar, volte ao dataset, métricas e gradiente; não esconda falhas. A inteligência construída é especializada e reproduzível, não um substituto de assistentes gerais.",
               "Document: shapes and parameters, gradient check, seed, loss, raw and guarded confusion matrices, checkpoint checksum, latency, firmware, port and observed state. Explain why weights.h is embedded inference in Lab 12, while in Lab 14 weights remain on PC. The project is complete when the learner reproduces training, reloads weights, tests unseen inputs, verifies simulated state and then validates commands on the real board. If the model errs, revisit dataset, metrics and gradient; do not hide failures. The intelligence built is specialized and reproducible, not a replacement for general assistants."
+            ],
+            [
+              "Investigue o resultado",
+              "Investigate the result",
+              "No Lab 14, execute teste de gradientes e checkpoint. Crie frases inéditas sem consultar templates, incluindo negações, condições, alvos não suportados e conflitos. Compare modelo bruto e validado; meça atuações indevidas. Teste ON, STATUS, OFF, STATUS e comando inválido no simulador e, posteriormente, no LED físico. Voz e API são extensões.",
+              "In Lab 14, run gradient and checkpoint tests. Create unseen sentences without consulting templates, including negations, conditions, unsupported targets and conflicts. Compare raw and guarded models; measure inappropriate actuation. Test ON, STATUS, OFF, STATUS and invalid commands in simulation and later on the physical LED. Speech and APIs are extensions."
             ]
           ]
         ]
@@ -1767,6 +1983,26 @@
       "The Go Project. Download and install; language documentation.",
       "https://go.dev/doc/install",
       "https://go.dev/doc/"
+    ],
+    [
+      "15",
+      "Google for Developers. Machine Learning Crash Course.",
+      "https://developers.google.com/machine-learning/crash-course"
+    ],
+    [
+      "16",
+      "Google Cloud. Guidelines for developing high-quality predictive ML solutions.",
+      "https://docs.cloud.google.com/architecture/guidelines-for-developing-high-quality-ml-solutions"
+    ],
+    [
+      "17",
+      "Hugging Face. LLM Course.",
+      "https://huggingface.co/learn/llm-course/chapter1/1"
+    ],
+    [
+      "18",
+      "PyTorch. Quantization overview.",
+      "https://docs.pytorch.org/executorch/stable/quantization-overview.html"
     ]
   ]
 }

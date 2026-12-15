@@ -4,7 +4,7 @@ import path from 'node:path';
 function render(source,lang) {
  const pt=lang==="pt", L=pt?0:1, C=pt?2:3;
  const W=595.28,H=841.89,M=47,R=W-M, bodyW=R-M;
- const navy=[.065,.13,.22], teal=[.02,.44,.46], ink=[.12,.18,.24], muted=[.34,.42,.48], pale=[.93,.96,.96], lineColor=[.82,.88,.89], white=[1,1,1];
+ const navy=[.065,.13,.22], teal=[.035,.42,.31], ink=[.12,.18,.24], muted=[.34,.42,.48], pale=[.93,.97,.945], lineColor=[.82,.88,.89], white=[1,1,1];
  const regular=[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
  const bold=[278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584];
  const norm=s=>String(s).replace(/[\u2013\u2014\u2212]/g,"-").replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"').replace(/\u2026/g,"...").replace(/\u00a0/g," ").replace(/\u2192/g,"->").replace(/\u2248/g,"~").replace(/\u2264/g,"<=").replace(/\u2265/g,">=").replace(/\u03c0/g,"pi");
@@ -23,33 +23,35 @@ function render(source,lang) {
  function body(s,{size=11.2,leading=15.8,x=M,w=bodyW,col=ink}={}){const ls=wrap(s,size,w);for(const l of ls){text(l,x,y,size,"F1",col);y-=leading;}y-=8;}
  function section(heading,s){
   const isCode=heading==="!code",isDiagram=heading==="!diagram";
-  if(isCode){const sz=9.2,max=bodyW-24;let rows=[];for(const l of norm(s).split("\n")){let p=l;while(width(p,sz,"F3")>max){const cap=Math.floor(max/(sz*.6));let idx=p.lastIndexOf(" ",cap);if(idx<Math.floor(cap/2))idx=cap;rows.push(p.slice(0,idx));p="  "+p.slice(idx).trimStart();}rows.push(p);}let h=rows.length*13+16;if(y-h<57)return false;rect(M,y-h+6,bodyW,h,pale);rect(M,y-h+6,3,h,teal);let z=y-7;for(const r of rows){text(r,M+12,z,sz,"F3",navy);z-=13;}y-=h+9;return true;}
-  if(isDiagram){let arr=s.split("|").map(x=>x.trim());const gap=12,bw=(bodyW-gap*(arr.length-1))/arr.length,bh=52;if(y-bh<57)return false;for(let i=0;i<arr.length;i++){const x=M+i*(bw+gap);rect(x,y-bh+5,bw,bh,pale);rect(x,y-bh+5,bw,3,teal);let ls=wrap(arr[i],10.3,bw-13,"F2"),z=y-17+(ls.length-1)*6;for(let l of ls){text(l,x+(bw-width(l,10.3,"F2"))/2,z,10.3,"F2",navy);z-=13;}if(i<arr.length-1){const xx=x+bw,yy=y-22;line(xx+2,yy,xx+gap-3,yy,teal,1);line(xx+gap-6,yy+3,xx+gap-3,yy,teal,1);line(xx+gap-6,yy-3,xx+gap-3,yy,teal,1);}}y-=bh+14;return true;}
+  if(isCode){const sz=9.2,max=bodyW-24;let rows=[];for(const l of norm(s).split("\n")){let p=l;while(width(p,sz,"F3")>max){const cap=Math.floor(max/(sz*.6));let idx=p.lastIndexOf(" ",cap);if(idx<Math.floor(cap/2))idx=cap;rows.push(p.slice(0,idx));p="  "+p.slice(idx).trimStart();}rows.push(p);}let h=rows.length*13+16;if(y-h<57)return false;rect(M,y-h+6,bodyW,h,pale);rect(M,y-h+6,3,h,teal);let z=y-7;for(const r of rows){text(r,M+12,z,sz,"F3",navy);z-=13;}y-=h+22;return true;}
+  if(isDiagram){let arr=s.split("|").map(x=>x.trim());const gap=12,bw=(bodyW-gap*(arr.length-1))/arr.length,bh=52;if(y-bh<57)return false;for(let i=0;i<arr.length;i++){const x=M+i*(bw+gap);rect(x,y-bh+5,bw,bh,pale);rect(x,y-bh+5,bw,3,teal);let ls=wrap(arr[i],10.3,bw-13,"F2"),z=y-17+(ls.length-1)*6;for(let l of ls){text(l,x+(bw-width(l,10.3,"F2"))/2,z,10.3,"F2",navy);z-=13;}if(i<arr.length-1){const xx=x+bw,yy=y-22;line(xx+2,yy,xx+gap-3,yy,teal,1);line(xx+gap-6,yy+3,xx+gap-3,yy,teal,1);line(xx+gap-6,yy-3,xx+gap-3,yy,teal,1);}}y-=bh+25;return true;}
   const callout=/^(Revisão|Review|Cumulative|Exercício|Exercise|Exemplo|Example|Worked|Numerical|Complete first|Cálculo completo)/i.test(heading);
-  const sz=11.05, leading=15.4, pad=callout?11:0, xx=M+pad, ww=bodyW-pad*2;
-  const hs=wrap(heading,12.1,ww,"F2"),ls=wrap(s,sz,ww),h=hs.length*15+ls.length*leading+14+(callout?11:0);
-  if(y-h<56)return false;
-  if(callout){rect(M,y-h+5,bodyW,h+5,pale);rect(M,y-h+5,3,h+5,teal);y-=4;}
-  for(const l of hs){text(l,xx,y,12.1,"F2",teal);y-=15;}
-  y-=2;
-  for(const l of ls){text(l,xx,y,sz,"F1",ink);y-=leading;}
-  y-=callout?16:11;return true;
+  const sz=11.3, leading=16.4, pad=callout?11:0, xx=M+pad, ww=bodyW-pad*2;
+  const hs=wrap(heading,12.4,ww,"F2"),paras=String(s).split("\n").map(p=>wrap(p,sz,ww));
+  const lines=paras.reduce((a,p)=>a+p.length,0),pgap=6;
+  const top=y+15,bottom=top-(hs.length*16+6+lines*leading+(paras.length-1)*pgap+25);
+  if(bottom<58)return false;
+  if(callout){rect(M,bottom,bodyW,top-bottom,pale);rect(M,bottom,3,top-bottom,teal);y-=3;}
+  for(const l of hs){text(l,xx,y,12.4,"F2",teal);y-=16;}
+  y-=6;
+  for(let i=0;i<paras.length;i++){for(const l of paras[i]){text(l,xx,y,sz,"F1",ink);y-=leading;}if(i<paras.length-1)y-=pgap;}
+  y=bottom-18;return true;
  }
  // Cover: original vector diagram, no personal imagery.
  newPage("Cover");
- rect(0,0,W,H,navy);rect(0,H-13,W,13,teal);rect(M,H-106,82,3,[.25,.82,.78]);
- text("ENGINEERING HANDBOOK",M,H-81,11,"F2",[.61,.88,.86]);
- let t=H-157;for(const l of (pt?["Inteligência","Artificial","do modelo ao silício"]:["Artificial","Intelligence","from model to silicon"])){const z=l.length>16?28:48;text(l,M,t,z,"F2",white);t-=z+12;}
+ rect(0,0,W,H,navy);rect(0,H-13,W,13,teal);rect(M,H-106,82,3,[.28,.81,.53]);
+ text(pt?"COLEÇÃO DE ENGENHARIA":"ENGINEERING SERIES",M,H-81,11,"F2",[.65,.92,.74]);
+ let t=H-157;for(const l of (pt?["Inteligência","Artificial","Avançado"]:["Artificial","Intelligence","Advanced"])){const z=l.length>16?28:48;text(l,M,t,z,"F2",white);t-=z+12;}
  for(const l of wrap(pt?"Matemática aplicada, redes neurais, Transformers e inferência embarcada com Go e ESP32.":"Applied mathematics, neural networks, Transformers and embedded inference with Go and ESP32.",17,bodyW)){text(l,M,t-4,17,"F1",[.77,.86,.90]);t-=24;}
  // Simple circuit network motif.
  const nodes=[[M+20,280],[M+20,220],[M+20,160],[M+140,250],[M+140,190],[M+260,220],[M+385,220]];
- for(const a of [0,1,2])for(const b of [3,4])line(...nodes[a],...nodes[b],[.17,.45,.50],1.2);
- for(const a of [3,4])line(...nodes[a],...nodes[5],[.17,.45,.50],1.2);
- line(...nodes[5],...nodes[6],[.25,.82,.78],2);
- for(let i=0;i<nodes.length;i++){const [x,z]=nodes[i];rect(x-8,z-8,16,16,i===6?[.25,.82,.78]:[.12,.58,.61]);}
+ for(const a of [0,1,2])for(const b of [3,4])line(...nodes[a],...nodes[b],[.18,.49,.36],1.2);
+ for(const a of [3,4])line(...nodes[a],...nodes[5],[.18,.49,.36],1.2);
+ line(...nodes[5],...nodes[6],[.28,.81,.53],2);
+ for(let i=0;i<nodes.length;i++){const [x,z]=nodes[i];rect(x-8,z-8,16,16,i===6?[.28,.81,.53]:[.10,.57,.36]);}
  text("GO",M+242,194,11,"F2",white);text("ESP32",M+358,194,11,"F2",white);
  line(M,110,R,110,[.27,.43,.49]);
- text(pt?"FUNDAMENTOS AO NÍVEL AVANÇADO":"FOUNDATIONS TO ADVANCED",M,82,10,"F2",[.61,.88,.86]);
+ text(pt?"FUNDAMENTOS AO NÍVEL AVANÇADO":"FOUNDATIONS TO ADVANCED",M,82,10,"F2",[.65,.92,.74]);
  text(pt?"18 capítulos  /  14 laboratórios  /  edição em português":"18 chapters  /  14 labs  /  English edition",M,58,11,"F1",white);
  // Table of contents placeholder after chapters are paginated.
  newPage("Contents");const tocIndex=pages.length-1;
@@ -75,7 +77,7 @@ function render(source,lang) {
  for(let ref of source.references){const desc=ref[0]+". "+ref[1], urls=ref.slice(2);const lines=wrap(desc,10.8,bodyW,"F2");let urlLines=urls.flatMap(u=>wrap(u,9.4,bodyW-8));let h=lines.length*14+urlLines.length*12+13;if(y-h<57)header(pt?"apêndice b / cont.":"appendix b / cont.",pt?"Referências para aprofundamento":"References for further study");for(let l of lines){text(l,M,y,10.8,"F2",navy);y-=14;}for(let l of urlLines){text(l,M+5,y,9.4,"F1",teal);y-=12;}y-=9;}
  // Fill contents with exact chapter start pages.
  page=pages[tocIndex];rect(0,H-9,W,9,teal);text(pt?"NAVEGAÇÃO":"NAVIGATION",M,H-44,9,"F2",teal);text(pt?"Sumário":"Contents",M,H-83,31,"F2",navy);line(M,H-104,R,H-104);let cy=H-132;
- for(let i=0;i<source.chapters.length;i++){if(i%2===0)rect(M,cy-8,bodyW,27,pale);text(String(i+1).padStart(2,"0"),M+9,cy,11,"F2",teal);text(source.chapters[i][L],M+45,cy,12,"F1",ink);let pg=String(starts[i]);text(pg,R-10-width(pg,12,"F2"),cy,12,"F2",navy);cy-=30;}
+ for(let i=0;i<source.chapters.length;i++){if(i%2===0)rect(M,cy-8,bodyW,27,pale);text(String(i+1).padStart(2,"0"),M+9,cy,11,"F2",teal);let tl=wrap(source.chapters[i][L],11.5,bodyW-88);let tz=cy+(tl.length-1)*6;for(const l of tl){text(l,M+45,tz,11.5,"F1",ink);tz-=12;}let pg=String(starts[i]);text(pg,R-10-width(pg,12,"F2"),cy,12,"F2",navy);cy-=30;}
  text(pt?"Apêndices: mapa dos laboratórios e referências.":"Appendices: lab map and references.",M,cy-8,10.5,"F1",muted);footer(2);
  // ASCII PDF; standard fonts with WinAnsi, text remains selectable.
  function pack(streams){
@@ -92,4 +94,4 @@ function render(source,lang) {
 }
 const here=path.dirname(fileURLToPath(import.meta.url));
 const source=JSON.parse(fs.readFileSync(path.join(here,'course.json'),'utf8'));
-for(const [lang,dir] of [['pt','pt-BR'],['en','en-US']]){const r=render(source,lang);const out=path.join(here,'..',dir);fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'Artificial-Advanced.pdf'),r.pdf,'ascii');console.log(lang,r.count,r.stat);}
+for(const [lang,dir] of [['pt','pt-BR'],['en','en-US']]){const r=render(source,lang);const out=path.join(here,'..',dir);fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'AI-Advanced.pdf'),r.pdf,'ascii');console.log(lang,r.count,r.stat);}

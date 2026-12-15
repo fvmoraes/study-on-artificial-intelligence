@@ -4,14 +4,14 @@ Self-study from guided foundations to advanced engineering. All Go labs use only
 
 ## Study guides
 
-Start with the illustrated theoretical edition if you are new to AI. Continue with the Advanced edition for mathematics, implementations and the 14 hands-on labs.
+Start with the illustrated theoretical edition if you are new to AI. Continue with Advanced for mathematics, Go implementations, ESP32 and 14 hands-on labs.
 
 | Edition | Portuguese (pt-BR) | English (en-US) |
 |---|---|---|
-| For Dummies — 41 pages | [PDF](docs/pt-BR/Artificial-Intelligence-For-Dummies.pdf) | [PDF](docs/en-US/Artificial-Intelligence-For-Dummies.pdf) |
-| Advanced — 61 pages | [PDF](docs/pt-BR/Artificial-Advanced.pdf) | [PDF](docs/en-US/Artificial-Advanced.pdf) |
+| AI — For Dummies | [50-page PDF](docs/pt-BR/AI-For-Dummies.pdf) | [50-page PDF](docs/en-US/AI-For-Dummies.pdf) |
+| AI — Advanced | [82-page PDF](docs/pt-BR/AI-Advanced.pdf) | [69-page PDF](docs/en-US/AI-Advanced.pdf) |
 
-Both editions cover the same 18 chapters. The beginner edition requires no programming, uses conceptual isometric illustrations and includes knowledge checks with answers. It is an independent educational guide.
+For Dummies covers 15 chapters on AI fundamentals, mathematics, learning, neural networks, signals, gesture recognition, vision, anomaly detection, speech, language models, inference and quantization. No board-specific content, coding or advanced mathematics is required. Advanced retains 18 chapters and the complete practical track. Both use expanded explanatory prose, analogies, examples and knowledge checks.
 
 ## Quick start
 
