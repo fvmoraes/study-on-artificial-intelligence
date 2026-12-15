@@ -2,6 +2,17 @@
 
 Self-study from guided foundations to advanced engineering. All Go labs use only the standard library. The physical exercises target a classic ESP32 development board with USB-to-UART; verify your own board and pinout.
 
+## Study guides
+
+Start with the illustrated theoretical edition if you are new to AI. Continue with the Advanced edition for mathematics, implementations and the 14 hands-on labs.
+
+| Edition | Portuguese (pt-BR) | English (en-US) |
+|---|---|---|
+| For Dummies — 41 pages | [PDF](docs/pt-BR/Artificial-Intelligence-For-Dummies.pdf) | [PDF](docs/en-US/Artificial-Intelligence-For-Dummies.pdf) |
+| Advanced — 61 pages | [PDF](docs/pt-BR/Artificial-Advanced.pdf) | [PDF](docs/en-US/Artificial-Advanced.pdf) |
+
+Both editions cover the same 18 chapters. The beginner edition requires no programming, uses conceptual isometric illustrations and includes knowledge checks with answers. It is an independent educational guide.
+
 ## Quick start
 
 Install Go 1.22 or newer from https://go.dev/doc/install (or a suitable distro package). Run `go version`, then `bash scripts/run-all.sh` from this directory. Each Go directory is an independent executable. No internet is needed for the Go labs.
@@ -28,7 +39,7 @@ Install Go 1.22 or newer from https://go.dev/doc/install (or a suitable distro p
 - `labs/`: Go experiments, numbered in study order.
 - `firmware/`: ESP32 sketches and exported weights.
 - `scripts/`: optional local runner; no CI pipeline is required.
-- `docs/`: [Portuguese handbook](docs/pt-BR/artificial-intelligence.pdf) and [English handbook](docs/en-US/artificial-intelligence.pdf) (61 pages each), with editable bilingual source and an intuitive introduction, analogy and guided exercise in each chapter.
+- `docs/`: four study guides in Portuguese and English, with editable sources and local PDF renderers.
 
 ## ESP32
 

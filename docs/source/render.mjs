@@ -92,4 +92,4 @@ function render(source,lang) {
 }
 const here=path.dirname(fileURLToPath(import.meta.url));
 const source=JSON.parse(fs.readFileSync(path.join(here,'course.json'),'utf8'));
-for(const [lang,dir] of [['pt','pt-BR'],['en','en-US']]){const r=render(source,lang);const out=path.join(here,'..',dir);fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'artificial-intelligence.pdf'),r.pdf,'ascii');console.log(lang,r.count,r.stat);}
+for(const [lang,dir] of [['pt','pt-BR'],['en','en-US']]){const r=render(source,lang);const out=path.join(here,'..',dir);fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'Artificial-Advanced.pdf'),r.pdf,'ascii');console.log(lang,r.count,r.stat);}

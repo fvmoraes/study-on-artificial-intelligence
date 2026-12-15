@@ -1,12 +1,29 @@
-# Study guides
+# Study guides — AI to Silicon
 
-Two editions of the same foundations-to-advanced handbook, each with 61 pages, 18 chapters and a map of 14 labs.
+Four PDFs, two complementary learning tracks, and the same 18 chapter topics in Portuguese and English.
 
-- [Portuguese (pt-BR)](pt-BR/artificial-intelligence.pdf)
-- [English (en-US)](en-US/artificial-intelligence.pdf)
+| Edition | Portuguese | English | Pages per PDF |
+|---|---|---|---:|
+| Artificial Intelligence — For Dummies | [pt-BR](pt-BR/Artificial-Intelligence-For-Dummies.pdf) | [en-US](en-US/Artificial-Intelligence-For-Dummies.pdf) | 41 |
+| Artificial — Advanced | [pt-BR](pt-BR/Artificial-Advanced.pdf) | [en-US](en-US/Artificial-Advanced.pdf) | 61 |
 
-Editable bilingual content: `source/course.json`. Optional local PDF regeneration: `node docs/source/render.mjs` from the repository root. No CI pipeline is needed.
+## Recommended order
 
-The final lab is a tiny home automation language model with a local text interface, simulator and ESP32 serial firmware. The model runs on the host. Physical board operation, speech recognition and real camera/gesture acquisition are not validated by the simulated exercises. See the individual lab README and handbook references.
+1. **For Dummies**: theoretical foundations with accessible explanations, everyday analogies, 18 original isometric conceptual illustrations per edition, examples, questions with answers and a cumulative review. No coding or advanced mathematics required. This independent educational guide is not affiliated with other publishing series.
+2. **Advanced**: guided foundations, intermediate and advanced mathematics, implementation details and 14 practical labs. The two advanced PDFs retain their previously published bytes; only their filenames changed.
 
-Every chapter begins with foundations, an analogy, a guided exercise and a bridge to intermediate and advanced material. All previous technical sections are retained.
+## Editable sources and local generation
+
+- Advanced: `source/course.json` and `source/render.mjs`.
+- Beginner: `source/course-beginner.json` and `source/render-beginner.mjs`.
+
+From the repository root, use Node.js:
+
+```bash
+node docs/source/render.mjs
+node docs/source/render-beginner.mjs
+```
+
+No CI pipeline is required. The beginner illustrations are conceptual, not wiring diagrams. The physical ESP32 still requires validation by the learner. Speech recognition, real sensor acquisition and REST integration are extensions, not completed features.
+
+Apache-2.0. See the repository LICENSE.
