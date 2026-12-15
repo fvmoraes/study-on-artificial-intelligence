@@ -33,6 +33,6 @@ func main(){
   if (p>=.5)!=(d[2]==1){panic("XOR assertion failed")}
  }
  header:=fmt.Sprintf("#pragma once\nstatic const float W[2][2] = {{%.8ff, %.8ff}, {%.8ff, %.8ff}};\nstatic const float B[2] = {%.8ff, %.8ff};\nstatic const float V[2] = {%.8ff, %.8ff};\nstatic const float C = %.8ff;\n",w[0][0],w[0][1],w[1][0],w[1][1],b[0],b[1],v[0],v[1],c)
- if err:=os.WriteFile("../12_inference/weights.h",[]byte(header),0644);err!=nil{panic(err)}
- fmt.Println("Weights exported to 12_inference/weights.h")
+ if err:=os.WriteFile("../../firmware/12_inference/weights.h",[]byte(header),0644);err!=nil{panic(err)}
+ fmt.Println("Weights exported to firmware/12_inference/weights.h")
 }
