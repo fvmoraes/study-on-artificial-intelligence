@@ -1,0 +1,2043 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /PageLayout /SinglePage /Lang (pt-BR) >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 43 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R 65 0 R 67 0 R 69 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 89 0 R 91 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1643 >>
+stream
+0.065 0.13 0.22 rg 0 0 595.28 841.89 re f
+0.02 0.44 0.46 rg 0 828.89 595.28 13 re f
+0.25 0.82 0.78 rg 47 735.89 82 3 re f
+BT /F2 11 Tf 0.61 0.88 0.86 rg 1 0 0 1 47 760.89 Tm (ENGINEERING HANDBOOK) Tj ET
+BT /F2 48 Tf 1 1 1 rg 1 0 0 1 47 684.89 Tm (Intelig\352ncia) Tj ET
+BT /F2 48 Tf 1 1 1 rg 1 0 0 1 47 624.89 Tm (Artificial) Tj ET
+BT /F2 28 Tf 1 1 1 rg 1 0 0 1 47 564.89 Tm (do modelo ao sil\355cio) Tj ET
+BT /F1 17 Tf 0.77 0.86 0.9 rg 1 0 0 1 47 520.89 Tm (Matem\341tica aplicada, redes neurais, Transformers e infer\352ncia) Tj ET
+BT /F1 17 Tf 0.77 0.86 0.9 rg 1 0 0 1 47 496.89 Tm (embarcada com Go e ESP32.) Tj ET
+0.17 0.45 0.5 RG 1.2 w 67 280 m 187 250 l S
+0.17 0.45 0.5 RG 1.2 w 67 280 m 187 190 l S
+0.17 0.45 0.5 RG 1.2 w 67 220 m 187 250 l S
+0.17 0.45 0.5 RG 1.2 w 67 220 m 187 190 l S
+0.17 0.45 0.5 RG 1.2 w 67 160 m 187 250 l S
+0.17 0.45 0.5 RG 1.2 w 67 160 m 187 190 l S
+0.17 0.45 0.5 RG 1.2 w 187 250 m 307 220 l S
+0.17 0.45 0.5 RG 1.2 w 187 190 m 307 220 l S
+0.25 0.82 0.78 RG 2 w 307 220 m 432 220 l S
+0.12 0.58 0.61 rg 59 272 16 16 re f
+0.12 0.58 0.61 rg 59 212 16 16 re f
+0.12 0.58 0.61 rg 59 152 16 16 re f
+0.12 0.58 0.61 rg 179 242 16 16 re f
+0.12 0.58 0.61 rg 179 182 16 16 re f
+0.12 0.58 0.61 rg 299 212 16 16 re f
+0.25 0.82 0.78 rg 424 212 16 16 re f
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 289 194 Tm (GO) Tj ET
+BT /F2 11 Tf 1 1 1 rg 1 0 0 1 405 194 Tm (ESP32) Tj ET
+0.27 0.43 0.49 RG 0.7 w 47 110 m 548.28 110 l S
+BT /F2 10 Tf 0.61 0.88 0.86 rg 1 0 0 1 47 82 Tm (N\315VEL INTERMEDI\301RIO A AVAN\307ADO) Tj ET
+BT /F1 11 Tf 1 1 1 rg 1 0 0 1 47 58 Tm (18 cap\355tulos  /  14 laborat\363rios  /  edi\347\343o em portugu\352s) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 4990 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (NAVEGA\307\303O) Tj ET
+BT /F2 31 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 758.89 Tm (Sum\341rio) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 737.89 m 548.28 737.89 l S
+0.93 0.96 0.96 rg 47 701.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 709.89 Tm (01) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 709.89 Tm (ESP32 e ambiente Ubuntu) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 709.89 Tm (4) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 679.89 Tm (02) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 679.89 Tm (Matem\341tica computacional) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 679.89 Tm (6) Tj ET
+0.93 0.96 0.96 rg 47 641.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 649.89 Tm (03) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 649.89 Tm (Machine learning e regress\343o) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 649.89 Tm (8) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 619.89 Tm (04) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 619.89 Tm (Classifica\347\343o e m\351tricas) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 619.89 Tm (10) Tj ET
+0.93 0.96 0.96 rg 47 581.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 589.89 Tm (05) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 589.89 Tm (Redes neurais e backpropagation) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 589.89 Tm (12) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 559.89 Tm (06) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 559.89 Tm (Deep learning e otimiza\347\343o) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 559.89 Tm (14) Tj ET
+0.93 0.96 0.96 rg 47 521.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 529.89 Tm (07) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 529.89 Tm (Sinais, amostragem e convolu\347\343o) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 529.89 Tm (16) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 499.89 Tm (08) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 499.89 Tm (TinyML e reconhecimento de gestos) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 499.89 Tm (18) Tj ET
+0.93 0.96 0.96 rg 47 461.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 469.89 Tm (09) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 469.89 Tm (Vis\343o computacional) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 469.89 Tm (20) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 439.89 Tm (10) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 439.89 Tm (Detec\347\343o de anomalias) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 439.89 Tm (22) Tj ET
+0.93 0.96 0.96 rg 47 401.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 409.89 Tm (11) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 409.89 Tm (\301udio e reconhecimento de voz) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 409.89 Tm (24) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 379.89 Tm (12) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 379.89 Tm (NLP, tokeniza\347\343o e embeddings) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 379.89 Tm (26) Tj ET
+0.93 0.96 0.96 rg 47 341.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 349.89 Tm (13) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 349.89 Tm (Transformers: aten\347\343o e arquitetura) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 349.89 Tm (28) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 319.89 Tm (14) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 319.89 Tm (Treinamento de modelos de linguagem) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 319.89 Tm (31) Tj ET
+0.93 0.96 0.96 rg 47 281.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 289.89 Tm (15) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 289.89 Tm (Infer\352ncia e engenharia de execu\347\343o) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 289.89 Tm (33) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 259.89 Tm (16) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 259.89 Tm (Quantiza\347\343o e hardware de IA) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 259.89 Tm (35) Tj ET
+0.93 0.96 0.96 rg 47 221.89 501.28 27 re f
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 229.89 Tm (17) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 229.89 Tm (TinyML: infer\352ncia no ESP32) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 229.89 Tm (37) Tj ET
+BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 199.89 Tm (18) Tj ET
+BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 199.89 Tm (Projeto final: assistente residencial local) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 199.89 Tm (39) Tj ET
+BT /F1 10.5 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 161.89 Tm (Ap\352ndices: mapa dos laborat\363rios e refer\352ncias.) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (02) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3714 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (ORIENTA\307\303O) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Como estudar este livro) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Uma trilha pr\341tica e verific\341vel) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (03) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Pr\351-requisitos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Programa\347\343o intermedi\341ria, terminal Linux e conhecimento b\341sico de fun\347\365es e arrays. A parte de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (ESP32 come\347a sem pressupor experi\352ncia eletr\364nica. Use um computador com Go 1.22+, Arduino) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (IDE 2 e um cabo USB de dados. Todos os exemplos iniciais usam biblioteca padr\343o de Go. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (instala\347\343o inicial pode exigir internet; treino e infer\352ncia dos laborat\363rios funcionam offline. N\343o h\341) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (necessidade de GPU.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 589.89 Tm (M\351todo de estudo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (Para cada cap\355tulo, primeiro derive as f\363rmulas no papel, ent\343o reproduza o exemplo num\351rico,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (execute o laborat\363rio indicado e altere uma vari\341vel por vez. Registre hip\363tese, seed, dados,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (par\342metros, m\351tricas e falhas. Resolva as revis\365es antes de ler a resposta. Use as refer\352ncias) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (numeradas para aprofundar defini\347\365es, arquitetura e limita\347\365es. Reserve cerca de 8 a 12 semanas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (conforme sua disponibilidade; isso \351 uma sugest\343o, n\343o uma dura\347\343o validada.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 484.89 Tm (Entreg\341vel final) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (Dois projetos se complementam: uma rede XOR treinada em Go e executada no ESP32 \(Lab 12\), e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (um pequeno decoder de linguagem treinado em Go que aciona o LED do ESP32 pela USB \(Lab 14\).) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 437.09 Tm (A linguagem roda no computador. Voz humana, gestos e vis\343o real s\343o extens\365es descritas; os) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 421.69 Tm (laborat\363rios de sinais usam dados sint\351ticos. As limita\347\365es s\343o parte do estudo, n\343o resultados) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (ocultados.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 379.89 Tm (Reprodutibilidade) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 362.89 Tm (O c\363digo acompanha o reposit\363rio do curso, com README em ingl\352s e licen\347a Apache-2.0. N\343o use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 347.49 Tm (a sa\355da da rede como autoriza\347\343o para opera\347\365es perigosas. No primeiro teste, mantenha somente o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 332.09 Tm (LED integrado, sem eletricidade de rede. Os firmwares exigem valida\347\343o f\355sica pelo estudante.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 4798 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 01  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (ESP32 e ambiente Ubuntu) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Da placa \340 comunica\347\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (04) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Arquitetura e energia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (O ESP32 cl\341ssico integra processador Xtensa LX6 de 32 bits, Wi-Fi, Bluetooth, GPIOs, UART, ADC e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (perif\351ricos. A fam\355lia normalmente oferece at\351 240 MHz e 520 KiB de SRAM total; a RAM livre \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (menor, pois firmware, pilhas e servi\347os a consomem. A flash \351 armazenamento persistente, n\343o RAM) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (de trabalho. O m\363dulo met\341lico abriga o SoC e, conforme a variante, flash e cristal. A placa de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (desenvolvimento adiciona regulador, circuito de reset e interface USB-serial. Uma base com bornes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (apenas facilita o acesso aos pinos; n\343o acrescenta uma NPU. Verifique o c\363digo impresso no m\363dulo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (e o esquema do fabricante antes de assumir pinagem, tamanho da flash ou presen\347a de PSRAM.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm ([1,2]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Fluxo f\355sico e limites) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Use exclusivamente o cabo USB de dados nesta primeira etapa. A porta USB normalmente fornece 5) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (V \340 placa e o regulador produz 3,3 V. GPIOs do ESP32 trabalham em l\363gica de 3,3 V: n\343o injete 5 V) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (em sinais. N\343o combine fontes externas com USB sem conhecer o circuito. EN reinicia a placa;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (BOOT costuma selecionar modo de download ao manter GPIO0 no n\355vel apropriado durante reset.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (Pinos de strapping e pinos ligados \340 flash n\343o devem ser escolhidos aleatoriamente. N\343o conecte) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (rede el\351trica ou rel\351s neste curso.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 423.29 Tm (Analogia e diagrama) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (Pense na flash como um livro de receitas e na SRAM como a bancada onde a receita \351 executada. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (livro pode guardar muitos pesos; a bancada precisa comportar os ingredientes tempor\341rios. A USB) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (liga o computador \340 interface serial; a UART transporta bytes, n\343o c\363digo Go automaticamente. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (firmware interpreta bytes segundo um protocolo.) Tj ET
+0.93 0.96 0.96 rg 47 286.69 116.32 52 re f
+0.02 0.44 0.46 rg 47 286.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 77.98 316.69 Tm (USB do PC) Tj ET
+0.02 0.44 0.46 RG 1 w 165.32 311.69 m 172.32 311.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 314.69 m 172.32 311.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 308.69 m 172.32 311.69 l S
+0.93 0.96 0.96 rg 175.32 286.69 116.32 52 re f
+0.02 0.44 0.46 rg 175.32 286.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 207.72 322.69 Tm (Conversor) Tj ET
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 206.88 309.69 Tm (USB/UART) Tj ET
+0.02 0.44 0.46 RG 1 w 293.64 311.69 m 300.64 311.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 314.69 m 300.64 311.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 308.69 m 300.64 311.69 l S
+0.93 0.96 0.96 rg 303.64 286.69 116.32 52 re f
+0.02 0.44 0.46 rg 303.64 286.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 345.77 316.69 Tm (ESP32) Tj ET
+0.02 0.44 0.46 RG 1 w 421.96 311.69 m 428.96 311.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 314.69 m 428.96 311.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 308.69 m 428.96 311.69 l S
+0.93 0.96 0.96 rg 431.96 286.69 116.32 52 re f
+0.02 0.44 0.46 rg 431.96 286.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 462.64 316.69 Tm (GPIO / LED) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 4415 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 01  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (ESP32 e ambiente Ubuntu) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Laborat\363rio 01: primeira grava\347\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (05) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Instala\347\343o passo a passo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Baixe a Arduino IDE 2 de arduino.cc/en/software. Em Ubuntu, use o pacote Linux adequado; para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (AppImage, torne o arquivo execut\341vel e abra-o \(a biblioteca FUSE pode ser necess\341ria\). Em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (Prefer\352ncias, adicione a URL oficial de placas ESP32 abaixo. Em Boards Manager, instale esp32 by) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Espressif Systems. Conecte a placa por USB; compare as portas antes e depois. Caso a permiss\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (seja negada, adicione o usu\341rio ao grupo dialout e encerre a sess\343o gr\341fica; n\343o execute a IDE como) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (root. [2,3]) Tj ET
+0.93 0.96 0.96 rg 47 473.49 501.28 107 re f
+0.02 0.44 0.46 rg 47 473.49 3 107 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 567.49 Tm (https://espressif.github.io/arduino-esp32/package_esp32_index.json) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 554.49 Tm (lsusb) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 541.49 Tm (ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 528.49 Tm (sudo usermod -aG dialout "$USER") Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 515.49 Tm (groups) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 502.49 Tm (# depois de sair e entrar na sess\343o, confirme dialout) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 489.49 Tm (go version) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 458.49 Tm (Grava\347\343o e depura\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 441.49 Tm (Abra firmware/01_blink/01_blink.ino. Se a placa for um ESP32 cl\341ssico gen\351rico, selecione ESP32) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 426.09 Tm (Dev Module e a porta detectada; n\343o use essa sele\347\343o para outro chip sem verificar. Clique Upload.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 410.69 Tm (Se falhar ao conectar, tente manter BOOT durante Connecting e soltar quando iniciar a grava\347\343o; use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 395.29 Tm (EN para reiniciar se necess\341rio. Abra Serial Monitor em 115200 baud. O texto GPIO2 HIGH/LOW) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 379.89 Tm (deve alternar a cada segundo; o LED f\355sico pode n\343o estar em GPIO2 ou ter polaridade inversa. Se a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 364.49 Tm (porta sumir, teste outro cabo de dados e outra porta USB; se estiver ocupada, feche o monitor) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 349.09 Tm (concorrente.) Tj ET
+0.93 0.96 0.96 rg 47 210.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 210.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 318.69 Tm (Revis\343o cumulativa e solu\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 301.69 Tm (Por que uma placa acesa pode n\343o aparecer no Linux? Porque um cabo de carga pode fornecer) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 286.29 Tm (energia sem transportar dados. Por que a mensagem serial \351 uma refer\352ncia melhor que o LED?) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 270.89 Tm (A pinagem muda entre placas. Antes de prosseguir, registre modelo, porta, baud rate e resultado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 255.49 Tm (da grava\347\343o. Instale Go 1.22+ em go.dev/doc/install e confirme go version; clone o reposit\363rio e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 240.09 Tm (trabalhe na raiz. Os laborat\363rios Go n\343o dependem de bibliotecas de IA.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 3966 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 02  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Matem\341tica computacional) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Vetores, matrizes e tensores) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (06) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Opera\347\365es e dimens\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Uma observa\347\343o x com d caracter\355sticas \351 um vetor. Um lote de B observa\347\365es forma X de dimens\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (B por d. Uma transforma\347\343o afim Y = XW + b usa W de dimens\343o d por m e b de m elementos; b \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (transmitido por broadcasting, n\343o multiplicado por X. Cada sa\355da y_ij soma x_ik*w_kj ao longo de k.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Um tensor de imagens pode ter shape B,C,H,W. O shape \351 parte do contrato de software: um produto) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (que compila mas usa eixos trocados pode gerar resultados incorretos. Na implementa\347\343o, use vetor) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (linear row-major com \355ndice i*n+j e verifique dimens\365es.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 574.49 Tm (Deriva\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (Produto escalar mede proje\347\343o ponderada. Norma L2 = sqrt\(sum x_i^2\). Similaridade cosseno =) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (dot\(x,y\)/\(||x||*||y||\), definida para vetores n\343o nulos. Em \341lgebra linear, a transposta troca linhas por) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (colunas. Para XW, o custo \351 B*d*m multiplica\347\365es e aproximadamente o mesmo n\372mero de somas. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (derivada de L escalar em rela\347\343o a W tem o mesmo shape de W. Se G = dL/dY, ent\343o dL/dW = X^T) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (G; dL/dX = G W^T; dL/db = soma das linhas de G. Essas rela\347\365es resultam da regra da cadeia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (aplicada elemento a elemento e ser\343o usadas no backpropagation.) Tj ET
+0.93 0.96 0.96 rg 47 357.49 501.28 106.6 re f
+0.02 0.44 0.46 rg 47 357.49 3 106.6 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 450.09 Tm (Exemplo resolvido) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 433.09 Tm (Se x=[1,0.5,-1], w=[0.8,-0.2,0.3] e b=0.1, z=0.8-0.1-0.3+0.1=0.5. A fun\347\343o sigmoide) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (1/\(1+exp\(-0.5\)\) retorna 0.622459. A analogia \351 uma mesa de som: cada canal tem um ganho, as) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (sa\355das s\343o misturadas e um ajuste de n\355vel \351 somado. O c\341lculo do neur\364nio tem exatamente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (essa estrutura.) Tj ET
+0.93 0.96 0.96 rg 47 274.29 501.28 91.2 re f
+0.02 0.44 0.46 rg 47 274.29 3 91.2 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 351.49 Tm (Exerc\355cio com resposta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 334.49 Tm (X tem shape 16x32 e W tem 32x8. Qual o shape de Y e o n\372mero de multiplica\347\365es? Resposta:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 319.09 Tm (16x8 e 4096. Se dL/dY tiver 16x8, dL/dW ter\341 32x8. Teste uma matriz 2x3 por 3x2 no Go antes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 303.69 Tm (de generalizar.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 4356 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 02  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Matem\341tica computacional) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (C\341lculo, probabilidade e estabilidade) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (07) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Gradientes e diferen\347as finitas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (O gradiente re\372ne derivadas parciais e aponta para a dire\347\343o local de maior crescimento. Para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (f\(w\)=\(2w-3\)^2, f'\(w\)=4\(2w-3\). Em w=1, f'=-4: com taxa 0.1, o passo de descida \351 w'=1-0.1*\(-4\)=1.4; f) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (cai de 1 para 0.04. A diferen\347a central [f\(w+eps\)-f\(w-eps\)]/\(2eps\) tem erro de truncamento de ordem) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (eps^2 para fun\347\365es suaves, mas eps pequeno demais amplifica cancelamento num\351rico. Use float64) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (e eps por volta de 1e-5 em verifica\347\365es did\341ticas; compare tamb\351m erro relativo.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 589.89 Tm (Probabilidade e informa\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (Uma distribui\347\343o discreta p tem valores n\343o negativos que somam 1. Esperan\347a E[X]=sum p_i*x_i;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (vari\342ncia E[\(X-E[X]\)^2]. A entropia H\(p\)=-sum p_i ln\(p_i\) mede incerteza em nats. Para o alvo one-hot) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (y, a entropia cruzada L=-sum y_i ln\(p_i\)=-ln\(p_classe\). Se p correto=0.8, L=0.223; se p=0.1, L=2.303.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (O custo penaliza previs\365es muito confiantes e erradas. A diverg\352ncia KL\(p||q\)=sum p_i ln\(p_i/q_i\)) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (mede discrep\342ncia entre distribui\347\365es. N\343o confunda probabilidade de sa\355da do modelo com chance) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (calibrada de acerto.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 469.49 Tm (Estabilidade num\351rica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (Softmax usa exp\(z_i-m\)/sum exp\(z_j-m\), onde m=max\(z\). A subtra\347\343o cancela na raz\343o, evitando) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 437.09 Tm (overflow. Para logits [1000,1001], o resultado \351 [0.269,0.731], embora exp\(1000\) exceda float64. Use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 421.69 Tm (log1p para express\365es pr\363ximas de zero e teste NaN/Inf. Em float32 a margem de precis\343o \351 menor;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (quantiza\347\343o posterior exige medir erro, n\343o supor equival\352ncia.) Tj ET
+0.93 0.96 0.96 rg 47 356.89 501.28 29 re f
+0.02 0.44 0.46 rg 47 356.89 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 372.89 Tm (go run ./labs/02_math) Tj ET
+0.93 0.96 0.96 rg 47 229.89 501.28 122 re f
+0.02 0.44 0.46 rg 47 229.89 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 337.89 Tm (Revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 320.89 Tm (Execute o Lab 02: z=0.500000, p=0.622459 e gradientes anal\355tico e num\351rico=-4. Analogia: a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 305.49 Tm (descida \351 como caminhar em uma superf\355cie inclinada usando apenas a inclina\347\343o local.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 290.09 Tm (Pergunta: por que a flash n\343o resolve gradientes grandes? Resposta: os tensores ativos e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 274.69 Tm (intermedi\341rios precisam de mem\363ria acess\355vel e as opera\347\365es t\352m custo; capacidade de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 259.29 Tm (armazenamento n\343o \351 throughput. [4,5]) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 3827 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 03  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Machine learning e regress\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Da hip\363tese ao risco) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (08) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Formula\347\343o do aprendizado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Em aprendizado supervisionado temos exemplos \(x,y\) e escolhemos uma fam\355lia f_theta. Treinar \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (minimizar risco emp\355rico: J\(theta\) = \(1/n\) sum L\(f_theta\(x_i\),y_i\) + lambda R\(theta\). O objetivo real \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (desempenho em dados futuros, n\343o s\363 no treino. No n\343o supervisionado, r\363tulos n\343o est\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (dispon\355veis: clustering, PCA e estima\347\343o de densidade s\343o exemplos. No aprendizado por refor\347o,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (pol\355ticas interagem com um ambiente e maximizam retorno esperado; \351 uma formula\347\343o distinta, n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (necess\341ria para o assistente. Modelos param\351tricos aprendem par\342metros fixos; KNN consulta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (exemplos diretamente. Um baseline simples permite medir se complexidade adicional \351 justific\341vel.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Regress\343o linear por m\355nimos quadrados) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (Considere yhat=w*x+b e J=\(1/n\) sum \(yhat-y\)^2. Pelo c\341lculo diferencial, dJ/dw=\(2/n\) sum e_i*x_i e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (dJ/db=\(2/n\) sum e_i. Para m\372ltiplas features, a solu\347\343o estacion\341ria satisfaz X^T X w = X^T y quando) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (o bias faz parte de X; se X tem posto completo, existe solu\347\343o \372nica. Na pr\341tica, QR ou SVD s\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (numericamente melhores que inverter X^T X. Gradiente permite generalizar para modelos n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (lineares e datasets grandes. Regulariza\347\343o L2 adiciona lambda||w||^2 e gradiente 2lambda*w; reduz) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (sensibilidade a dire\347\365es mal identificadas.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 326.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 434.69 Tm (C\341lculo completo de uma itera\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (Dados \(0,1\),\(1,3\),\(2,5\),\(3,7\). Em w=b=0, e=[-1,-3,-5,-7]. J=\(1+9+25+49\)/4=21.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (dJ/dw=2*\(-3-10-21\)/4=-17; dJ/db=2*\(-16\)/4=-8. Com eta=0.05, novos w=0.85 e b=0.4. Predi\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm ([0.4,1.25,2.1,2.95], novo MSE=7.05875. O gradiente combina dire\347\343o e intensidade de todos os) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (res\355duos. Analogia: ajustar inclina\347\343o e altura de uma r\351gua para aproxim\341-la dos pontos, sem) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (mover cada ponto.) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 4713 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 03  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Machine learning e regress\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Experimentos e avalia\347\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (09) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Valida\347\343o realista) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Separe treino, valida\347\343o e teste antes de transformar os dados. Ajuste m\351dia e desvio de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (normaliza\347\343o somente no treino; aplique os mesmos valores nos demais. Em s\351ries temporais,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (preserve a ordem; divis\343o aleat\363ria pode vazar o futuro. Em medi\347\365es repetidas da mesma pessoa ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (m\341quina, divida por grupo. A valida\347\343o escolhe hiperpar\342metros; o teste fica intacto at\351 avalia\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (final. Para regress\343o, MAE=\(1/n\)sum|e| \351 menos sens\355vel a outliers que MSE; RMSE tem a unidade) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (original do alvo. Compare com predizer a m\351dia de treino. Res\355duos estruturados indicam que a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (hip\363tese perdeu algum padr\343o.) Tj ET
+0.93 0.96 0.96 rg 47 536.09 501.28 29 re f
+0.02 0.44 0.46 rg 47 536.09 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 552.09 Tm (go run ./labs/03_regression) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 521.09 Tm (Procedimento investigativo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 504.09 Tm (Execute o Lab 03 e registre MSE, w e b a cada 100 \351pocas. O conjunto foi constru\355do por y=2x+1; ao) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 488.69 Tm (fim, a previs\343o para x=4 deve se aproximar de 9. Compare taxas 0.001, 0.05 e 0.5; preserve a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 473.29 Tm (inicializa\347\343o. Escale x por 100 e observe que a mesma taxa pode divergir, pois a curvatura cresce) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 457.89 Tm (com x^2. Padronize x e repita. Adicione ru\355do a y e pontos reservados; calcule MAE e RMSE de teste.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 442.49 Tm (N\343o conclua capacidade de previs\343o real com quatro pontos perfeitos.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 416.09 Tm (Regulariza\347\343o e vi\351s-vari\342ncia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (Um modelo de grau muito alto pode interpolar ru\355do; erro de treino cai enquanto erro de teste sobe.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 383.69 Tm (Um modelo muito r\355gido apresenta vi\351s alto. Em condi\347\365es usuais do erro quadr\341tico, o erro esperado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (se decomp\365e em vi\351s^2, vari\342ncia e ru\355do irredut\355vel. Penalizar pesos, reduzir features ou coletar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (mais dados pode ajudar. PCA encontra dire\347\365es de vari\342ncia pela decomposi\347\343o da covari\342ncia, mas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 337.49 Tm (vari\342ncia alta n\343o implica informa\347\343o para o alvo. Analogia: um mapa muito simplificado perde ruas,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 322.09 Tm (um mapa que copia at\351 manchas de impress\343o confunde detalhes acidentais com ruas.) Tj ET
+0.93 0.96 0.96 rg 47 199.09 501.28 106.6 re f
+0.02 0.44 0.46 rg 47 199.09 3 106.6 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 291.69 Tm (Revis\343o cumulativa e solu\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 274.69 Tm (Se o teste recebe a m\351dia calculada usando todos os dados, h\341 vazamento mesmo sem usar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 259.29 Tm (r\363tulos? Sim: a distribui\347\343o futura participou da transforma\347\343o. Se o gradiente de w vale -17,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 243.89 Tm (aumentar w localmente reduz J. Antes de redes neurais, confirme shapes e diferen\347as finitas do) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 228.49 Tm (cap\355tulo anterior. [4,5]) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 3092 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 04  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Classifica\347\343o e m\351tricas) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Probabilidade, logit e decis\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (10) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Modelo log\355stico) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Para y em {0,1}, z=w^T x+b e p=sigmoid\(z\). O log-odds ln\(p/\(1-p\)\) \351 z; assim cada unidade de feature) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (aumenta log-odds por w_i. A verossimilhan\347a de Bernoulli \351 p^y\(1-p\)^\(1-y\). Seu negativo logar\355tmico \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (L=-y ln p-\(1-y\)ln\(1-p\). Como dp/dz=p\(1-p\), a derivada dL/dz=p-y. A multiplica\347\343o por x gera) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (dL/dw=\(p-y\)x e dL/db=p-y. Esse cancelamento evita multiplicar desnecessariamente derivadas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (pequenas. Para multiclasses, softmax normaliza logits; com alvo one-hot, dL/dz_j=p_j-y_j.) Tj ET
+0.93 0.96 0.96 rg 47 493.29 501.28 106.6 re f
+0.02 0.44 0.46 rg 47 493.29 3 106.6 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 585.89 Tm (Exemplo num\351rico) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 568.89 Tm (Em x=2, w=0.3, b=-0.2, z=0.4 e p=0.598688. Para y=1, L=0.513; dL/dw=-0.802624 e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 553.49 Tm (dL/db=-0.401312. Com eta=0.1, w'=0.3802624, b'=-0.1598688. Novo z=0.600656, p=0.645806) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 538.09 Tm (aproximadamente. O alvo n\343o \351 obter certeza em um \372nico exemplo, mas minimizar risco m\351dio.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 522.69 Tm (A fronteira p=0.5 equivale a z=0. Um limiar de 0.9 corresponde a z=ln\(9\)=2.197.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 491.29 Tm (Analogia e fronteiras) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 474.29 Tm (Um porteiro usa um escore e uma pol\355tica de acesso. O escore estima algo; a pol\355tica decide se) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 458.89 Tm (autoriza. Da mesma forma, uma rede produz probabilidades e uma camada de decis\343o determina se) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 443.49 Tm (age. O classificador linear tem uma fronteira hiperplana; XOR n\343o pode ser separado por uma \372nica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 428.09 Tm (reta. No pr\363ximo cap\355tulo, camadas ocultas v\343o construir novas coordenadas que tornam fronteiras) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 412.69 Tm (n\343o lineares represent\341veis.) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 3795 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 04  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Classifica\347\343o e m\351tricas) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Matriz de confus\343o e confiabilidade) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (11) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (M\351tricas derivadas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Para bin\341rio, TP=positivos corretos, TN=negativos corretos, FP=alarmes falsos, FN=positivos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (perdidos. Accuracy=\(TP+TN\)/N; precision=TP/\(TP+FP\); recall=TP/\(TP+FN\); F1=2TP/\(2TP+FP+FN\).) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (Se TP=18, FP=6, FN=2, TN=74, accuracy=92%, precision=75%, recall=90% e F1=81.8%. Um) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (detector raro pode obter 99% de accuracy dizendo sempre normal; recall de anomalias ser\341 zero.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (Defina conven\347\343o de linhas e colunas antes de interpretar uma matriz. Em multiclasses, calcule) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (m\351tricas por classe e m\351dia macro para n\343o esconder classes raras.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 574.49 Tm (Calibra\347\343o e custo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (ROC compara taxa de verdadeiros positivos e falsos positivos ao variar limiar. Curva precision-recall) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (\351 informativa em eventos raros. Calibra\347\343o compara p previsto com frequ\352ncia observada em faixas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (de probabilidade; redes podem ser confiantes mesmo quando erram. Para a\347\343o de custo desigual,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (um limiar pode ser escolhido usando custo de FP e FN; em uma classifica\347\343o bin\341ria calibrada,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (escolher positivo se p>C_FP/\(C_FP+C_FN\) minimiza custo esperado sob hip\363teses simples. Em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (automa\347\343o residencial, a rejei\347\343o de comandos desconhecidos \351 uma classe/pol\355tica pr\363pria.) Tj ET
+0.93 0.96 0.96 rg 47 431.09 501.28 29 re f
+0.02 0.44 0.46 rg 47 431.09 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 447.09 Tm (go run ./labs/04_classification) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 416.09 Tm (Laborat\363rio e revis\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (Lab 04 gera duas distribui\347\365es gaussianas com m\351dias 0 e 3, sementes distintas para treino e teste.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 383.69 Tm (Refa\347a com dist\342ncia 1 entre m\351dias; a sobreposi\347\343o aumenta e as m\351tricas devem cair. Varie o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (limiar, registre FP e FN, e n\343o ajuste o limiar pelo teste final. Exerc\355cio: TP=8, FP=2, FN=12, TN=78.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (Resposta: precision=0.8, recall=0.4, F1=0.533. Compare \340 regress\343o: a classifica\347\343o estima uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 337.49 Tm (distribui\347\343o e usa entropia cruzada; regress\343o estima valor cont\355nuo e usa erro como MSE. [4,5]) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 3679 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 05  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Redes neurais e backpropagation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Representa\347\343o n\343o linear) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (12) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Do perceptron ao MLP) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um perceptron aplica uma decis\343o degrau a w^T x+b; o degrau n\343o \351 diferenci\341vel de forma \372til para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (SGD. Um neur\364nio com sigmoide ou ReLU fornece uma opera\347\343o diferenci\341vel quase em toda parte.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (Uma rede multicamadas \(MLP\) comp\365e mapas afins e n\343o linearidades: a^\(l\)=phi\(W^\(l\)a^\(l-1\)+b^\(l\)\).) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Sem phi n\343o linear, a composi\347\343o de quaisquer mapas afins \351 outro mapa afim, independentemente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (da profundidade. A camada oculta cria representa\347\365es intermedi\341rias; n\343o \351 uma regra simb\363lica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (escrita \340 m\343o. ReLU=max\(0,z\) preserva gradiente 1 quando z>0; sigmoide satura perto de 0 e 1.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 574.49 Tm (XOR e capacidade de representa\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (XOR produz 0,1,1,0 para \(0,0\),\(0,1\),\(1,0\),\(1,1\). Se uma reta separasse as classes, as restri\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (seriam b<0; w1+b>0; w2+b>0; w1+w2+b<0. Somando as duas desigualdades positivas, obtemos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (w1+w2+b > -b >0, contradi\347\343o. Duas unidades ocultas podem aproximar OR e AND; uma combina\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (delas representa XOR. O Lab 05 usa duas entradas, dois neur\364nios ocultos sigmoidais e sa\355da) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (sigmoide: 4 pesos + 2 biases + 2 pesos + 1 bias = 9 par\342metros.) Tj ET
+0.93 0.96 0.96 rg 47 342.09 501.28 137.4 re f
+0.02 0.44 0.46 rg 47 342.09 3 137.4 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 465.49 Tm (Exemplo de passagem direta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 448.49 Tm (Escolha h1=sigmoid\(x1+x2-0.5\), h2=sigmoid\(x1+x2-1.5\); p=sigmoid\(4h1-4h2-0.7\). Em \(0,1\),) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 433.09 Tm (h1=0.622459, h2=0.377541, z=0.27967, p=0.56947. Em \(0,0\), a diferen\347a entre h \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (aproximadamente 0.1951 e p=0.5201: a parametriza\347\343o ainda n\343o separa corretamente. Isso) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (ilustra por que n\343o basta montar neur\364nios; os pesos precisam ser ajustados. Com unidades de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (ganho 10 e sa\355da 10\(h1-h2\)-5, obt\351m-se separa\347\343o forte. Analogia: dois filtros sucessivos isolam) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (uma faixa intermedi\341ria que uma \372nica porta n\343o consegue.) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 3636 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 05  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Redes neurais e backpropagation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Regra da cadeia e treinamento) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (13) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Deriva\347\343o de tr\341s para frente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Para h_j=sigmoid\(sum_i W_ji*x_i+b_j\), z=sum_j v_j*h_j+c e p=sigmoid\(z\), a entropia cruzada produz) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (delta=p-y. Logo dL/dv_j=delta*h_j; dL/dc=delta. A derivada local oculta \351 delta_j=delta*v_j*h_j*\(1-h_j\).) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (Assim dL/dW_ji=delta_j*x_i e dL/db_j=delta_j. Calcule todos os deltas com os pesos antigos antes de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (atualiz\341-los. Caso contr\341rio, o gradiente n\343o corresponde ao forward usado. Backpropagation reutiliza) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (derivadas locais; diferen\347as finitas exigem dois forwards por par\342metro, invi\341veis para redes grandes.) Tj ET
+0.93 0.96 0.96 rg 47 477.89 501.28 122 re f
+0.02 0.44 0.46 rg 47 477.89 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 585.89 Tm (Exemplo de uma atualiza\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 568.89 Tm (Suponha y=1, p=0.6, h=[0.5,0.25], v=[0.8,-0.4], x=[1,0]. delta=-0.4, grad\(v\)=[-0.2,-0.1],) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 553.49 Tm (grad\(c\)=-0.4. delta_1=-0.4*0.8*0.25=-0.08; delta_2=-0.4*\(-0.4\)*0.25*0.75=0.03. Assim) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 538.09 Tm (grad\(W\)=[[-0.08,0],[0.03,0]], grad\(b\)=[-0.08,0.03]. Com eta=0.5, W_11 aumenta 0.04, W_21) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 522.69 Tm (diminui 0.015 e v_1 aumenta 0.1. O segundo input \351 zero, portanto seus pesos n\343o recebem) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 507.29 Tm (gradiente nesta amostra.) Tj ET
+0.93 0.96 0.96 rg 47 452.89 501.28 29 re f
+0.02 0.44 0.46 rg 47 452.89 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 468.89 Tm (\(cd labs/05_xor && go run .\)) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 437.89 Tm (Laborat\363rio e revis\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 420.89 Tm (Observe loss e as quatro probabilidades; o programa verifica classes e exporta weights.h.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 405.49 Tm (Experimente remover uma unidade oculta; a capacidade pode deixar de ser suficiente para XOR.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.09 Tm (Mude a semente e compare converg\352ncia. Teste um peso com diferen\347as centrais como no Lab 02.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 374.69 Tm (Pergunta: por que o firmware n\343o precisa de backpropagation? Ele s\363 calcula h e p com pesos fixos.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 359.29 Tm (Pergunta: treinar em quatro exemplos prova generaliza\347\343o? N\343o: XOR tem dom\355nio discreto) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 343.89 Tm (conhecido e o teste cobre a tabela; problemas reais t\352m distribui\347\365es e dom\355nios diferentes. [4,5]) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 3822 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 06  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Deep learning e otimiza\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Profundidade, inicializa\347\343o e gradientes) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (14) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Gradiente em redes profundas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Cada camada cria uma transforma\347\343o aprendida. No backpropagation, Jacobianos locais s\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (multiplicados; se seus valores singulares forem repetidamente muito menores que 1, gradientes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (desaparecem; muito maiores que 1, explodem. Sigmoide tem derivada m\341xima 0.25. Dez fatores 0.25) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (j\341 resultam em aproximadamente 9.54e-7, antes de considerar pesos. ReLU, inicializa\347\343o adequada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (e conex\365es residuais mitigam isso, mas n\343o garantem estabilidade. Inicializa\347\343o Xavier para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (ativa\347\365es sim\351tricas usa vari\342ncia aproximada 2/\(fan_in+fan_out\); He para ReLU usa 2/fan_in. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (inten\347\343o \351 evitar que vari\342ncia das ativa\347\365es colapse ou cres\347a demais.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Normaliza\347\343o, residual e dropout) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (LayerNorm normaliza caracter\355sticas de um token: mu=mean\(x\), var=mean\(\(x-mu\)^2\),) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (y=gamma*\(x-mu\)/sqrt\(var+eps\)+beta. BatchNorm usa estat\355sticas de lote e comportamento distinto na) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (infer\352ncia; n\343o confunda as duas. Uma residual y=x+F\(x\) d\341 dy/dx=I+J_F, oferecendo caminho de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (gradiente direto. Dropout aplica m\341scara aleat\363ria no treino e ajusta escala; na infer\352ncia n\343o se) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (sorteiam m\341scaras. Weight decay, early stopping e augmentation reduzem sobreajuste em condi\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (adequadas. Em modelos modernos, escolha e posi\347\343o da normaliza\347\343o afetam estabilidade.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 326.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 434.69 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (Para x=[1,3], LayerNorm sem escala/bias e com eps desprez\355vel resulta em mu=2,var=1,y=[-1,1].) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (Uma residual F\(x\)=0.1x possui derivada 1.1, enquanto uma pilha de F isoladas tem derivada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (0.1^L. Analogia: em uma cadeia de corre\347\365es de um documento, cada revisor pode acrescentar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (mudan\347as sem apagar todo o texto anterior. A residual preserva uma rota de informa\347\343o, n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (significa que a rede ignore a transforma\347\343o.) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 3866 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 06  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Deep learning e otimiza\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (SGD, momentum, Adam e diagn\363stico) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (15) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Otimiza\347\343o al\351m da descida simples) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (GD de lote usa todas as observa\347\365es; SGD usa amostra ou mini-lote, uma aproxima\347\343o ruidosa do) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (gradiente. Momentum acumula v_t=beta*v_\(t-1\)+g_t, w_t=w_\(t-1\)-eta*v_t \(conven\347\365es de escala) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (variam\). Adam usa m_t=beta1*m_prev+\(1-beta1\)g_t; v_t=beta2*v_prev+\(1-beta2\)g_t^2;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (mhat=m_t/\(1-beta1^t\), vhat=v_t/\(1-beta2^t\); w-=eta*mhat/\(sqrt\(vhat\)+eps\). Os quadrados s\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (elemento a elemento. AdamW separa weight decay do gradiente adaptativo. N\343o compare) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (otimizadores sem especificar taxa, batch, inicializa\347\343o e n\372mero de passos. [6]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 574.49 Tm (Quadr\341tica mal condicionada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (Lab 06 usa J=x^2+100y^2, Hessiana diag\(2,200\), n\372mero de condi\347\343o 100. Em \(3,3\), g=\(6,600\). Com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (eta=0.005, novo ponto \(2.97,0\). A coordenada y zera imediatamente enquanto x decai por fator 0.99.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Para estabilidade de GD nesta quadr\341tica, 0<eta<2/200=0.01; taxa 0.02 faz y crescer em magnitude.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (Em problemas n\343o convexos, Hessiana varia, e esse limite local n\343o \351 garantia global. Adam pode) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (reduzir a disparidade de escalas, mas requer cuidado com hiperpar\342metros.) Tj ET
+0.93 0.96 0.96 rg 47 446.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 446.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 462.49 Tm (go run ./labs/06_optimization) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 431.49 Tm (Diagn\363stico e revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 414.49 Tm (Registre loss de treino e valida\347\343o, norma de gradiente e tempo por passo. Se loss vira NaN,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (inspecione logits, divis\365es e taxa. Se treino cai e valida\347\343o piora, investigue sobreajuste/vazamento.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 383.69 Tm (Se ambos est\343o altos, confira representa\347\343o, labels e capacidade. Exerc\355cio: primeiro passo Adam) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (com g=10 e eta=0.01, momentos zero, eps desprez\355vel. mhat=10, vhat=100; atualiza\347\343o=-0.01.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (Compare com SGD, atualiza\347\343o=-0.1. Analogia: momentum \351 in\351rcia de uma bola numa ravina;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 337.49 Tm (Adam ajusta o comprimento do passo por coordenada. Reutilize o gradient check de XOR antes de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 322.09 Tm (escalar.) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 34 0 R >>
+endobj
+36 0 obj
+<< /Length 3808 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 07  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Sinais, amostragem e convolu\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Representa\347\343o temporal e espectral) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (16) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Da realidade ao vetor) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um sensor converte uma grandeza em amostras discretas x[n]. A frequ\352ncia de amostragem f_s) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (determina intervalo 1/f_s; N amostras representam uma janela de N/f_s segundos. Para sinal limitado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (em banda B, f_s>2B permite reconstru\347\343o ideal sob hip\363teses de Nyquist. Componentes acima de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (f_s/2 podem aparecer falsamente em frequ\352ncias menores \(aliasing\); filtro anti-alias anal\363gico deve) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (preceder a amostragem. Quantiza\347\343o do ADC, offset, ru\355do e satura\347\343o precisam ser caracterizados.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (N\343o confunda taxa de amostragem com frequ\352ncia do fen\364meno. Um buffer circular armazena janela) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (deslizante sem mover todo o vetor; stride S permite classificar a cada S/f_s segundos.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Features e transformadas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (M\351dia captura componente DC; RMS=sqrt\(sum x[n]^2/N\) mede magnitude energ\351tica; m\351dia de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (|x[n]-x[n-1]| mede varia\347\343o local. DFT: X[k]=sum x[n] exp\(-j*2*pi*k*n/N\), k=0...N-1. A resolu\347\343o em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (frequ\352ncia \351 f_s/N e o m\363dulo quadrado fornece pot\352ncia relativa. DFT direta custa O\(N^2\) para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (todos os bins; FFT reduz para O\(N log N\). Janelamento Hann reduz vazamento espectral, ao custo de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (alargar picos. A representa\347\343o tempo-frequ\352ncia resulta de aplicar DFT a janelas sobrepostas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (\(STFT\). A fase cont\351m informa\347\343o; magnitude sozinha pode perder ordem temporal.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 326.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 434.69 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (Com f_s=8000 Hz e N=256, janela=32 ms e bin=31.25 Hz. Uma senoide de 1000 Hz ocupa bin) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (32; 9000 Hz amostrados a 8000 Hz podem parecer 1000 Hz. Para senoide de amplitude 2 e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (ciclos completos, RMS=2/sqrt\(2\)=1.414. Analogia: filmar uma roda girando lentamente pode) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (faz\352-la parecer girar para tr\341s; a amostragem n\343o observou todos os estados intermedi\341rios. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (filtro anal\363gico evita ambiguidade antes que a rede tente aprender.) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 36 0 R >>
+endobj
+38 0 obj
+<< /Length 4127 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 07  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Sinais, amostragem e convolu\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Convolu\347\343o e laborat\363rio 07) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (17) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Opera\347\343o local com pesos compartilhados) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Em deep learning, convolu\347\343o normalmente significa correla\347\343o cruzada: y[t]=sum_{k=0}^{K-1} w[k]) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (x[t+k], sem inverter kernel. Em 2D, soma-se sobre canais e janela espacial. Para entrada de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (comprimento N, padding P, stride S, dilata\347\343o D, sa\355da tem floor\(\(N+2P-D*\(K-1\)-1\)/S\)+1. Uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (camada Conv2D com C_in canais, C_out filtros e kernel k_h por k_w possui C_out*\(C_in*k_h*k_w+1\)) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (par\342metros com bias. O mesmo filtro desliza sobre posi\347\365es e aprende padr\365es locais. Pooling ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (stride reduz tamanho da ativa\347\343o, mas pode perder detalhes.) Tj ET
+0.93 0.96 0.96 rg 47 462.49 501.28 122 re f
+0.02 0.44 0.46 rg 47 462.49 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 570.49 Tm (Exemplo resolvido) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 553.49 Tm (Para x=[1,2,4,7], w=[-1,1], stride=1 e sem padding, y=[1,2,3]. Filtro \351 uma diferen\347a discreta. No) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 538.09 Tm (Lab 07, imagem 3x3 cont\351m tr\352s linhas [0,1,1]; kernel 2x2 tem duas linhas [-1,1]. Mapa 2x2) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 522.69 Tm (esperado: [[2,0],[2,0]]. Uma rede pode aprender esse filtro em vez de receb\352-lo fixo. Para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 507.29 Tm (imagem 32x32x3, 16 filtros 3x3, stride 1 e padding 1, sa\355da 32x32x16 e 448 par\342metros.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 491.89 Tm (Ativa\347\365es FP32 da sa\355da ocupam 65536 bytes.) Tj ET
+0.93 0.96 0.96 rg 47 437.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 437.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 453.49 Tm (go run ./labs/07_signals) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 422.49 Tm (Laborat\363rio e revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 405.49 Tm (Treine a classifica\347\343o de senoides com tr\352s features: m\351dia, RMS e diferen\347a m\351dia. Mude) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.09 Tm (frequ\352ncia, ru\355do e amplitude; crie semente independente para avalia\347\343o \(o programa base usa a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 374.69 Tm (sequ\352ncia de PRNG cont\355nua\). Compare features com DFT. Em dados reais, agrupe janelas da) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 359.29 Tm (mesma grava\347\343o no mesmo split: janelas sobrepostas n\343o s\343o observa\347\365es independentes.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 343.89 Tm (Analogia: o kernel \351 um est\352ncil que percorre a imagem procurando a mesma borda. Pergunta: por) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 328.49 Tm (que uma convolu\347\343o pode consumir muita RAM mesmo com poucos pesos? Resposta: mapas de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 313.09 Tm (ativa\347\343o s\343o grandes; os par\342metros s\343o compartilhados, mas a sa\355da ocupa espa\347o por posi\347\343o.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 297.69 Tm (Essa \351 a ponte entre \341lgebra, classifica\347\343o e hardware.) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 38 0 R >>
+endobj
+40 0 obj
+<< /Length 3716 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 08  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML e reconhecimento de gestos) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Pipeline de sensores inerciais) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (18) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Modelo do problema) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um aceler\364metro triaxial mede acelera\347\343o espec\355fica; a orienta\347\343o altera a proje\347\343o da gravidade e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (movimentos introduzem componentes din\342micas. Um girosc\363pio mede velocidade angular. Para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (reconhecimento de gestos, capture janelas a taxa est\341vel, calibra\347\343o de offset/escala, alinhamento de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (eixos e r\363tulos temporais. O modelo pode consumir s\351ries \(N,3\) ou features. RMS por eixo, energia,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (magnitude sqrt\(ax^2+ay^2+az^2\), autocorrela\347\343o e dura\347\343o capturam padr\365es diferentes. Remo\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (de DC ou filtro passa-altas pode separar gravidade aproximadamente em certos movimentos; n\343o \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (solu\347\343o universal.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Da feature \340 rede) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (Lab 08 simula gesto horizontal versus vertical, adicionando senoide ao eixo 0 ou 1 e ru\355do aos tr\352s) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (eixos. O classificador log\355stico recebe RMS de cada eixo. Uma extens\343o real utiliza Conv1D com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (canais de sensores, seguida de pooling global e softmax. Para N=64, 3 canais, 8 filtros de tamanho 5) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (e bias, h\341 8*\(3*5+1\)=128 par\342metros e sa\355da v\341lida 60x8. O campo receptivo cresce ao empilhar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (camadas; sem padding e stride 1, dois kernels de 5 cobrem 9 amostras, n\343o 10. Compare) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (classifica\347\343o por features com redes aprendidas sob mesmo or\347amento.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 326.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 434.69 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (Janela ax=[1,-1,1,-1], ay=[0.1,-0.1,0.1,-0.1], az=[0,0,0,0]. RMS=\(1,0.1,0\). Se w=[2,-2,0], b=0,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (z=1.8, p=0.858 para classe horizontal. Ao girar sensor 90 graus, RMS pode trocar de eixo; o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (mesmo gesto pode ser classificado errado. Analogia: observar algu\351m acenar de frente ou de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (lado muda a proje\347\343o do movimento, n\343o o significado do gesto. Uma coleta representativa \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (mais importante que aumentar par\342metros.) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 40 0 R >>
+endobj
+42 0 obj
+<< /Length 4147 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 08  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML e reconhecimento de gestos) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Laborat\363rio e coleta real) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (19) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Sem acess\363rios: experimento controlado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Execute Lab 08. Ele compara dois tipos sint\351ticos de gesto, duas imagens e um detector de anomalia;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (cada experimento tem sua pr\363pria fun\347\343o. Sementes separadas criam treino e teste da mesma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (fam\355lia. Experimente trocar ru\355do 0.15 por 0.5 e reduzir amplitude. Compare a matriz de confus\343o.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Fa\347a um teste adverso: inverta os eixos somente no teste. A avalia\347\343o revela se o modelo depende) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (da orienta\347\343o. N\343o publique os resultados como precis\343o para gestos humanos.) Tj ET
+0.93 0.96 0.96 rg 47 566.89 501.28 29 re f
+0.02 0.44 0.46 rg 47 566.89 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 582.89 Tm (go run ./labs/08_tinyml) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 551.89 Tm (Com aceler\364metro opcional) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 534.89 Tm (Escolha m\363dulo I2C compat\355vel com 3,3 V e confira o datasheet. Em muitas placas ESP32 cl\341ssicas,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 519.49 Tm (SDA=GPIO21 e SCL=GPIO22 s\343o padr\365es comuns, mas configur\341veis; use o pinout da sua placa,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 504.09 Tm (GND comum e alimenta\347\343o especificada pelo m\363dulo. N\343o assuma que um breakout tolera 5 V.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 488.69 Tm (Programe captura serial CSV com timestamp, ax, ay, az, label e session_id; valide frequ\352ncia e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 473.29 Tm (perdas. Colete repouso e gestos de pessoas/orienta\347\365es variadas; deixe uma sess\343o/pessoa inteira) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 457.89 Tm (fora do treino. No Go, recorte janelas, normalize usando estat\355sticas de treino, exporte modelo e teste) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 442.49 Tm (no dispositivo. Use estado de repouso/UNKNOWN para reduzir a\347\365es involunt\341rias.) Tj ET
+0.93 0.96 0.96 rg 47 273.29 501.28 152.8 re f
+0.02 0.44 0.46 rg 47 273.29 3 152.8 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 412.09 Tm (Revis\343o e solu\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 395.09 Tm (A 100 Hz, uma janela de 64 amostras dura 0.64 s; com stride 16, uma decis\343o ocorre a cada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 379.69 Tm (0.16 s, depois de preencher a janela. Lat\352ncia real inclui aquisi\347\343o, pr\351-processamento e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 364.29 Tm (infer\352ncia. Pergunta: por que 200 janelas sobrepostas da mesma grava\347\343o n\343o substituem 200) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (sess\365es? Porque compartilham eventos e ru\355do, violando independ\352ncia. Pergunta: qual t\351cnica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (do cap\355tulo de classifica\347\343o evita confundir precis\343o com confiabilidade? Matriz de confus\343o,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (m\351tricas por classe e avalia\347\343o agrupada. O produto desta etapa \351 um classificador de padr\343o,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 302.69 Tm (n\343o uma linguagem.) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 42 0 R >>
+endobj
+44 0 obj
+<< /Length 3569 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 09  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Vis\343o computacional) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Pixels, features e CNN) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (20) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Representa\347\343o e arquitetura) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Imagem em tons de cinza \351 matriz HxW; RGB usa tr\352s canais. Em um modelo, pixels s\343o convertidos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (ao tipo e faixa de treinamento, por exemplo uint8/255 -> float32 em [0,1]. Classifica\347\343o gera um r\363tulo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (da imagem inteira; detec\347\343o prev\352 posi\347\343o e classe; segmenta\347\343o atribui r\363tulo a pixels. Cada tarefa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (usa alvos, losses e m\351tricas diferentes. Uma CNN usa correla\347\343o cruzada, ReLU, downsampling e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (proje\347\343o final. Convolu\347\365es separ\341veis depthwise e pointwise reduzem custo: depthwise k^2*C_in +) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (pointwise C_in*C_out pesos \(sem bias\), em vez de k^2*C_in*C_out. A qualidade pode mudar.) Tj ET
+0.93 0.96 0.96 rg 47 447.09 501.28 137.4 re f
+0.02 0.44 0.46 rg 47 447.09 3 137.4 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 570.49 Tm (Exemplo de or\347amento) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 553.49 Tm (Para 3x3, C_in=16, C_out=32, convolu\347\343o densa usa 4608 pesos, separ\341vel usa 144+512=656) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 538.09 Tm (\(cerca de 7 vezes menos\). Sa\355da 32x32x32 em int8 ocupa 32768 bytes, em FP32 131072. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 522.69 Tm (mem\363ria de pico inclui entradas, sa\355das vivas, buffers tempor\341rios e alinhamento. Em um ESP32) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 507.29 Tm (cl\341ssico, n\343o basta olhar n\372mero de pesos. Uma imagem 320x240 RGB888 crua ocupa 230400) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 491.89 Tm (bytes antes do modelo; reduzir resolu\347\343o e canais pode ser necess\341rio, ou usar uma variante) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 476.49 Tm (com PSRAM compat\355vel.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 445.09 Tm (Analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 428.09 Tm (Uma CNN aprende uma hierarquia como um inspetor: primeiro bordas e contrastes, depois texturas e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 412.69 Tm (combina\347\365es, por fim evid\352ncia global. A analogia n\343o implica que cada filtro tenha interpreta\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 397.29 Tm (humana. A posi\347\343o e o tamanho do campo receptivo limitam que padr\365es o filtro consegue combinar.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 381.89 Tm (A rede pode aprender atalhos como fundo ou ilumina\347\343o, em vez do objeto; por isso o desenho do) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 366.49 Tm (dataset \351 parte da engenharia.) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 44 0 R >>
+endobj
+46 0 obj
+<< /Length 3955 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 09  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Vis\343o computacional) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Laborat\363rio de imagem e valida\347\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (21) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Classifica\347\343o sint\351tica no Lab 08) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (O gerador cria imagens 8x8 com uma linha vertical ou horizontal em posi\347\343o aleat\363ria mais ru\355do. As) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (features dx e dy s\343o a soma de diferen\347as absolutas entre pixels adjacentes nas duas dire\347\365es,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (dividida por 56. Para uma linha vertical interior perfeita, dx soma 16 transi\347\365es e dy=0, logo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (dx=16/56=0.2857. Para horizontal, inverte. Um classificador linear separa as duas features. Teste) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (linhas diagonais, deslocamento, ru\355do e baixa intensidade: a classe real pode sair do dom\355nio. N\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (confunda esse experimento com detec\347\343o de objetos em c\342mera.) Tj ET
+0.93 0.96 0.96 rg 47 551.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 551.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 567.49 Tm (go run ./labs/08_tinyml) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 536.49 Tm (Extens\343o para c\342mera) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 519.49 Tm (Para um primeiro dataset real, use uma c\342mera do computador ou imagens autorizadas;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 504.09 Tm (redimensione a 32x32 ou 64x64, se a tarefa permitir. Defina duas classes e uma UNKNOWN. Salve) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 488.69 Tm (origem, ilumina\347\343o, sess\343o e r\363tulo. Divida por objeto/sess\343o antes de augmentar. Teste mudan\347a de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 473.29 Tm (fundo e luz. Uma c\342mera ESP32 requer placa, interface e pinagem espec\355ficas, frequ\352ncia e RAM) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 457.89 Tm (suficientes; o m\363dulo de desenvolvimento comum n\343o possui c\342mera integrada. Comece no PC,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 442.49 Tm (exporte um modelo pequeno e avalie mem\363ria no alvo antes de comprar hardware. Evite pessoas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 427.09 Tm (identific\341veis ou imagens sem permiss\343o.) Tj ET
+0.93 0.96 0.96 rg 47 288.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 288.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 396.69 Tm (Revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 379.69 Tm (Exerc\355cio: uma entrada 28x28x1 passa por 8 filtros 3x3 sem padding, stride 1. Sa\355da=26x26x8,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 364.29 Tm (pesos=8*\(9+1\)=80; ativa\347\365es FP32=21632 bytes. O c\341lculo retoma o cap\355tulo de sinais. Por que) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (separar fotos quase id\352nticas do mesmo objeto entre treino/teste \351 ruim? A rede pode memorizar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (a cena; dividir por objeto e sess\343o testa generaliza\347\343o melhor. Compare a CNN proposta ao) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (baseline dx/dy em custo e m\351tricas, e s\363 escolha CNN se houver ganho comprovado.) Tj ET
+endstream
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 46 0 R >>
+endobj
+48 0 obj
+<< /Length 3809 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 10  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Detec\347\343o de anomalias) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Estat\355stica e comportamento normal) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (22) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Supervisionado versus n\343o supervisionado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Anomalia \351 desvio de um contexto definido, n\343o sin\364nimo de falha. Em dados rotulados, classifica\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (bin\341ria aprende normal/falha; quando falhas s\343o raras ou desconhecidas, estima-se distribui\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (normal e detecta-se desvio. O z-score z=\(x-mu\)/sigma usa m\351dia e desvio do treino normal. Para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (gaussiana ideal, |z|>=3 tem probabilidade aproximada de 0.27%; dados reais podem ter caudas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (pesadas, autocorrela\347\343o e sazonalidade. Estat\355sticas robustas: mediana e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (MAD=median\(|x-median\(x\)|\); para gaussiana, sigma aproximadamente 1.4826*MAD. Em m\372ltiplas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (vari\341veis, dist\342ncia de Mahalanobis d^2=\(x-mu\)^T Sigma^-1 \(x-mu\) considera correla\347\343o; regularize a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (covari\342ncia se quase singular.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Autoencoder e modelos temporais) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Um autoencoder aprende encoder f e decoder g minimizando erro ||x-g\(f\(x\)\)||^2 em dados normais. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (gargalo for\347a compress\343o; erro alto pode indicar padr\343o novo. Mas autoencoder poderoso pode) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (reconstruir anomalias tamb\351m. Um modelo de previs\343o temporal aprende x_t a partir de hist\363rico e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (usa res\355duos como sinal; se carga di\341ria muda, normalize por hor\341rio/estado operacional. EWMA) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (s_t=alpha*x_t+\(1-alpha\)*s_prev suaviza ru\355do, mas atrasa resposta. Em infraestrutura, combine CPU,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (lat\352ncia, tr\341fego e erros, n\343o interprete CPU alta isoladamente.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 106.6 re f
+0.02 0.44 0.46 rg 47 326.69 3 106.6 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 419.29 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (Se mu=5, sigma=1, medi\347\365es 6.5 e 9 d\343o z=1.5 e 4. Com limiar 3, a segunda \351 suspeita. Uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (m\341quina que normalmente vibra mais em alta rota\347\343o exige distribui\347\343o condicionada \340 rota\347\343o;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (comparar com repouso gera falso positivo. Analogia: temperatura de 38 graus pode ser normal) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (no motor, mas n\343o em outro contexto. O limiar precisa de unidade, refer\352ncia e custo de erro.) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 48 0 R >>
+endobj
+50 0 obj
+<< /Length 4048 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 10  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Detec\347\343o de anomalias) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Laborat\363rio 08 e avalia\347\343o temporal) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (23) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Experimento e varia\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (O programa estima mu e sigma em 500 amostras normais sintetizadas em torno de 5. O teste gera) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (normais e an\364malas deslocadas de +5, alternando classes; |z|>=3 decide. Esse teste balanceado n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (reproduz incid\352ncia rara do mundo real. Altere deslocamento para 2, ru\355do para 1.5 e introduza uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (mudan\347a lenta da m\351dia. Compare recall, precision e taxa de falsos positivos por hora. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (probabilidade de falso alarme por janela n\343o \351 igual \340 de um dia inteiro. Janelas correlacionadas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (exigem avalia\347\343o por eventos.) Tj ET
+0.93 0.96 0.96 rg 47 551.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 551.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 567.49 Tm (go run ./labs/08_tinyml) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 536.49 Tm (Projeto de monitoramento real) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 519.49 Tm (Registre m\351tricas ao longo do tempo com timestamp, unidade, frequ\352ncia e contexto. Defina baseline) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 504.09 Tm (por m\341quina ou servi\347o, mantenha uma janela de valida\347\343o posterior ao treino e uma terceira janela) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 488.69 Tm (final. Aplique histerese, por exemplo entrar em alarme ap\363s K janelas consecutivas e sair ap\363s M) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 473.29 Tm (normais, escolhidos com valida\347\343o. Monitore drift e atualize somente com per\355odos confirmados como) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 457.89 Tm (normais; atualiza\347\343o autom\341tica em falhas pode normalizar a pr\363pria falha. Para vibra\347\343o, use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 442.49 Tm (aceler\364metro adequadamente fixado, mantenha sensores e cabos fora de partes m\363veis, e nunca) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 427.09 Tm (provoque defeitos perigosos para coletar exemplos.) Tj ET
+0.93 0.96 0.96 rg 47 273.29 501.28 137.4 re f
+0.02 0.44 0.46 rg 47 273.29 3 137.4 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 396.69 Tm (Revis\343o cumulativa e resposta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 379.69 Tm (Se preval\352ncia \351 1%, recall 90%, FPR 5%, em 10000 eventos h\341 90 TP e 495 FP;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 364.29 Tm (precision=90/585=15.38%. Isso recupera m\351tricas e mostra por que um detector com boa recall) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (pode gerar fadiga. Pergunta: quando escolher autoencoder em vez de z-score? Quando rela\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (multivariadas e n\343o lineares justificam complexidade e h\341 dados normais representativos, com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (ganho em avalia\347\343o temporal. N\343o confunda detec\347\343o de anomalia com diagn\363stico causal ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 302.69 Tm (previs\343o de tempo at\351 falha.) Tj ET
+endstream
+endobj
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 50 0 R >>
+endobj
+52 0 obj
+<< /Length 3688 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 11  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (\301udio e reconhecimento de voz) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Da onda ac\372stica ao classificador) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (24) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Tr\352s tarefas distintas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Detec\347\343o de palavra-chave \(KWS\) reconhece um vocabul\341rio curto e pode rodar em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (microcontroladores. Reconhecimento autom\341tico de fala \(ASR\) converte \341udio em texto; usa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (modelagem ac\372stica e/ou sequ\352ncia para palavras arbitr\341rias e \351 bem mais exigente. Identifica\347\343o de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (locutor responde quem falou, n\343o o que falou, e levanta quest\365es de privacidade. Para automa\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (local, KWS pode detectar comandos fixos; para frases variadas, ASR alimenta um modelo textual.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (Nosso Lab 13 classifica tons sint\351ticos e ensina a representa\347\343o espectral; n\343o implementa KWS de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (voz humana nem ASR.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Mel, log-mel e MFCC) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (Captura PCM mono a 16 kHz \351 comum em fala. Segmente em janelas de 25 ms \(400 amostras\) com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (stride 10 ms \(160\), aplique Hann e FFT. Mel\(f\)=2595 log10\(1+f/700\) \351 uma escala perceptual) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (aproximada. Um banco de filtros triangulares agrega pot\352ncia espectral em bandas mel; aplique) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (log\(max\(E,eps\)\) para reduzir faixa din\342mica. MFCC aplica DCT \340s energias log-mel. CNNs pequenas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (podem operar diretamente no espectrograma log-mel. Para 1 segundo e sem padding,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (1+floor\(\(16000-400\)/160\)=98 quadros; 40 bandas produzem 3920 valores, cerca de 3.83 KiB em int8.) Tj ET
+0.93 0.96 0.96 rg 47 326.69 501.28 122 re f
+0.02 0.44 0.46 rg 47 326.69 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 434.69 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 417.69 Tm (Se pot\352ncia no bin 32 \351 100 e no bin 8 \351 4, a feature do Lab 13 vale) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (ln\(\(100+1\)/\(4+1\)\)=ln\(20.2\)=3.006. A raz\343o distingue qual faixa domina, apesar de ru\355do. Para fala,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (uma palavra varia de dura\347\343o e fonemas, de modo que um \372nico bin n\343o basta. Analogia: em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (uma partitura, espectrograma mostra energia por altura e tempo; reconhecer palavra exige) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (sequ\352ncia de padr\365es, n\343o uma \372nica nota.) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 52 0 R >>
+endobj
+54 0 obj
+<< /Length 4105 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 11  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (\301udio e reconhecimento de voz) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Laborat\363rio 13 e voz real) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (25) Tj ET
+0.93 0.96 0.96 rg 47 671.89 501.28 29 re f
+0.02 0.44 0.46 rg 47 671.89 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 687.89 Tm (go run ./labs/13_audio) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 656.89 Tm (Investiga\347\343o com tons) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 639.89 Tm (O programa calcula a pot\352ncia em dois bins com DFT janelada Hann, gera senoides de bins 8 e 32) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 624.49 Tm (com ru\355do e treina classifica\347\343o log\355stica. Fixe f_s=8000 Hz hipot\351tico para interpretar esses bins) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 609.09 Tm (como 250 e 1000 Hz. Experimente trocar a frequ\352ncia do teste para bin 9 ou 31 e variar ru\355do.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 593.69 Tm (Compare DFT pontual com FFT completa. Se mudar taxa de amostragem, as frequ\352ncias f\355sicas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 578.29 Tm (associadas aos bins mudam. A medi\347\343o valida apenas distin\347\343o de tons na distribui\347\343o simulada.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 551.89 Tm (Extens\343o de palavra-chave) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 534.89 Tm (Use o microfone do PC inicialmente. Grave clips PCM WAV mono, normalize taxa de amostragem e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 519.49 Tm (preserve o r\363tulo e ID da sess\343o/locutor; colete 'ligar', 'desligar', sil\352ncio e palavras desconhecidas,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 504.09 Tm (com autoriza\347\343o. Speech Commands \351 refer\352ncia p\372blica de metodologia e dados em ingl\352s; para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 488.69 Tm (portugu\352s, colete vocabul\341rio adequado. Separe locutores entre conjuntos antes de aplicar ru\355do e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 473.29 Tm (deslocamento temporal. Implemente leitor WAV, STFT, banco mel e um classificador em Go;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 457.89 Tm (compare regress\343o log\355stica com CNN pequena. Depois avalie microfone I2S compat\355vel com a placa,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 442.49 Tm (seguindo datasheet/pinout e or\347amento de energia/mem\363ria. N\343o conecte microfone com n\355vel) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 427.09 Tm (incompat\355vel.) Tj ET
+0.93 0.96 0.96 rg 47 273.29 501.28 137.4 re f
+0.02 0.44 0.46 rg 47 273.29 3 137.4 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 396.69 Tm (Revis\343o e crit\351rios de sucesso) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 379.69 Tm (Exerc\355cio: 2 segundos mono a 16 kHz e PCM16 ocupam 64000 bytes de amostras, sem) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 364.29 Tm (cabe\347alho WAV. Para reduzir RAM, processe janelas em buffer circular. O classificador de tons) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (n\343o recebe letras e n\343o pode gerar transcri\347\343o. No projeto final, texto \351 entrada inicial; voz exige) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (KWS ou ASR treinado/testado separadamente. Um wake word e confirma\347\343o podem reduzir) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (acionamentos acidentais, mas n\343o garantem seguran\347a. Me\347a recall por comando, rejei\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 302.69 Tm (UNKNOWN e falsos acionamentos por hora em \341udio cont\355nuo. [10]) Tj ET
+endstream
+endobj
+55 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 54 0 R >>
+endobj
+56 0 obj
+<< /Length 4120 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 12  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (NLP, tokeniza\347\343o e embeddings) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Da string ao espa\347o vetorial) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (26) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Tokeniza\347\343o e vocabul\341rio) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um modelo de linguagem recebe IDs inteiros, n\343o letras abstratas. Tokenizador converte texto em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (sequ\352ncia e um decodificador realiza transforma\347\343o inversa quando poss\355vel. Tokeniza\347\343o por) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (palavra \351 simples, mas cria vocabul\341rio enorme e OOV. Por caracteres evita OOV comum, por\351m) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (alonga contexto; byte-level cobre qualquer sequ\352ncia UTF-8 com at\351 256 s\355mbolos base, mas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (caracteres acentuados podem usar m\372ltiplos bytes. BPE come\347a com s\355mbolos base, conta pares) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (adjacentes e funde repetidamente o par mais frequente durante ajuste no corpus de treino. As fus\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (s\343o aprendidas e versionadas. Tokens especiais PAD, UNK, BOS, EOS e SEP t\352m fun\347\365es distintas;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (m\341scaras impedem que PAD afete aten\347\343o ou loss. [7]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Embeddings e sem\342ntica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Embedding E tem dimens\343o V por d. O token t seleciona linha E[t,:]; equivalentemente, one-hot de V) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (multiplicado por E. No treino, gradiente atualiza apenas linhas presentes \(somando ocorr\352ncias\) e, se) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (embeddings de sa\355da forem compartilhados, tamb\351m recebe gradiente da proje\347\343o. Vetores pr\363ximos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (podem representar contextos semelhantes, mas n\343o significam verdade factual. Positional embedding) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (P[i,:] ou codifica\347\343o rotacional/senoidal fornece informa\347\343o de ordem. Sem posi\347\343o, uma aten\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (sem m\341scara \351 equivariante a permuta\347\365es; a posi\347\343o \351 necess\341ria para distinguir 'c\343o morde) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (homem' de 'homem morde c\343o'.) Tj ET
+0.93 0.96 0.96 rg 47 295.89 501.28 122 re f
+0.02 0.44 0.46 rg 47 295.89 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 403.89 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (Vocabul\341rio {luz:0, ligada:1, desligada:2, SEP:3}; E[0]=[1,0], E[1]=[0.8,0.2]. Similaridade) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (cosseno=0.8/sqrt\(0.68\)=0.970. Se E[2]=[-0.8,0.2], similaridade com luz=-0.970. S\343o valores) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (ilustrativos, n\343o significados inatos. Para V=32000, d=512, tabela tem 16,384,000 pesos \(62.5) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (MiB em FP32, 15.625 MiB em int8 antes de metadados\). Analogia: o ID \351 uma chave de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 325.29 Tm (cat\341logo; embedding \351 a ficha num\351rica aprendida do item, n\343o o significado em texto.) Tj ET
+endstream
+endobj
+57 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 56 0 R >>
+endobj
+58 0 obj
+<< /Length 3945 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 12  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (NLP, tokeniza\347\343o e embeddings) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Modelos n-gram e linguagem) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (27) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Distribui\347\343o de pr\363ximo token) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um modelo autorregressivo fatoriza P\(t_1,...,t_T\)=prod P\(t_i|t_<i\). Um bigrama aproxima P\(t_i|t_<i\)) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (por P\(t_i|t_\(i-1\)\); limita contexto, mas \351 um baseline claro. Estimativa por contagem: P\(j|i\)=C_ij/sum_j) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (C_ij; Laplace smoothing adiciona alpha a cada transi\347\343o, denominador C_i+alpha*V. Evita) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (probabilidade zero em combina\347\365es n\343o vistas. Cross-entropy m\351dia em nats mede log-probabilidade) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (do pr\363ximo token; perplexity=exp\(loss\) se tokens/pol\355tica de avalia\347\343o s\343o iguais. Tokenizadores) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (diferentes n\343o permitem compara\347\343o direta de perplexity sem normaliza\347\343o adequada.) Tj ET
+0.93 0.96 0.96 rg 47 551.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 551.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 567.49 Tm (go run ./labs/09_language) Tj ET
+0.93 0.96 0.96 rg 47 409.09 501.28 137.4 re f
+0.02 0.44 0.46 rg 47 409.09 3 137.4 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 532.49 Tm (Exemplo e laborat\363rio) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 515.49 Tm (Lab 09 usa texto de c\363digo Go com tokens separados por espa\347os. Ap\363s '\)' aparecem tr\352s '{' e o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 500.09 Tm (vocabul\341rio tem 7 tokens \(func, main, \(, \), {, }, add\). Com alpha=1, P\('{'|'\)'\)=\(3+1\)/\(3+7\)=0.4, cada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 484.69 Tm (um dos outros vale 0.1. A loss nessa transi\347\343o \351 -ln\(0.4\)=0.916. Implemente gera\347\343o: sorteie) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 469.29 Tm (pr\363ximo ID por distribui\347\343o cumulativa, acrescente-o ao contexto e repita at\351 EOS ou limite.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 453.89 Tm (Compare greedy \(argmax\) com amostragem. Adicione trigrama e veja onde contagens ficam) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 438.49 Tm (esparsas. Separe corpus de teste antes de contar.) Tj ET
+0.93 0.96 0.96 rg 47 295.09 501.28 122 re f
+0.02 0.44 0.46 rg 47 295.09 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 403.09 Tm (Revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.09 Tm (Um vocabul\341rio de 50000 tokens com d=768 tem 38.4 milh\365es de valores s\363 na tabela. Qual o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 370.69 Tm (custo FP16? 76.8 MB decimais. Se loss=ln\(4\), perplexity=4; n\343o significa exatamente quatro) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 355.29 Tm (palavras poss\355veis em cada posi\347\343o. Pergunta: por que um bigrama n\343o aprende depend\352ncias) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 339.89 Tm (distantes? A condi\347\343o \351 s\363 o token anterior. O Transformer utiliza aten\347\343o para acessar posi\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 324.49 Tm (relevantes, e seus pesos s\343o aprendidos por gradientes como no MLP.) Tj ET
+endstream
+endobj
+59 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 58 0 R >>
+endobj
+60 0 obj
+<< /Length 4057 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 13  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: aten\347\343o e arquitetura) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Aten\347\343o escalada) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (28) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Deriva\347\343o matricial) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Se X tem T tokens e largura d_model, Q=XW_Q, K=XW_K, V=XW_V t\352m T linhas. Para uma cabe\347a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (de dimens\343o d_k, scores S=Q K^T/sqrt\(d_k\), shape T por T. A linha i representa a relev\342ncia de cada) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (chave j para a consulta i; softmax \351 aplicado por linha. A m\341scara causal soma -infinito aos scores j>i,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (de modo que o token i n\343o observe o futuro; em c\363digo, exclua essas entradas do softmax. A sa\355da) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (A=softmax\(S+M\)V, de dimens\343o T por d_v. A divis\343o por sqrt\(d_k\) controla a vari\342ncia do produto) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (escalar: se componentes independentes t\352m vari\342ncia 1, a soma de d_k produtos tem vari\342ncia d_k.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (Scores muito grandes saturam softmax. [8]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Aten\347\343o calculada \340 m\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (Para q=[1,0], k1=[1,0], k2=[0,1], d_k=2, scores=[0.7071,0].) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Softmax=[exp\(0.7071\)/\(exp\(0.7071\)+1\),1/\(exp\(0.7071\)+1\)] = [0.66976,0.33024]. Se v1=[2,0], v2=[0,4],) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (sa\355da=[1.33952,1.32096]. Na posi\347\343o inicial, m\341scara causal permite somente v1; sa\355da=[2,0].) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (Observe que chaves e valores s\343o proje\347\365es diferentes: pontua\347\343o pode consultar uma caracter\355stica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (e transportar outra. Analogia: consulta \351 pergunta de pesquisa, chave \351 \355ndice de cat\341logo e valor \351 o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (conte\372do recuperado; aten\347\343o combina resultados ponderados, n\343o busca literal em banco.) Tj ET
+0.93 0.96 0.96 rg 47 391.69 116.32 52 re f
+0.02 0.44 0.46 rg 47 391.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 61.8 421.69 Tm (Tokens + posi\347\343o) Tj ET
+0.02 0.44 0.46 RG 1 w 165.32 416.69 m 172.32 416.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 419.69 m 172.32 416.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 413.69 m 172.32 416.69 l S
+0.93 0.96 0.96 rg 175.32 391.69 116.32 52 re f
+0.02 0.44 0.46 rg 175.32 391.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 216.59 421.69 Tm (Q, K, V) Tj ET
+0.02 0.44 0.46 RG 1 w 293.64 416.69 m 300.64 416.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 419.69 m 300.64 416.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 413.69 m 300.64 416.69 l S
+0.93 0.96 0.96 rg 303.64 391.69 116.32 52 re f
+0.02 0.44 0.46 rg 303.64 391.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 317.86 421.69 Tm (Scores + m\341scara) Tj ET
+0.02 0.44 0.46 RG 1 w 421.96 416.69 m 428.96 416.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 419.69 m 428.96 416.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 413.69 m 428.96 416.69 l S
+0.93 0.96 0.96 rg 431.96 391.69 116.32 52 re f
+0.02 0.44 0.46 rg 431.96 391.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 450.62 421.69 Tm (Softmax e soma) Tj ET
+endstream
+endobj
+61 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 60 0 R >>
+endobj
+62 0 obj
+<< /Length 3926 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 13  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: aten\347\343o e arquitetura) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Bloco decoder e custo) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (29) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Multi-head, FFN e residual) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Cada cabe\347a usa proje\347\365es distintas, concatena sa\355das e aplica W_O. Se d_model=512 e 8 cabe\347as) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (iguais, d_k=d_v=64. N\343o s\343o oito modelos inteiros; s\343o subespa\347os projetados. Uma configura\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (pre-norm t\355pica \351 R=X+Attention\(LN\(X\)\); Y=R+FFN\(LN\(R\)\), onde FFN aplica W_1, ativa\347\343o \(GELU,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (ReLU ou variante gated\) e W_2 a cada posi\347\343o independentemente. Aten\347\343o mistura posi\347\365es, FFN) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (mistura canais. No final, proje\347\343o para V logits e softmax. Decoder-only usa m\341scara causal e prev\352) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (pr\363ximos tokens; encoder bidirecional usa contexto em ambos os lados; encoder-decoder cruza) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (aten\347\343o com representa\347\365es do encoder. A arquitetura original de 2017 \351 encoder-decoder; modelos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (GPT-style usam decoder causal.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Par\342metros e complexidade) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Com Q,K,V,O quadradas d por d e FFN d por 4d por d, cada bloco tem aproximadamente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (4d^2+8d^2=12d^2 pesos, excluindo biases e normaliza\347\343o. Para d=512, 3,145,728 pesos por bloco;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (12 blocos cerca de 37.75 milh\365es, antes de embeddings. Aten\347\343o densa tem custo O\(T^2*d\) e score) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (matrix O\(T^2\) por cabe\347a; proje\347\365es/FFN custam O\(T*d^2\). Para T=2048 e 8 cabe\347as, materializar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (scores FP32 ocupa 2048^2*8*4=128 MiB numa camada. Kernels que processam blocos podem evitar) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (materializar toda matriz. N\343o confunda complexidade assint\363tica com tempo medido: largura de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (banda, kernel e tamanho importam.) Tj ET
+0.93 0.96 0.96 rg 47 311.29 501.28 106.6 re f
+0.02 0.44 0.46 rg 47 311.29 3 106.6 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 403.89 Tm (Revis\343o de shapes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (Exerc\355cio: X=10x8, uma cabe\347a d_k=d_v=4. Q,K,V=10x4; QK^T=10x10; A=10x4. A m\341scara) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (altera valores, n\343o shape. Se duplicar T, scores quadruplicam. Por que usar residual? Retome o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (cap\355tulo de profundidade: gradiente disp\365e de caminho identidade. Por que FFN precisa n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (linearidade? Sem ela, as duas matrizes poderiam ser fundidas numa \372nica transforma\347\343o linear.) Tj ET
+endstream
+endobj
+63 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 62 0 R >>
+endobj
+64 0 obj
+<< /Length 3756 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 13  /  03) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: aten\347\343o e arquitetura) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Deriva\347\343o do backward e laborat\363rio 10) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (30) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Gradiente da aten\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Para uma consulta, a_i=softmax\(s\)_i e c=sum a_i v_i. Dado g_c=dL/dc, g_v_i=a_i g_c e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (g_a_i=dot\(g_c,v_i\). A derivada softmax \351 da_i/ds_j=a_i*\(delta_ij-a_j\). Portanto) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (g_s_i=a_i*\(g_a_i-sum_j a_j*g_a_j\). Como s_i=dot\(q,k_i\)/sqrt\(d\), g_q=sum_i g_s_i*k_i/sqrt\(d\);) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (g_k_i=g_s_i*q/sqrt\(d\). Para Q=xW_Q, use a rela\347\343o do cap\355tulo 2: g_W_Q=x^T g_Q e g_x=g_Q) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (W_Q^T. Gradientes de Q,K,V e residual se somam na entrada compartilhada. Para embedding,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (acumule g_x na linha do ID; ocorr\352ncias repetidas somam, n\343o sobrescrevem.) Tj ET
+0.93 0.96 0.96 rg 47 462.49 501.28 122 re f
+0.02 0.44 0.46 rg 47 462.49 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 570.49 Tm (Exemplo de gradiente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 553.49 Tm (Para a=[0.75,0.25] e g_a=[2,6], m\351dia ponderada=3. Logo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 538.09 Tm (g_s=[0.75*\(2-3\),0.25*\(6-3\)]=[-0.75,0.75]. Soma zero: adicionar mesma constante aos scores n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 522.69 Tm (altera softmax. Se g_a for constante, gradiente nos scores \351 zero. No Lab 14, use esse c\341lculo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 507.29 Tm (no backward e verifique por diferen\347as centrais. Para ReLU, derivada local \351 1 acima de zero e 0) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 491.89 Tm (abaixo; em zero, a implementa\347\343o usa 0.) Tj ET
+0.93 0.96 0.96 rg 47 437.49 501.28 29 re f
+0.02 0.44 0.46 rg 47 437.49 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 453.49 Tm (go run ./labs/10_transformer) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 422.49 Tm (Laborat\363rio e revis\343o cumulativa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 405.49 Tm (Lab 10 tem V=4, T=2, d=2, embedding=8, posi\347\343o=4, proje\347\365es Q/K/V/O=16, FFN=8 e sa\355da=8: 44) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.09 Tm (par\342metros, sem biases/normaliza\347\343o. Prediz o pr\363ximo token de oito triplas sint\351ticas; treinamento) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 374.69 Tm (usa 88 forwards por gradiente \(diferen\347as centrais\), al\351m de avalia\347\365es. A gera\347\343o greedy desliza) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 359.29 Tm (janela de dois tokens. Modifique exemplos e compare loss; n\343o interprete como linguagem humana.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 343.89 Tm (Revise gradiente, embeddings, softmax e residual. O Lab 14 estende a ideia com backward anal\355tico;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 328.49 Tm (\351 um decoder simplificado de tokens de a\347\343o, n\343o um LLM geral.) Tj ET
+endstream
+endobj
+65 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 64 0 R >>
+endobj
+66 0 obj
+<< /Length 4204 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 14  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Treinamento de modelos de linguagem) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Corpus, objetivo e processamento) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (31) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Pr\351-treinamento autorregressivo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um LLM \351 um modelo de linguagem com grande n\372mero de par\342metros e treinamento em corpus) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (amplo; n\343o h\341 limiar universal de tamanho. O objetivo causal \351 L=-\(1/N\) sum ln) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (P_theta\(t_next|context\). Teacher forcing fornece tokens reais anteriores durante o treino; na gera\347\343o,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (o pr\363prio token produzido vira entrada, de modo que erros podem acumular. Para uma sequ\352ncia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm ([BOS,a,b,c,EOS], entrada [BOS,a,b,c], alvo [a,b,c,EOS]. Calcule logits para todas as posi\347\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (permitidas e fa\347a m\341scara de padding; normalize loss pelo n\372mero de alvos v\341lidos. Separe) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (documentos, n\343o apenas janelas, para evitar vazamento. Remova duplicatas, dados pessoais) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (desnecess\341rios e material sem direitos de uso. Registre licen\347a, qualidade e distribui\347\343o lingu\355stica.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Pipeline de treino) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Tokenize documentos com tokenizer ajustado apenas no treino; agrupe lotes por comprimento ou use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (packing com limites expl\355citos. Inicialize pesos, escolha otimizador, warmup e schedule \(p.ex. cosine) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (decay\), fa\347a forward, loss, backward, acumule gradientes, clip global e update. Gradient accumulation) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (simula batch maior quando a loss \351 normalizada corretamente, mas n\343o reduz custo total. Mixed) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (precision usa tipos menores para alguns c\341lculos; FP16 tem faixa limitada, BF16 tem expoente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (semelhante a FP32 e mantissa menor. Checkpoint deve guardar pesos, estado do otimizador, passo,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (tokenizer/config e sementes/estado de dados quando necess\341rio para retomada. Avalie valida\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 418.89 Tm (periodicamente; mantenha teste final separado.) Tj ET
+0.93 0.96 0.96 rg 47 280.49 501.28 122 re f
+0.02 0.44 0.46 rg 47 280.49 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 388.49 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (Quatro tokens-alvo recebem probabilidades [0.5,0.25,0.8,0.1]. Loss) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (m\351dia=\(-ln0.5-ln0.25-ln0.8-ln0.1\)/4=1.1513; perplexity=3.1623. Um modelo com loss menor no) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (mesmo teste atribui maior probabilidade geom\351trica aos alvos. Analogia: estudar um livro) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 325.29 Tm (preenchendo a pr\363xima palavra repetidamente ensina regularidades, mas acertar palavras n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 309.89 Tm (comprova compreens\343o factual ou capacidade segura de agir.) Tj ET
+endstream
+endobj
+67 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 66 0 R >>
+endobj
+68 0 obj
+<< /Length 4719 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 14  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Treinamento de modelos de linguagem) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Escala, mem\363ria e alinhamento) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (32) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Quanto custa treinar?) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Para Transformer denso, uma aproxima\347\343o de primeira ordem \351 6*P*N FLOPs para treino de P) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (par\342metros e N tokens, ignorando efeitos importantes de aten\347\343o e outros termos. Em P=100 milh\365es) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (e N=1 bilh\343o, d\341 6e17 FLOPs. A 10 TFLOP/s sustentados seriam 60000 s \(16.7 h\) s\363 de compute) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (idealizado; desempenho real depende de mem\363ria, paralelismo, I/O e efici\352ncia. Em FP32, pesos,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (gradientes e dois momentos de Adam podem ocupar aproximadamente 16P bytes, sem ativa\347\365es.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (Para P=100 milh\365es, 1.6 GB decimais antes de tempor\341rios. Estrat\351gias como checkpointing de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (ativa\347\365es trocam recomputa\347\343o por mem\363ria; paralelismo de dados replica modelo,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (tensor/pipeline/sharding distribuem partes, com custo de comunica\347\343o. Leis de escala s\343o emp\355ricas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 554.69 Tm (e dependem de dados e regime. [9]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 528.29 Tm (Pr\351-treino, ajuste e ferramentas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (Pr\351-treino aprende distribui\347\343o geral de tokens. SFT usa exemplos de instru\347\343o/resposta;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (prefer\352ncias humanas ou sint\351ticas podem orientar treinamento por m\351todos de RL ou objetivos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (diretos. Fine-tuning altera pesos; LoRA restringe atualiza\347\343o a matrizes de baixo posto, reduzindo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (par\342metros trein\341veis; RAG recupera contexto externo na infer\352ncia, n\343o altera pesos. Function) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (calling gera a\347\343o estruturada que software valida e executa. Nenhuma t\351cnica elimina alucina\347\365es.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (Nosso capstone usa previs\343o supervisionada de um token de a\347\343o, parecido com intent classification) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 418.89 Tm (condicionada a prompt. N\343o \351 pr\351-treino massivo, SFT de LLM existente ou ASR. O corpus sint\351tico \351) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 403.49 Tm (pequeno para favorecer inspe\347\343o de cada etapa.) Tj ET
+0.93 0.96 0.96 rg 47 234.29 501.28 152.8 re f
+0.02 0.44 0.46 rg 47 234.29 3 152.8 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 373.09 Tm (Exerc\355cio cumulativo e solu\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (Para P=10 milh\365es, N=100 milh\365es, aproxima\347\343o de treino=6e15 FLOPs. Mem\363ria dos estados) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (FP32 com Adam~160 MB, antes de ativa\347\365es. Por que a infer\352ncia usa menos mem\363ria? N\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 325.29 Tm (precisa gradientes, momentos e ativa\347\365es de todas as camadas para backward, embora cache) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 309.89 Tm (KV e buffers continuem. Proponha no PC um corpus pequeno autorizado com tokenizer e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 294.49 Tm (Transformer ampliado; me\347a perplexity de valida\347\343o, tempo e mem\363ria. Compare com bigrama e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 279.09 Tm (mantenha avalia\347\343o separada. O exerc\355cio \351 extens\343o, n\343o c\363digo de pr\351-treino de grande) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 263.69 Tm (escala fornecido.) Tj ET
+endstream
+endobj
+69 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 68 0 R >>
+endobj
+70 0 obj
+<< /Length 3768 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 15  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Infer\352ncia e engenharia de execu\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Gera\347\343o token a token) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (33) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Prefill, decode e cache KV) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Infer\352ncia mant\351m pesos fixos e calcula distribui\347\343o condicionada \340 entrada. Em decoder, prefill) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (processa prompt e produz caches das chaves/valores por camada; decode gera um token por vez) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (usando o cache anterior. Para MHA com L camadas, contexto T, H cabe\347as KV, dimens\343o d_h, e b) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (bytes por elemento, cache KV aproximado =2*L*T*H*d_h*b por sequ\352ncia. GQA/MQA reduzem) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (H_KV; n\343o confunda H de queries com H_KV. Exemplo: L=24,T=2048,H_KV=8,d_h=64,b=2 =>) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (100663296 bytes=96 MiB, sem metadados. Cache cresce linearmente com T. Batching aumenta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (throughput e mem\363ria; lat\352ncia por requisi\347\343o pode piorar.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 559.09 Tm (Pol\355ticas de decodifica\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (Greedy escolhe argmax; temperatura tau>0 usa softmax\(logits/tau\). Tau baixa concentra; alta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (espalha. Top-k restringe aos k maiores; top-p conserva o menor prefixo ordenado cuja massa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (acumulada atinge p e renormaliza. Nenhuma pol\355tica garante qualidade factual. Um modelo gerador) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (encerra em EOS, limite ou crit\351rio expl\355cito. Para a\347\365es f\355sicas, escolha restrita e valida\347\343o s\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (prefer\355veis a amostragem livre. Se logits=[2,1,0], tau=1 produz aproximadamente [0.665,0.245,0.090];) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (tau=0.5 produz [0.867,0.117,0.016]. Top-p=0.8 com tau=1 conserva os dois primeiros e renormaliza) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (para [0.731,0.269].) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 423.29 Tm (Analogia e contraste) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (O cache KV \351 um caderno de refer\352ncias j\341 calculadas: a pr\363xima consulta usa as p\341ginas anteriores) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (sem reescrever o livro todo. N\343o \351 mem\363ria permanente de treinamento. Remover a sess\343o ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (reiniciar descarta cache; pesos persistem no checkpoint. O Lab 10 recalcula contexto min\372sculo a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (cada passo, op\347\343o simples para aprendizado; o Lab 14 prev\352 um token de a\347\343o por frase e n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 344.69 Tm (precisa loop de gera\347\343o ou cache.) Tj ET
+endstream
+endobj
+71 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 70 0 R >>
+endobj
+72 0 obj
+<< /Length 4248 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 15  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Infer\352ncia e engenharia de execu\347\343o) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Implanta\347\343o, observabilidade e testes) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (34) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Modelo como artefato) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Uma entrega de infer\352ncia inclui arquitetura/configura\347\343o, tokenizer e IDs, pesos, tipo num\351rico,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (pr\351-processamento, vers\343o, checksum e metadados de licen\347a. A mesma entrada deve gerar a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (mesma sa\355da dentro de toler\342ncia definida, se pol\355tica determin\355stica. Um arquivo JSON \351 leg\355vel e \372til) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (para modelos min\372sculos; formatos bin\341rios reduzem tamanho e custo de parse. Separe treinamento) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (de servi\347o de infer\352ncia. API local pode aceitar POST /predict com texto, devolver inten\347\343o,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (confian\347a, status e erro; nunca aceite comandos shell livres como sa\355da do modelo. Controle tamanho) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (de entrada, autentica\347\343o quando exposta e timeouts. N\343o exponha o servi\347o diretamente \340 internet) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (no laborat\363rio.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (M\351tricas de performance) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Me\347a lat\352ncia ponta a ponta e separadamente tokeniza\347\343o, forward, transporte e a\347\343o f\355sica; registre) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (p50, p95, p99, throughput, RAM/flash e consumo. Para gera\347\343o, time-to-first-token \(TTFT\) mede) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (prefill e fila; tokens/s mede decode. Aquecimento, cache, concorr\352ncia, thread count e precis\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (alteram resultados. Exemplo: se 100 requisi\347\365es levam 2 s em lote, throughput=50 req/s, mas isso) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (n\343o informa p95. Se modelo usa 2 ms e serial 50 ms, otimizar modelo para 1 ms reduz total de 52) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (para 51 ms \(aprox. 1.9%\). Otimize o gargalo medido, n\343o o componente mais interessante.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 423.29 Tm (Experimento proposto e revis\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (Use go test -bench e time para comparar buffers novos versus reutilizados; se criar benchmark,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (separe inicializa\347\343o do loop e registre aloca\347\365es. Em firmware, micros\(\) mede passagem direta;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (Serial.printf e USB n\343o devem entrar na mesma medi\347\343o sem inten\347\343o. Compare sa\355da Go e C++ de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (pesos id\352nticos; toler\342ncia depende de FP32/FP64. Pergunta: quantos bytes KV usa ao dobrar T? O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 344.69 Tm (dobro, enquanto c\341lculo de aten\347\343o densa sobre todo prompt cresce aproximadamente ao quadrado.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 329.29 Tm (Pergunta: status de luz deve ser gerado livremente? N\343o; deve ser obtido de resposta do dispositivo.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 313.89 Tm (Essa separa\347\343o ser\341 usada no capstone.) Tj ET
+endstream
+endobj
+73 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 72 0 R >>
+endobj
+74 0 obj
+<< /Length 3986 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 16  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Quantiza\347\343o e hardware de IA) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Representa\347\343o num\351rica e kernels) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (35) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (FP32, FP16, BF16, INT8 e INT4) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (FP32 usa sinal, expoente e mantissa; FP16 reduz alcance e precis\343o, BF16 preserva faixa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (aproximada de FP32 com menos precis\343o. Inteiros quantizados representam valor real por x ~=) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (s*\(q-z\), com escala positiva s e zero point z. Quantiza\347\343o sim\351trica int8 de pesos usa z=0, q em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm ([-127,127], s=max\(abs\(w\)\)/127, q=clip\(round\(w/s\)\). Reconstru\347\343o s*q difere do original por at\351 s/2) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (sem satura\347\343o e com arredondamento ideal. INT4 pode usar 4 bits por valor \(empacotando dois em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (byte\), mas kernel, escalas e alinhamento consomem espa\347o; velocidade n\343o \351 autom\341tica.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (Quantiza\347\343o por canal permite escalas distintas por filtro; por grupo reduz erro com custo de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (metadados. [11]) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Acumula\347\343o inteira e requantiza\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Se x=s_x\(q_x-z_x\) e w=s_w\(q_w-z_w\), produto escalar real ~=s_x*s_w*sum\(q_x-z_x\)\(q_w-z_w\). Use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (acumulador int32 com verifica\347\343o de overflow; para pesos/ativa\347\365es sim\351tricos em [-127,127], pior) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (soma absoluta K*16129, ent\343o K<=133144 cabe em int32 positivo \(sem bias\). Bias pode usar escala) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (s_x*s_w. Para sa\355da com escala s_y, q_y=clip\(round\(\(s_x*s_w/s_y\)*acc\)+z_y\), frequentemente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (usando multiplicador inteiro e shift. PTQ calibra usando dados representativos ap\363s treino; QAT) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (simula efeitos de quantiza\347\343o durante treino. O Lab 11 apenas quantiza e reconstr\363i pesos; n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (executa kernel inteiro completo.) Tj ET
+0.93 0.96 0.96 rg 47 295.89 501.28 122 re f
+0.02 0.44 0.46 rg 47 295.89 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 403.89 Tm (Exemplo num\351rico) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (Para pesos do Lab 11 com m\341ximo 1.5, s=1.5/127=0.011811. Peso 0.8 -> q=68 -> 0.80315, erro) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (+0.00315; peso -0.4 -> q=-34 -> -0.40157. Para dot de q_x=[2,-3], q_w=[4,5], acc=8-15=-7. Se) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (s_x=0.1,s_w=0.2, resultado real=-0.14. Com s_y=0.05,z_y=0, q_y=round\(-2.8\)=-3,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (reconstru\347\343o=-0.15. Analogia: arredondar medidas numa r\351gua grossa economiza espa\347o, mas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 325.29 Tm (pequenos detalhes podem se perder.) Tj ET
+endstream
+endobj
+75 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 74 0 R >>
+endobj
+76 0 obj
+<< /Length 4817 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 16  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Quantiza\347\343o e hardware de IA) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (CPU, GPU, NPU, ASIC e largura de banda) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (36) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (O que o hardware acelera) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (CPU oferece execu\347\343o geral, caches e poucas unidades de alto desempenho; GPU executa muitos) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (threads e opera\347\365es matriciais em paralelo, favorecendo grandes lotes/matrizes. NPU \351 acelerador) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (especializado em opera\347\365es de redes; suporte de operadores, formatos e compilador determina uso) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (real. ASIC \351 circuito projetado para aplica\347\343o espec\355fica; pode sacrificar flexibilidade por) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (\341rea/energia/desempenho. FPGA permite reconfigurar l\363gica. O ESP32 cl\341ssico tem CPU com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (instru\347\365es DSP e unidade de ponto flutuante de precis\343o simples, n\343o GPU/NPU dedicada. Em) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (arquiteturas com pesos fixos em circuitos, parte do custo de mover pesos pode cair; atualizar modelo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (pode exigir novo circuito ou mecanismo de programa\347\343o. Nosso firmware armazena pesos na flash,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 554.69 Tm (n\343o fisicamente na l\363gica do chip.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 528.29 Tm (Roofline e or\347amento) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (Intensidade aritm\351tica I=FLOPs/bytes transferidos. Roofline limita desempenho por min\(pico compute,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (largura de banda*I\). Se pico=100 GFLOP/s, banda=5 GB/s e I=2 FLOP/byte, limite=10 GFLOP/s,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (memory-bound. Otimizar acesso e reuso de dados ajuda mais que aumentar unidades aritm\351ticas.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (Para 1 milh\343o de pesos FP32=4 MB, int8=1 MB, int4=0.5 MB decimais, sem escalas. Na SRAM total) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (de um ESP32 cl\341ssico n\343o cabem 1 milh\343o de int8 simultaneamente; mesmo 0.5 MB deixaria) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (praticamente nenhum espa\347o, e SRAM livre \351 menor. Pesos const podem ficar em flash mapeada;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 418.89 Tm (ativa\347\365es, stack e tempor\341rios exigem RAM. Me\347a heap livre e m\355nimo, lat\352ncia e energia; n\343o infira) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 403.49 Tm (execu\347\343o s\363 por capacidade de flash.) Tj ET
+0.93 0.96 0.96 rg 47 354.09 501.28 29 re f
+0.02 0.44 0.46 rg 47 354.09 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 370.09 Tm (go run ./labs/11_quantization) Tj ET
+0.93 0.96 0.96 rg 47 196.29 501.28 152.8 re f
+0.02 0.44 0.46 rg 47 196.29 3 152.8 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 335.09 Tm (Revis\343o e extens\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (Implemente dot int8 com acumulador int32 e compare contra float64 com muitas amostras; inclua) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 302.69 Tm (valores extremos e caso escala zero \(todos pesos zero\). Refa\347a XOR quantizando pesos,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 287.29 Tm (compare classes e erro absoluto de p. Use toler\342ncia baseada na tarefa; se acur\341cia cai,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 271.89 Tm (considere calibra\347\343o, grupos ou QAT. Para acelerar, investigue ESP-DSP e ESP-DL somente) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 256.49 Tm (depois de entender opera\347\343o. Pergunta: por que reduzir de 32 para 8 bits n\343o garante 4x) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 241.09 Tm (velocidade? Kernel pode desquantizar para float, mem\363ria/acesso podem dominar, hardware) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 225.69 Tm (pode n\343o ter instru\347\365es eficientes. [12]) Tj ET
+endstream
+endobj
+77 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 76 0 R >>
+endobj
+78 0 obj
+<< /Length 4346 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 17  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML: infer\352ncia no ESP32) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Exporta\347\343o de pesos e firmware) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (37) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Contrato entre Go e C++) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Treinar no PC e inferir no microcontrolador divide trabalho. O treino produz pesos e biases;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (exporta\347\343o define ordem, shape e precis\343o; firmware implementa exatamente a mesma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (transforma\347\343o. No XOR, W[2][2], B[2], V[2] e C somam 9 floats FP32 \(36 bytes de dados brutos\). O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Lab 05 grava arquivo weights.h na pasta do Lab 12 usando caminho relativo; execute dentro da pasta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (do laborat\363rio. O C++ l\352 constantes, calcula sigmoides e classifica p>=0.5. Se preprocessing ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (ordem das entradas divergir entre Go e C++, a previs\343o muda mesmo com pesos id\352nticos. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (firmware n\343o atualiza par\342metros durante infer\352ncia.) Tj ET
+0.93 0.96 0.96 rg 47 512.09 116.32 52 re f
+0.02 0.44 0.46 rg 47 512.09 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 73.39 542.09 Tm (Dados e loss) Tj ET
+0.02 0.44 0.46 RG 1 w 165.32 537.09 m 172.32 537.09 l S
+0.02 0.44 0.46 RG 1 w 169.32 540.09 m 172.32 537.09 l S
+0.02 0.44 0.46 RG 1 w 169.32 534.09 m 172.32 537.09 l S
+0.93 0.96 0.96 rg 175.32 512.09 116.32 52 re f
+0.02 0.44 0.46 rg 175.32 512.09 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 200.28 542.09 Tm (Treino em Go) Tj ET
+0.02 0.44 0.46 RG 1 w 293.64 537.09 m 300.64 537.09 l S
+0.02 0.44 0.46 RG 1 w 297.64 540.09 m 300.64 537.09 l S
+0.02 0.44 0.46 RG 1 w 297.64 534.09 m 300.64 537.09 l S
+0.93 0.96 0.96 rg 303.64 512.09 116.32 52 re f
+0.02 0.44 0.46 rg 303.64 512.09 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 338.05 542.09 Tm (weights.h) Tj ET
+0.02 0.44 0.46 RG 1 w 421.96 537.09 m 428.96 537.09 l S
+0.02 0.44 0.46 RG 1 w 425.96 540.09 m 428.96 537.09 l S
+0.02 0.44 0.46 RG 1 w 425.96 534.09 m 428.96 537.09 l S
+0.93 0.96 0.96 rg 431.96 512.09 116.32 52 re f
+0.02 0.44 0.46 rg 431.96 512.09 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 454.63 542.09 Tm (Infer\352ncia C++) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 493.09 Tm (Procedimento de verifica\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 476.09 Tm (Execute o comando abaixo e guarde as quatro probabilidades. Abra) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 460.69 Tm (firmware/12_inference/12_inference.ino em Arduino IDE, mantendo weights.h ao lado. Selecione) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 445.29 Tm (placa e porta, grave via USB e abra Serial Monitor 115200 baud, Newline. Envie 00, 01, 10 e 11.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 429.89 Tm (Espera-se classe 0,1,1,0. A mensagem cont\351m p e tempo em microssegundos; compare p com Go,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 414.49 Tm (aceitando pequena diferen\347a de float32/float64 e arredondamento. LED depende de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (GPIO2/polaridade; confirme pela sa\355da serial. Se um caso falhar, confira se weights.h foi regenerado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 383.69 Tm (e se ordem de W/v e inputs coincide. N\343o altere pesos s\363 para for\347ar resultado sem entender a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (causa.) Tj ET
+0.93 0.96 0.96 rg 47 318.89 501.28 29 re f
+0.02 0.44 0.46 rg 47 318.89 3 29 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 334.89 Tm (\(cd labs/05_xor && go run .\)) Tj ET
+endstream
+endobj
+79 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 78 0 R >>
+endobj
+80 0 obj
+<< /Length 4238 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 17  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML: infer\352ncia no ESP32) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Mem\363ria, tempos e teste embarcado) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (38) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Arquitetura de execu\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Em um microcontrolador, buffer de entrada, tensor arena ou arrays de ativa\347\343o, pesos, pilhas de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (tarefas, heap, driver USB/UART e Wi-Fi competem por recursos. Para TinyML, prefira shapes fixos,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (buffers reutiliz\341veis, opera\347\365es suportadas e controle de aloca\347\343o. Um runtime geral \(TensorFlow Lite) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (Micro ou ESP-DL, se compat\355vel\) usa arena/operadores para interpretar grafo; escrever kernels C++) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (manualmente ajuda a aprender e reduzir depend\352ncias. Para rede 32->16->4 com biases,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (P=32*16+16+16*4+4=596; FP32=2384 bytes de pesos/biases. Ativa\347\365es entrada+hidden+sa\355da) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (somam 52 floats=208 bytes, mas tempor\341rios e runtime elevam uso real. A vers\343o int8 necessita) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (escalas, bias e acumuladores apropriados.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 543.69 Tm (Protocolo e teste) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (Separe serial e fun\347\343o predict. Valide formato antes de acessar \355ndices; descarte entradas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 511.29 Tm (desconhecidas. Para benchmark, repita predict centenas de vezes sem imprimir a cada itera\347\343o; use) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 495.89 Tm (resultado para evitar otimiza\347\343o que remova c\341lculo. Em Arduino-ESP32, consulte m\351tricas de heap) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 480.49 Tm (e tamanho do sketch compilado. Relate frequ\352ncia de CPU, vers\343o do core, precis\343o, n\372mero de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 465.09 Tm (execu\347\365es e distribui\347\343o de tempo. Se o alvo n\343o est\341 dispon\355vel, um simulador de protocolo pode) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (testar host, mas n\343o prova pinos, eletricidade ou tempo real. O Lab 12 deve ser testado na placa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (f\355sica pelo estudante.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 407.89 Tm (Analogia e revis\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (Exportar um modelo \351 como transferir uma receita com medidas e ordem de etapas; mudar unidades) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (ou trocar ingrediente altera resultado. Exerc\355cio: 10000 pesos FP32=40000 bytes, int8=10000 bytes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (mais metadados. Se 64x64 imagem cinza FP32 entra no modelo, s\363 entrada custa 16384 bytes. Qual) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 344.69 Tm (deve ser o primeiro teste? Vetores conhecidos e equival\352ncia num\351rica antes de sensor real. Por que) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 329.29 Tm (manter classes 0/1 e medir p? Classe pode coincidir apesar de erro num\351rico crescente; p detecta) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 313.89 Tm (diverg\352ncia antes de cruzar limiar. O pr\363ximo projeto usa o ESP32 como atuador e executa modelo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 298.49 Tm (de linguagem no PC.) Tj ET
+endstream
+endobj
+81 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 80 0 R >>
+endobj
+82 0 obj
+<< /Length 5579 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 18  /  01) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Projeto final: assistente residencial local) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Arquitetura e limites do modelo) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (39) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (O que ser\341 constru\355do) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Um assistente de automa\347\343o residencial offline interpreta frases em portugu\352s e produz um token de) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (a\347\343o entre ON, OFF, STATUS e UNKNOWN. O computador executa Go, treinamento e infer\352ncia. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (ESP32 recebe apenas comandos ASCII definidos e controla o LED integrado. O modelo n\343o escreve) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (comandos de sistema, n\343o decide pinagem e n\343o informa estado f\355sico sem confirma\347\343o serial. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (firmware confirma estado l\363gico de sa\355da, n\343o prova luz vis\355vel por sensor. Comece com texto e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (simulador, depois USB. N\343o \351 necess\341rio microfone, c\342mera, GPU ou biblioteca externa. Voz e API) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (REST s\343o extens\365es propostas, n\343o implementadas nesta vers\343o. O pequeno decoder prev\352 uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (classe de a\347\343o; n\343o \351 um LLM de conversa\347\343o livre.) Tj ET
+0.93 0.96 0.96 rg 47 496.69 116.32 52 re f
+0.02 0.44 0.46 rg 47 496.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 91.42 526.69 Tm (Frase) Tj ET
+0.02 0.44 0.46 RG 1 w 165.32 521.69 m 172.32 521.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 524.69 m 172.32 521.69 l S
+0.02 0.44 0.46 RG 1 w 169.32 518.69 m 172.32 521.69 l S
+0.93 0.96 0.96 rg 175.32 496.69 116.32 52 re f
+0.02 0.44 0.46 rg 175.32 496.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 198.85 532.69 Tm (Tokenizador e) Tj ET
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 203.15 519.69 Tm (Transformer) Tj ET
+0.02 0.44 0.46 RG 1 w 293.64 521.69 m 300.64 521.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 524.69 m 300.64 521.69 l S
+0.02 0.44 0.46 RG 1 w 297.64 518.69 m 300.64 521.69 l S
+0.93 0.96 0.96 rg 303.64 496.69 116.32 52 re f
+0.02 0.44 0.46 rg 303.64 496.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 337.75 526.69 Tm (Valida\347\343o) Tj ET
+0.02 0.44 0.46 RG 1 w 421.96 521.69 m 428.96 521.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 524.69 m 428.96 521.69 l S
+0.02 0.44 0.46 RG 1 w 425.96 518.69 m 428.96 521.69 l S
+0.93 0.96 0.96 rg 431.96 496.69 116.32 52 re f
+0.02 0.44 0.46 rg 431.96 496.69 116.32 3 re f
+BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 458.92 526.69 Tm (USB / ESP32) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 477.69 Tm (Do dataset \340 infer\352ncia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 460.69 Tm (O c\363digo usa normaliza\347\343o de caixa e acentos, IDs por palavra, UNK=0 e SEP=1, comprimento) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 445.29 Tm (m\341ximo 16 incluindo SEP. O corpus sint\351tico combina verbos, objetos e prefixos em portugu\352s. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 429.89 Tm (teste de dez frases \351 exclu\355do por string normalizada exata, mas fam\355lias de templates s\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 414.49 Tm (compartilhadas; n\343o \351 benchmark independente. Embeddings de largura d=8, posi\347\343o aprendida P e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (uma cabe\347a de aten\347\343o; consulta apenas no SEP final, que pode atender a todos os tokens) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 383.69 Tm (anteriores e a si. Residual, FFN ReLU com h=12 e proje\347\343o W para quatro logits completam o bloco.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (Sem biases/LayerNorm, o n\372mero de par\342metros \351 8V+128+4*64+2*8*12+8*4=8V+608. Todas as) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (matrizes s\343o treinadas com backward anal\355tico e SGD.) Tj ET
+0.93 0.96 0.96 rg 47 214.49 501.28 122 re f
+0.02 0.44 0.46 rg 47 214.49 3 122 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 322.49 Tm (Exemplo e analogia) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 305.49 Tm (Texto 'acenda a luz' vira IDs [id\(acenda\),id\(a\),id\(luz\),1]. Para logits hipot\351ticos [4,0,-1,-2], softmax) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 290.09 Tm (de ON=exp\(4\)/\(exp\(4\)+1+exp\(-1\)+exp\(-2\)\)~=0.973. A classe \351 candidata, n\343o autoriza\347\343o. A) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 274.69 Tm (camada de pol\355tica verifica alvo, nega\347\343o, verbos conflitantes e confian\347a; s\363 depois comunica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 259.29 Tm (a\347\343o. Analogia: um atendente interpreta pedido e um controlador independente verifica se a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 243.89 Tm (opera\347\343o \351 permitida; o atendente nunca liga fios diretamente.) Tj ET
+endstream
+endobj
+83 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 82 0 R >>
+endobj
+84 0 obj
+<< /Length 4595 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 18  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Projeto final: assistente residencial local) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Execu\347\343o do laborat\363rio 14) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (40) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Treine e avalie no computador) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Na raiz do reposit\363rio, execute os comandos abaixo. O primeiro faz testes locais: verifica\347\343o num\351rica) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (de gradientes, igualdade de probabilidades ap\363s salvar/carregar JSON e estados do simulador. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (segundo cria pesos novos com semente reproduz\355vel; o terceiro avalia sem treinar. O \372ltimo abre CLI) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (usando simulador por padr\343o. Digite frases em portugu\352s e encerre com Ctrl-D. Treino usa 250) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (\351pocas e SGD com clipping por componente. Durante o desenvolvimento, loss caiu de 1.34256 para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (0.00003, modelo bruto acertou 9/10 e pipeline com regras 10/10. O teste foi consultado durante) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (desenvolvimento; use novos exemplos independentes antes de afirmar desempenho. Confidence n\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (\351 calibra\347\343o.) Tj ET
+0.93 0.96 0.96 rg 47 481.69 501.28 68 re f
+0.02 0.44 0.46 rg 47 481.69 3 68 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 536.69 Tm (go test ./labs/14_local_assistant) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 523.69 Tm (go run ./labs/14_local_assistant -mode train -model /tmp/assistant.json) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 510.69 Tm (go run ./labs/14_local_assistant -mode eval -model /tmp/assistant.json) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 497.69 Tm (go run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 466.69 Tm (Transcri\347\343o de demonstra\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 449.69 Tm (Digite 'acenda a luz' -> ON / STATE ON. Em seguida 'qual o estado da lampada' -> STATUS / STATE) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 434.29 Tm (ON. Digite 'apague a luz' -> OFF / STATE OFF. 'nao ligue a luz' -> UNKNOWN, sem a\347\343o. As quatro) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 418.89 Tm (entradas demonstram interpreta\347\343o, consulta, controle e rejei\347\343o no simulador. Teste frases novas,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 403.49 Tm (como ordem invertida, condi\347\343o, dupla nega\347\343o, comandos mistos e palavras fora do vocabul\341rio;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 388.09 Tm (registre falhas e n\343o treine nos exemplos reservados. A classifica\347\343o de uma frase amb\355gua n\343o deve) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 372.69 Tm (causar a\347\343o; as regras atuais s\343o limitadas e n\343o cobrem toda sem\342ntica.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 346.29 Tm (Compare com baseline) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 329.29 Tm (Implemente bag-of-words com contagens de tokens e regress\343o softmax. Use o mesmo corpus, splits) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 313.89 Tm (e pol\355tica de rejei\347\343o. Reporte raw vs guarded, matriz por classe e erros de a\347\343o indevida separados) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 298.49 Tm (de UNKNOWN. Compare treinamento, par\342metros, lat\352ncia. Se baseline for t\343o bom, o Transformer) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 283.09 Tm (ainda tem valor educacional, mas n\343o se justifica como arquitetura de produ\347\343o para quatro a\347\365es.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 267.69 Tm (Para avalia\347\343o independente, pe\347a a outra pessoa criar frases sem ver templates e preserve-as para) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 252.29 Tm (teste final.) Tj ET
+endstream
+endobj
+85 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 84 0 R >>
+endobj
+86 0 obj
+<< /Length 5000 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CAP\315TULO 18  /  03) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Projeto final: assistente residencial local) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Integra\347\343o f\355sica, seguran\347a e evolu\347\343o) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (41) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Grave e conecte o dispositivo) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Abra firmware/14_local_assistant/14_local_assistant.ino na Arduino IDE. Configure LED_PIN e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (ACTIVE_LOW conforme placa; mantenha apenas LED onboard, sem cargas externas. Grave usando) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (procedimento do Lab 01. No Serial Monitor 115200 baud com newline, envie ON, STATUS, OFF:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (aguarde STATE ON, STATE ON, STATE OFF. Envie INVALID; resposta ERR COMMAND. Feche) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (Serial Monitor, detecte a porta e execute o comando de chat abaixo \(troque /dev/ttyUSB0\). Go usa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 600.89 Tm (stty no Ubuntu para 115200 8N1 raw e protocolo de linha. Se n\343o houver confirma\347\343o ou) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 585.49 Tm (desconectar, interrompa o programa e diagnostique; n\343o presuma estado. O teste f\355sico n\343o foi) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 570.09 Tm (realizado nesta edi\347\343o.) Tj ET
+0.93 0.96 0.96 rg 47 494.69 501.28 55 re f
+0.02 0.44 0.46 rg 47 494.69 3 55 re f
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 536.69 Tm (ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 523.69 Tm (go run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json -port \\) Tj ET
+BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 510.69 Tm (  /dev/ttyUSB0) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 479.69 Tm (Arquitetura para evoluir) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 462.69 Tm (Proposta futura: ASR ou KWS local -> texto -> modelo -> inten\347\343o estruturada -> validador ->) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 447.29 Tm (adaptador de dispositivo. API local separa interface de infer\352ncia; interface de texto pode ser uma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 431.89 Tm (p\341gina local. Para v\341rios dispositivos, adicione esquema com action, target, par\342metros e valida\347\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 416.49 Tm (de tipos; use allowlist de IDs, autoriza\347\343o, confirma\347\343o para a\347\365es de impacto e estado confirmado) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 401.09 Tm (pelo dispositivo. O firmware s\363 aceita tr\352s comandos e rejeita linhas longas. N\343o conecte l\342mpadas) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 385.69 Tm (de rede, motores, fechaduras ou aquecedores a esse prot\363tipo; hardware de automa\347\343o real requer) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 370.29 Tm (interfaces apropriadas, intertravamentos e projeto el\351trico seguro. Reconhecimento de voz precisa) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 354.89 Tm (dados ou modelo de fala separado; n\343o confunda microfone com tokenizador textual.) Tj ET
+0.93 0.96 0.96 rg 47 185.69 501.28 152.8 re f
+0.02 0.44 0.46 rg 47 185.69 3 152.8 re f
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 58 324.49 Tm (Revis\343o final e crit\351rio de conclus\343o) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 307.49 Tm (Documente: shapes e par\342metros, gradient check, seed, perda, matriz de confus\343o bruta e com) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 292.09 Tm (pol\355tica, checksum do checkpoint, lat\352ncia, firmware, porta e estado observado. Explique por que) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 276.69 Tm (weights.h \351 infer\352ncia embarcada no Lab 12, enquanto no Lab 14 pesos ficam no PC. O projeto) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 261.29 Tm (se conclui quando o estudante reproduz treino, recarrega pesos, testa entradas in\351ditas, confirma) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 245.89 Tm (estado simulado e depois valida os comandos na placa real. Se o modelo errar, volte ao dataset,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 230.49 Tm (m\351tricas e gradiente; n\343o esconda falhas. A intelig\352ncia constru\355da \351 especializada e) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 215.09 Tm (reproduz\355vel, n\343o um substituto de assistentes gerais.) Tj ET
+endstream
+endobj
+87 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 86 0 R >>
+endobj
+88 0 obj
+<< /Length 4452 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (AP\312NDICE A) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Mapa dos laborat\363rios) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Caminhos relativos \340 raiz do reposit\363rio) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (42) Tj ET
+0.065 0.13 0.22 rg 47 679.89 501.28 26 re f
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 55 689.89 Tm (LAB) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 99 689.89 Tm (DIRET\323RIO) Tj ET
+BT /F2 9 Tf 1 1 1 rg 1 0 0 1 506.28 689.89 Tm (CAP.) Tj ET
+0.93 0.96 0.96 rg 47 652.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 661.89 Tm (01) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 661.89 Tm (firmware/01_blink) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 661.89 Tm (1) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 634.89 Tm (02) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 634.89 Tm (labs/02_math) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 634.89 Tm (2) Tj ET
+0.93 0.96 0.96 rg 47 598.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 607.89 Tm (03) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 607.89 Tm (labs/03_regression) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 607.89 Tm (3) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 580.89 Tm (04) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 580.89 Tm (labs/04_classification) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 580.89 Tm (4) Tj ET
+0.93 0.96 0.96 rg 47 544.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 553.89 Tm (05) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 553.89 Tm (labs/05_xor) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 553.89 Tm (5) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 526.89 Tm (06) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 526.89 Tm (labs/06_optimization) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 526.89 Tm (6) Tj ET
+0.93 0.96 0.96 rg 47 490.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 499.89 Tm (07) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 499.89 Tm (labs/07_signals) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 499.89 Tm (7) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 472.89 Tm (08) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 472.89 Tm (labs/08_tinyml) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 472.89 Tm (8-10) Tj ET
+0.93 0.96 0.96 rg 47 436.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 445.89 Tm (09) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 445.89 Tm (labs/09_language) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 445.89 Tm (12) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 418.89 Tm (10) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 418.89 Tm (labs/10_transformer) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 418.89 Tm (13) Tj ET
+0.93 0.96 0.96 rg 47 382.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 391.89 Tm (11) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 391.89 Tm (labs/11_quantization) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 391.89 Tm (16) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 364.89 Tm (12) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 364.89 Tm (firmware/12_inference) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 364.89 Tm (17) Tj ET
+0.93 0.96 0.96 rg 47 328.89 501.28 26 re f
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 337.89 Tm (13) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 337.89 Tm (labs/13_audio) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 337.89 Tm (11) Tj ET
+BT /F2 10 Tf 0.02 0.44 0.46 rg 1 0 0 1 55 310.89 Tm (14) Tj ET
+BT /F3 9.5 Tf 0.12 0.18 0.24 rg 1 0 0 1 99 310.89 Tm (labs/14_local_assistant + firmware/14_local_assistant) Tj ET
+BT /F2 9.8 Tf 0.34 0.42 0.48 rg 1 0 0 1 506.28 310.89 Tm (18) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 271.89 Tm (Execu\347\343o local) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 254.89 Tm (Use bash scripts/run-all.sh para os laborat\363rios Go anteriores; o Lab 14 tem comandos pr\363prios. O) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 239.49 Tm (script \351 local, n\343o uma pipeline CI. Consulte cada README antes de gravar firmware.) Tj ET
+endstream
+endobj
+89 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 88 0 R >>
+endobj
+90 0 obj
+<< /Length 4735 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (AP\312NDICE B) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Refer\352ncias para aprofundamento) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Documenta\347\343o t\351cnica e trabalhos fundamentais) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  EDI\307\303O 2026) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (43) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 694.89 Tm (1. Espressif. ESP32 chip series comparison and hardware specifications.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 680.89 Tm (https://docs.espressif.com/projects/esp-idf/en/v5.0.2/esp32/hw-reference/chip-series-comparison.html) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 659.89 Tm (2. Espressif. Establish Serial Connection with ESP32; Arduino-ESP32 installation.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 645.89 Tm (https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/establish-serial-connection.html) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 633.89 Tm (https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 612.89 Tm (3. Arduino Help Center. Fix port access on Linux.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 598.89 Tm (https://support.arduino.cc/hc/en-us/articles/360016495679-Fix-port-access-on-Linux) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 577.89 Tm (4. Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016. Ch. 2-9.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 563.89 Tm (https://www.deeplearningbook.org/) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 542.89 Tm (5. Stanford CS229. Machine Learning: lecture notes and course materials.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 528.89 Tm (https://see.stanford.edu/Course/CS229) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 507.89 Tm (6. Kingma, D. P.; Ba, J. Adam: A Method for Stochastic Optimization. 2014/2015.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 493.89 Tm (https://arxiv.org/abs/1412.6980) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 472.89 Tm (7. Sennrich, R.; Haddow, B.; Birch, A. Neural Machine Translation of Rare Words with Subword) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 458.89 Tm (Units. 2016.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 444.89 Tm (https://arxiv.org/abs/1508.07909) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 423.89 Tm (8. Vaswani, A. et al. Attention Is All You Need. NeurIPS, 2017.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 409.89 Tm (https://arxiv.org/abs/1706.03762) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 388.89 Tm (9. Hoffmann, J. et al. Training Compute-Optimal Large Language Models. 2022.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 374.89 Tm (https://arxiv.org/abs/2203.15556) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 353.89 Tm (10. Warden, P. Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition. 2018.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 339.89 Tm (https://arxiv.org/abs/1804.03209) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 318.89 Tm (11. Jacob, B. et al. Quantization and Training of Neural Networks for Efficient) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 304.89 Tm (Integer-Arithmetic-Only Inference. CVPR, 2018.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 290.89 Tm (https://arxiv.org/abs/1712.05877) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 269.89 Tm (12. Espressif. ESP-DSP and ESP-DL quantization documentation.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 255.89 Tm (https://docs.espressif.com/projects/esp-dsp/en/latest/esp32/index.html) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 243.89 Tm (https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 222.89 Tm (13. Williams, S.; Waterman, A.; Patterson, D. Roofline: An Insightful Visual Performance Model.) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 208.89 Tm (2009.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 194.89 Tm (https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-134.html) Tj ET
+BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 173.89 Tm (14. The Go Project. Download and install; language documentation.) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 159.89 Tm (https://go.dev/doc/install) Tj ET
+BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 147.89 Tm (https://go.dev/doc/) Tj ET
+endstream
+endobj
+91 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 90 0 R >>
+endobj
+92 0 obj
+<< /Title (Intelig\352ncia Artificial: do modelo ao sil\355cio) /Subject (Go, ESP32, machine learning and Transformers) /Creator (AI to Silicon course) >>
+endobj
+xref
+0 93
+0000000000 65535 f 
+0000000009 00000 n 
+0000000096 00000 n 
+0000000447 00000 n 
+0000000544 00000 n 
+0000000646 00000 n 
+0000000741 00000 n 
+0000002435 00000 n 
+0000002587 00000 n 
+0000007628 00000 n 
+0000007780 00000 n 
+0000011546 00000 n 
+0000011700 00000 n 
+0000016550 00000 n 
+0000016704 00000 n 
+0000021171 00000 n 
+0000021325 00000 n 
+0000025343 00000 n 
+0000025497 00000 n 
+0000029905 00000 n 
+0000030059 00000 n 
+0000033938 00000 n 
+0000034092 00000 n 
+0000038857 00000 n 
+0000039011 00000 n 
+0000042155 00000 n 
+0000042309 00000 n 
+0000046156 00000 n 
+0000046310 00000 n 
+0000050041 00000 n 
+0000050195 00000 n 
+0000053883 00000 n 
+0000054037 00000 n 
+0000057911 00000 n 
+0000058065 00000 n 
+0000061983 00000 n 
+0000062137 00000 n 
+0000065997 00000 n 
+0000066151 00000 n 
+0000070330 00000 n 
+0000070484 00000 n 
+0000074252 00000 n 
+0000074406 00000 n 
+0000078605 00000 n 
+0000078759 00000 n 
+0000082380 00000 n 
+0000082534 00000 n 
+0000086541 00000 n 
+0000086695 00000 n 
+0000090556 00000 n 
+0000090710 00000 n 
+0000094810 00000 n 
+0000094964 00000 n 
+0000098704 00000 n 
+0000098858 00000 n 
+0000103015 00000 n 
+0000103169 00000 n 
+0000107341 00000 n 
+0000107495 00000 n 
+0000111492 00000 n 
+0000111646 00000 n 
+0000115755 00000 n 
+0000115909 00000 n 
+0000119887 00000 n 
+0000120041 00000 n 
+0000123849 00000 n 
+0000124003 00000 n 
+0000128259 00000 n 
+0000128413 00000 n 
+0000133184 00000 n 
+0000133338 00000 n 
+0000137158 00000 n 
+0000137312 00000 n 
+0000141612 00000 n 
+0000141766 00000 n 
+0000145804 00000 n 
+0000145958 00000 n 
+0000150827 00000 n 
+0000150981 00000 n 
+0000155379 00000 n 
+0000155533 00000 n 
+0000159823 00000 n 
+0000159977 00000 n 
+0000165608 00000 n 
+0000165762 00000 n 
+0000170409 00000 n 
+0000170563 00000 n 
+0000175615 00000 n 
+0000175769 00000 n 
+0000180273 00000 n 
+0000180427 00000 n 
+0000185214 00000 n 
+0000185368 00000 n 
+trailer
+<< /Size 93 /Root 1 0 R /Info 92 0 R >>
+startxref
+185539
+%%EOF

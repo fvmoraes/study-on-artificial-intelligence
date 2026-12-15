@@ -28,7 +28,7 @@ Install Go 1.22 or newer from https://go.dev/doc/install (or a suitable distro p
 - `labs/`: Go experiments, numbered in study order.
 - `firmware/`: ESP32 sketches and exported weights.
 - `scripts/`: optional local runner; no CI pipeline is required.
-- `docs/`: bilingual PDF editions are not yet published.
+- `docs/`: [Portuguese handbook](docs/pt-BR/artificial-intelligence.pdf) and [English handbook](docs/en-US/artificial-intelligence.pdf) (43 pages each), with editable bilingual source.
 
 ## ESP32
 
@@ -36,7 +36,7 @@ Use a USB data cable, no external wiring, Arduino IDE 2 and the Espressif board 
 
 ## Limits
 
-XOR and the Transformer are tiny demonstrations, not evidence of generalization. Transformer training uses central finite differences, not scalable reverse-mode backpropagation; it omits normalization. Signals, gestures, images and tones are synthetic; a real sensor pipeline needs collection, calibration, grouped validation and target testing. Quantization lab reconstructs weights rather than implementing a full integer-only inference kernel. Firmware has not been tested on a physical board in this package.
+XOR and the Transformer are tiny demonstrations, not evidence of generalization. Lab 10 uses central finite differences and omits normalization; lab 14 implements analytical backpropagation and learns a small set of home automation action tokens. Lab 14 runs on the host, not on the ESP32. Its text interface and simulator are implemented; voice input and REST integration are extensions. Signals, gestures, images and tones are synthetic; a real sensor pipeline needs collection, calibration, grouped validation and target testing. Quantization lab reconstructs weights rather than implementing a full integer-only inference kernel. Firmware has not been tested on a physical board in this package.
 
 ## License
 

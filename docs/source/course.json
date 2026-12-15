@@ -1,0 +1,1232 @@
+{
+  "edition": "2026-12",
+  "chapters": [
+    [
+      "ESP32 e ambiente Ubuntu",
+      "ESP32 and Ubuntu environment",
+      [
+        [
+          "Da placa à comunicação",
+          "From board to communication",
+          [
+            [
+              "Arquitetura e energia",
+              "Architecture and power",
+              "O ESP32 clássico integra processador Xtensa LX6 de 32 bits, Wi-Fi, Bluetooth, GPIOs, UART, ADC e periféricos. A família normalmente oferece até 240 MHz e 520 KiB de SRAM total; a RAM livre é menor, pois firmware, pilhas e serviços a consomem. A flash é armazenamento persistente, não RAM de trabalho. O módulo metálico abriga o SoC e, conforme a variante, flash e cristal. A placa de desenvolvimento adiciona regulador, circuito de reset e interface USB-serial. Uma base com bornes apenas facilita o acesso aos pinos; não acrescenta uma NPU. Verifique o código impresso no módulo e o esquema do fabricante antes de assumir pinagem, tamanho da flash ou presença de PSRAM. [1,2]",
+              "The classic ESP32 integrates a 32-bit Xtensa LX6 processor, Wi-Fi, Bluetooth, GPIOs, UART, ADC and other peripherals. The family typically offers up to 240 MHz and 520 KiB of total SRAM; free RAM is smaller because firmware, stacks and services consume it. Flash is persistent storage, not working RAM. The metal module contains the SoC and, depending on the variant, flash and crystal. A development board adds a regulator, reset circuit and USB-serial interface. A screw-terminal base only exposes pins more conveniently; it does not add an NPU. Check the module markings and vendor schematic before assuming pinout, flash capacity or PSRAM. [1,2]"
+            ],
+            [
+              "Fluxo físico e limites",
+              "Physical flow and limits",
+              "Use exclusivamente o cabo USB de dados nesta primeira etapa. A porta USB normalmente fornece 5 V à placa e o regulador produz 3,3 V. GPIOs do ESP32 trabalham em lógica de 3,3 V: não injete 5 V em sinais. Não combine fontes externas com USB sem conhecer o circuito. EN reinicia a placa; BOOT costuma selecionar modo de download ao manter GPIO0 no nível apropriado durante reset. Pinos de strapping e pinos ligados à flash não devem ser escolhidos aleatoriamente. Não conecte rede elétrica ou relés neste curso.",
+              "Use only a USB data cable in the first stage. USB normally supplies 5 V to the board and the regulator produces 3.3 V. ESP32 GPIOs use 3.3 V logic: do not inject 5 V into signal pins. Do not combine external supplies with USB without understanding the circuit. EN resets the board; BOOT commonly selects download mode by holding GPIO0 at the appropriate level during reset. Do not choose strapping or flash-connected pins arbitrarily. Do not connect mains electricity or relays in this course."
+            ],
+            [
+              "Analogia e diagrama",
+              "Analogy and diagram",
+              "Pense na flash como um livro de receitas e na SRAM como a bancada onde a receita é executada. O livro pode guardar muitos pesos; a bancada precisa comportar os ingredientes temporários. A USB liga o computador à interface serial; a UART transporta bytes, não código Go automaticamente. O firmware interpreta bytes segundo um protocolo.",
+              "Think of flash as a recipe book and SRAM as the workbench on which a recipe is executed. The book can store many weights; the bench must accommodate temporary ingredients. USB connects the computer to the serial interface; UART carries bytes, not Go code automatically. Firmware interprets bytes according to a protocol."
+            ],
+            [
+              "!diagram",
+              "!diagram",
+              "USB do PC | Conversor USB/UART | ESP32 | GPIO / LED",
+              "Host USB | USB/UART bridge | ESP32 | GPIO / LED"
+            ]
+          ]
+        ],
+        [
+          "Laboratório 01: primeira gravação",
+          "Lab 01: first upload",
+          [
+            [
+              "Instalação passo a passo",
+              "Step-by-step installation",
+              "Baixe a Arduino IDE 2 de arduino.cc/en/software. Em Ubuntu, use o pacote Linux adequado; para AppImage, torne o arquivo executável e abra-o (a biblioteca FUSE pode ser necessária). Em Preferências, adicione a URL oficial de placas ESP32 abaixo. Em Boards Manager, instale esp32 by Espressif Systems. Conecte a placa por USB; compare as portas antes e depois. Caso a permissão seja negada, adicione o usuário ao grupo dialout e encerre a sessão gráfica; não execute a IDE como root. [2,3]",
+              "Download Arduino IDE 2 from arduino.cc/en/software. On Ubuntu, use the appropriate Linux package; for an AppImage, make the file executable and open it (the FUSE library may be required). Under Preferences, add the official ESP32 board URL below. In Boards Manager, install esp32 by Espressif Systems. Connect the board over USB; compare ports before and after. If permission is denied, add your user to dialout and sign out of the graphical session; do not run the IDE as root. [2,3]"
+            ],
+            [
+              "!code",
+              "!code",
+              "https://espressif.github.io/arduino-esp32/package_esp32_index.json\nlsusb\nls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null\nsudo usermod -aG dialout \"$USER\"\ngroups\n# depois de sair e entrar na sessão, confirme dialout\ngo version",
+              "https://espressif.github.io/arduino-esp32/package_esp32_index.json\nlsusb\nls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null\nsudo usermod -aG dialout \"$USER\"\ngroups\n# after signing out and in, confirm dialout\ngo version"
+            ],
+            [
+              "Gravação e depuração",
+              "Upload and debugging",
+              "Abra firmware/01_blink/01_blink.ino. Se a placa for um ESP32 clássico genérico, selecione ESP32 Dev Module e a porta detectada; não use essa seleção para outro chip sem verificar. Clique Upload. Se falhar ao conectar, tente manter BOOT durante Connecting e soltar quando iniciar a gravação; use EN para reiniciar se necessário. Abra Serial Monitor em 115200 baud. O texto GPIO2 HIGH/LOW deve alternar a cada segundo; o LED físico pode não estar em GPIO2 ou ter polaridade inversa. Se a porta sumir, teste outro cabo de dados e outra porta USB; se estiver ocupada, feche o monitor concorrente.",
+              "Open firmware/01_blink/01_blink.ino. If your board is a generic classic ESP32, select ESP32 Dev Module and the detected port; do not use that selection for a different chip without checking. Click Upload. If connection fails, try holding BOOT during Connecting and release it when flashing begins; use EN to reset if necessary. Open Serial Monitor at 115200 baud. GPIO2 HIGH/LOW should alternate every second; the physical LED may not be on GPIO2 or may have inverted polarity. If the port disappears, try another data cable and USB port; if busy, close the competing monitor."
+            ],
+            [
+              "Revisão cumulativa e solução",
+              "Cumulative review and solution",
+              "Por que uma placa acesa pode não aparecer no Linux? Porque um cabo de carga pode fornecer energia sem transportar dados. Por que a mensagem serial é uma referência melhor que o LED? A pinagem muda entre placas. Antes de prosseguir, registre modelo, porta, baud rate e resultado da gravação. Instale Go 1.22+ em go.dev/doc/install e confirme go version; clone o repositório e trabalhe na raiz. Os laboratórios Go não dependem de bibliotecas de IA.",
+              "Why can a powered board be missing from Linux? A charge-only cable may provide power without data. Why is the serial message a better reference than the LED? Pinout differs between boards. Before proceeding, record model, port, baud rate and upload result. Install Go 1.22+ from go.dev/doc/install and confirm go version; clone the repository and work from its root. Go labs do not depend on AI libraries."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Matemática computacional",
+      "Computational mathematics",
+      [
+        [
+          "Vetores, matrizes e tensores",
+          "Vectors, matrices and tensors",
+          [
+            [
+              "Operações e dimensões",
+              "Operations and shapes",
+              "Uma observação x com d características é um vetor. Um lote de B observações forma X de dimensão B por d. Uma transformação afim Y = XW + b usa W de dimensão d por m e b de m elementos; b é transmitido por broadcasting, não multiplicado por X. Cada saída y_ij soma x_ik*w_kj ao longo de k. Um tensor de imagens pode ter shape B,C,H,W. O shape é parte do contrato de software: um produto que compila mas usa eixos trocados pode gerar resultados incorretos. Na implementação, use vetor linear row-major com índice i*n+j e verifique dimensões.",
+              "An observation x with d features is a vector. A batch of B observations forms X of shape B by d. An affine map Y = XW + b uses W of shape d by m and a length-m bias; b is broadcast rather than multiplied by X. Each output y_ij sums x_ik*w_kj over k. An image tensor may have shape B,C,H,W. Shape is part of the software contract: a product that compiles but swaps axes may be incorrect. Implement row-major flat buffers with index i*n+j and check shapes."
+            ],
+            [
+              "Derivação",
+              "Derivation",
+              "Produto escalar mede projeção ponderada. Norma L2 = sqrt(sum x_i^2). Similaridade cosseno = dot(x,y)/(||x||*||y||), definida para vetores não nulos. Em álgebra linear, a transposta troca linhas por colunas. Para XW, o custo é B*d*m multiplicações e aproximadamente o mesmo número de somas. A derivada de L escalar em relação a W tem o mesmo shape de W. Se G = dL/dY, então dL/dW = X^T G; dL/dX = G W^T; dL/db = soma das linhas de G. Essas relações resultam da regra da cadeia aplicada elemento a elemento e serão usadas no backpropagation.",
+              "Dot product measures a weighted projection. L2 norm = sqrt(sum x_i^2). Cosine similarity = dot(x,y)/(||x||*||y||), defined for nonzero vectors. A transpose swaps rows and columns. Computing XW costs B*d*m multiplications and roughly as many additions. The derivative of scalar L with respect to W has W's shape. If G = dL/dY, then dL/dW = X^T G; dL/dX = G W^T; dL/db = sum of the rows of G. These follow from the elementwise chain rule and recur in backpropagation."
+            ],
+            [
+              "Exemplo resolvido",
+              "Worked example",
+              "Se x=[1,0.5,-1], w=[0.8,-0.2,0.3] e b=0.1, z=0.8-0.1-0.3+0.1=0.5. A função sigmoide 1/(1+exp(-0.5)) retorna 0.622459. A analogia é uma mesa de som: cada canal tem um ganho, as saídas são misturadas e um ajuste de nível é somado. O cálculo do neurônio tem exatamente essa estrutura.",
+              "If x=[1,0.5,-1], w=[0.8,-0.2,0.3] and b=0.1, z=0.8-0.1-0.3+0.1=0.5. The sigmoid 1/(1+exp(-0.5)) returns 0.622459. Think of a mixing console: each channel has a gain, outputs are mixed, and a level adjustment is added. A neuron's calculation has exactly this structure."
+            ],
+            [
+              "Exercício com resposta",
+              "Exercise with answer",
+              "X tem shape 16x32 e W tem 32x8. Qual o shape de Y e o número de multiplicações? Resposta: 16x8 e 4096. Se dL/dY tiver 16x8, dL/dW terá 32x8. Teste uma matriz 2x3 por 3x2 no Go antes de generalizar.",
+              "X has shape 16x32 and W has 32x8. What is Y's shape and the multiplication count? Answer: 16x8 and 4096. If dL/dY is 16x8, dL/dW is 32x8. Test a 2x3 by 3x2 multiplication in Go before generalizing."
+            ]
+          ]
+        ],
+        [
+          "Cálculo, probabilidade e estabilidade",
+          "Calculus, probability and stability",
+          [
+            [
+              "Gradientes e diferenças finitas",
+              "Gradients and finite differences",
+              "O gradiente reúne derivadas parciais e aponta para a direção local de maior crescimento. Para f(w)=(2w-3)^2, f'(w)=4(2w-3). Em w=1, f'=-4: com taxa 0.1, o passo de descida é w'=1-0.1*(-4)=1.4; f cai de 1 para 0.04. A diferença central [f(w+eps)-f(w-eps)]/(2eps) tem erro de truncamento de ordem eps^2 para funções suaves, mas eps pequeno demais amplifica cancelamento numérico. Use float64 e eps por volta de 1e-5 em verificações didáticas; compare também erro relativo.",
+              "The gradient collects partial derivatives and points toward the steepest local increase. For f(w)=(2w-3)^2, f'(w)=4(2w-3). At w=1, f'=-4: with rate 0.1, the descent step is w'=1-0.1*(-4)=1.4; f decreases from 1 to 0.04. The central difference [f(w+eps)-f(w-eps)]/(2eps) has truncation error of order eps^2 for smooth functions, but excessively small eps magnifies cancellation. Use float64 and eps near 1e-5 in educational checks; compare relative error too."
+            ],
+            [
+              "Probabilidade e informação",
+              "Probability and information",
+              "Uma distribuição discreta p tem valores não negativos que somam 1. Esperança E[X]=sum p_i*x_i; variância E[(X-E[X])^2]. A entropia H(p)=-sum p_i ln(p_i) mede incerteza em nats. Para o alvo one-hot y, a entropia cruzada L=-sum y_i ln(p_i)=-ln(p_classe). Se p correto=0.8, L=0.223; se p=0.1, L=2.303. O custo penaliza previsões muito confiantes e erradas. A divergência KL(p||q)=sum p_i ln(p_i/q_i) mede discrepância entre distribuições. Não confunda probabilidade de saída do modelo com chance calibrada de acerto.",
+              "A discrete distribution p has nonnegative values summing to 1. Expectation E[X]=sum p_i*x_i; variance E[(X-E[X])^2]. Entropy H(p)=-sum p_i ln(p_i) measures uncertainty in nats. For one-hot target y, cross-entropy L=-sum y_i ln(p_i)=-ln(p_class). If correct p=0.8, L=0.223; if p=0.1, L=2.303. The cost penalizes highly confident wrong predictions. KL divergence KL(p||q)=sum p_i ln(p_i/q_i) measures discrepancy between distributions. Do not confuse model output probability with a calibrated probability of correctness."
+            ],
+            [
+              "Estabilidade numérica",
+              "Numerical stability",
+              "Softmax usa exp(z_i-m)/sum exp(z_j-m), onde m=max(z). A subtração cancela na razão, evitando overflow. Para logits [1000,1001], o resultado é [0.269,0.731], embora exp(1000) exceda float64. Use log1p para expressões próximas de zero e teste NaN/Inf. Em float32 a margem de precisão é menor; quantização posterior exige medir erro, não supor equivalência.",
+              "Softmax uses exp(z_i-m)/sum exp(z_j-m), where m=max(z). The subtraction cancels in the ratio, preventing overflow. For logits [1000,1001], the result is [0.269,0.731], even though exp(1000) overflows float64. Use log1p for expressions near zero and test NaN/Inf. Float32 has lower precision; later quantization requires measuring error, not assuming equivalence."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/02_math",
+              "go run ./labs/02_math"
+            ],
+            [
+              "Revisão cumulativa",
+              "Cumulative review",
+              "Execute o Lab 02: z=0.500000, p=0.622459 e gradientes analítico e numérico=-4. Analogia: a descida é como caminhar em uma superfície inclinada usando apenas a inclinação local. Pergunta: por que a flash não resolve gradientes grandes? Resposta: os tensores ativos e intermediários precisam de memória acessível e as operações têm custo; capacidade de armazenamento não é throughput. [4,5]",
+              "Run Lab 02: z=0.500000, p=0.622459 and analytic/numeric gradients=-4. Analogy: descent resembles walking on a sloped surface using only local slope. Why does flash not solve large gradients? Active and intermediate tensors need accessible memory, and operations have a cost; storage capacity is not throughput. [4,5]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Machine learning e regressão",
+      "Machine learning and regression",
+      [
+        [
+          "Da hipótese ao risco",
+          "From hypothesis to risk",
+          [
+            [
+              "Formulação do aprendizado",
+              "Learning formulation",
+              "Em aprendizado supervisionado temos exemplos (x,y) e escolhemos uma família f_theta. Treinar é minimizar risco empírico: J(theta) = (1/n) sum L(f_theta(x_i),y_i) + lambda R(theta). O objetivo real é desempenho em dados futuros, não só no treino. No não supervisionado, rótulos não estão disponíveis: clustering, PCA e estimação de densidade são exemplos. No aprendizado por reforço, políticas interagem com um ambiente e maximizam retorno esperado; é uma formulação distinta, não necessária para o assistente. Modelos paramétricos aprendem parâmetros fixos; KNN consulta exemplos diretamente. Um baseline simples permite medir se complexidade adicional é justificável.",
+              "In supervised learning we have examples (x,y) and choose a family f_theta. Training minimizes empirical risk: J(theta) = (1/n) sum L(f_theta(x_i),y_i) + lambda R(theta). The real objective is performance on future data, not training alone. In unsupervised learning, labels are unavailable: clustering, PCA and density estimation are examples. In reinforcement learning, policies interact with an environment and maximize expected return; it is a distinct formulation, unnecessary for the assistant. Parametric models learn fixed parameters; KNN queries examples directly. A simple baseline measures whether additional complexity is justified."
+            ],
+            [
+              "Regressão linear por mínimos quadrados",
+              "Linear least-squares regression",
+              "Considere yhat=w*x+b e J=(1/n) sum (yhat-y)^2. Pelo cálculo diferencial, dJ/dw=(2/n) sum e_i*x_i e dJ/db=(2/n) sum e_i. Para múltiplas features, a solução estacionária satisfaz X^T X w = X^T y quando o bias faz parte de X; se X tem posto completo, existe solução única. Na prática, QR ou SVD são numericamente melhores que inverter X^T X. Gradiente permite generalizar para modelos não lineares e datasets grandes. Regularização L2 adiciona lambda||w||^2 e gradiente 2lambda*w; reduz sensibilidade a direções mal identificadas.",
+              "Consider yhat=w*x+b and J=(1/n) sum (yhat-y)^2. Differentiation gives dJ/dw=(2/n) sum e_i*x_i and dJ/db=(2/n) sum e_i. With multiple features, the stationary solution satisfies X^T X w = X^T y when bias is included in X; full column rank gives a unique solution. In practice, QR or SVD is numerically preferable to inverting X^T X. Gradient methods generalize to nonlinear models and large datasets. L2 regularization adds lambda||w||^2 and gradient 2lambda*w; it reduces sensitivity to poorly identified directions."
+            ],
+            [
+              "Cálculo completo de uma iteração",
+              "Complete first-iteration calculation",
+              "Dados (0,1),(1,3),(2,5),(3,7). Em w=b=0, e=[-1,-3,-5,-7]. J=(1+9+25+49)/4=21. dJ/dw=2*(-3-10-21)/4=-17; dJ/db=2*(-16)/4=-8. Com eta=0.05, novos w=0.85 e b=0.4. Predições [0.4,1.25,2.1,2.95], novo MSE=7.05875. O gradiente combina direção e intensidade de todos os resíduos. Analogia: ajustar inclinação e altura de uma régua para aproximá-la dos pontos, sem mover cada ponto.",
+              "Data (0,1),(1,3),(2,5),(3,7). At w=b=0, e=[-1,-3,-5,-7]. J=(1+9+25+49)/4=21. dJ/dw=2*(-3-10-21)/4=-17; dJ/db=2*(-16)/4=-8. With eta=0.05, new w=0.85 and b=0.4. Predictions [0.4,1.25,2.1,2.95], new MSE=7.05875. The gradient combines the direction and magnitude of all residuals. Analogy: adjust a ruler's slope and height to fit points without moving each point."
+            ]
+          ]
+        ],
+        [
+          "Experimentos e avaliação",
+          "Experiments and evaluation",
+          [
+            [
+              "Validação realista",
+              "Realistic validation",
+              "Separe treino, validação e teste antes de transformar os dados. Ajuste média e desvio de normalização somente no treino; aplique os mesmos valores nos demais. Em séries temporais, preserve a ordem; divisão aleatória pode vazar o futuro. Em medições repetidas da mesma pessoa ou máquina, divida por grupo. A validação escolhe hiperparâmetros; o teste fica intacto até avaliação final. Para regressão, MAE=(1/n)sum|e| é menos sensível a outliers que MSE; RMSE tem a unidade original do alvo. Compare com predizer a média de treino. Resíduos estruturados indicam que a hipótese perdeu algum padrão.",
+              "Split training, validation and test before transforming data. Fit normalization mean and standard deviation only on training; reuse them elsewhere. For time series, preserve order; random splits may leak the future. For repeated measurements of a person or machine, split by group. Validation selects hyperparameters; test stays untouched until final evaluation. In regression, MAE=(1/n)sum|e| is less sensitive to outliers than MSE; RMSE uses the original target unit. Compare against predicting the training mean. Structured residuals indicate a pattern the hypothesis misses."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/03_regression",
+              "go run ./labs/03_regression"
+            ],
+            [
+              "Procedimento investigativo",
+              "Investigation procedure",
+              "Execute o Lab 03 e registre MSE, w e b a cada 100 épocas. O conjunto foi construído por y=2x+1; ao fim, a previsão para x=4 deve se aproximar de 9. Compare taxas 0.001, 0.05 e 0.5; preserve a inicialização. Escale x por 100 e observe que a mesma taxa pode divergir, pois a curvatura cresce com x^2. Padronize x e repita. Adicione ruído a y e pontos reservados; calcule MAE e RMSE de teste. Não conclua capacidade de previsão real com quatro pontos perfeitos.",
+              "Run Lab 03 and record MSE, w and b every 100 epochs. The dataset is constructed by y=2x+1; the final prediction for x=4 should approach 9. Compare rates 0.001, 0.05 and 0.5, preserving initialization. Scale x by 100 and observe how the same rate may diverge, since curvature grows with x^2. Standardize x and repeat. Add noise to y and held-out points; compute test MAE and RMSE. Do not infer real forecasting ability from four perfect points."
+            ],
+            [
+              "Regularização e viés-variância",
+              "Regularization and bias-variance",
+              "Um modelo de grau muito alto pode interpolar ruído; erro de treino cai enquanto erro de teste sobe. Um modelo muito rígido apresenta viés alto. Em condições usuais do erro quadrático, o erro esperado se decompõe em viés^2, variância e ruído irredutível. Penalizar pesos, reduzir features ou coletar mais dados pode ajudar. PCA encontra direções de variância pela decomposição da covariância, mas variância alta não implica informação para o alvo. Analogia: um mapa muito simplificado perde ruas, um mapa que copia até manchas de impressão confunde detalhes acidentais com ruas.",
+              "A high-degree model may interpolate noise; training error falls while test error rises. An overly rigid model has high bias. Under usual squared-error assumptions, expected error decomposes into squared bias, variance and irreducible noise. Penalizing weights, reducing features or collecting more data may help. PCA finds variance directions through covariance decomposition, but high variance does not imply target information. Analogy: an oversimplified map loses streets, while one copying printing stains confuses incidental details with streets."
+            ],
+            [
+              "Revisão cumulativa e solução",
+              "Cumulative review and solution",
+              "Se o teste recebe a média calculada usando todos os dados, há vazamento mesmo sem usar rótulos? Sim: a distribuição futura participou da transformação. Se o gradiente de w vale -17, aumentar w localmente reduz J. Antes de redes neurais, confirme shapes e diferenças finitas do capítulo anterior. [4,5]",
+              "If the test uses a mean fitted on all data, is there leakage even without labels? Yes: the future distribution participated in preprocessing. If the w gradient is -17, increasing w locally reduces J. Before neural networks, confirm shapes and finite differences from the preceding chapter. [4,5]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Classificação e métricas",
+      "Classification and metrics",
+      [
+        [
+          "Probabilidade, logit e decisão",
+          "Probability, logits and decisions",
+          [
+            [
+              "Modelo logístico",
+              "Logistic model",
+              "Para y em {0,1}, z=w^T x+b e p=sigmoid(z). O log-odds ln(p/(1-p)) é z; assim cada unidade de feature aumenta log-odds por w_i. A verossimilhança de Bernoulli é p^y(1-p)^(1-y). Seu negativo logarítmico é L=-y ln p-(1-y)ln(1-p). Como dp/dz=p(1-p), a derivada dL/dz=p-y. A multiplicação por x gera dL/dw=(p-y)x e dL/db=p-y. Esse cancelamento evita multiplicar desnecessariamente derivadas pequenas. Para multiclasses, softmax normaliza logits; com alvo one-hot, dL/dz_j=p_j-y_j.",
+              "For y in {0,1}, z=w^T x+b and p=sigmoid(z). The log-odds ln(p/(1-p)) is z; each unit of a feature raises log-odds by w_i. Bernoulli likelihood is p^y(1-p)^(1-y). Its negative logarithm is L=-y ln p-(1-y)ln(1-p). Since dp/dz=p(1-p), derivative dL/dz=p-y. Multiplication by x gives dL/dw=(p-y)x and dL/db=p-y. This cancellation avoids unnecessary multiplication by small derivatives. For multiple classes, softmax normalizes logits; for one-hot targets, dL/dz_j=p_j-y_j."
+            ],
+            [
+              "Exemplo numérico",
+              "Numerical example",
+              "Em x=2, w=0.3, b=-0.2, z=0.4 e p=0.598688. Para y=1, L=0.513; dL/dw=-0.802624 e dL/db=-0.401312. Com eta=0.1, w'=0.3802624, b'=-0.1598688. Novo z=0.600656, p=0.645806 aproximadamente. O alvo não é obter certeza em um único exemplo, mas minimizar risco médio. A fronteira p=0.5 equivale a z=0. Um limiar de 0.9 corresponde a z=ln(9)=2.197.",
+              "At x=2, w=0.3, b=-0.2, z=0.4 and p=0.598688. For y=1, L=0.513; dL/dw=-0.802624 and dL/db=-0.401312. With eta=0.1, w'=0.3802624, b'=-0.1598688. New z=0.600656, p approximately 0.645806. The goal is not certainty on a single example, but minimizing average risk. Boundary p=0.5 means z=0. Threshold 0.9 corresponds to z=ln(9)=2.197."
+            ],
+            [
+              "Analogia e fronteiras",
+              "Analogy and boundaries",
+              "Um porteiro usa um escore e uma política de acesso. O escore estima algo; a política decide se autoriza. Da mesma forma, uma rede produz probabilidades e uma camada de decisão determina se age. O classificador linear tem uma fronteira hiperplana; XOR não pode ser separado por uma única reta. No próximo capítulo, camadas ocultas vão construir novas coordenadas que tornam fronteiras não lineares representáveis.",
+              "A gatekeeper uses a score and an access policy. The score estimates something; the policy determines whether to authorize. Similarly, a network produces probabilities and a decision layer determines whether to act. A linear classifier has a hyperplane boundary; XOR cannot be separated by a single line. In the next chapter, hidden layers will construct new coordinates that make nonlinear boundaries representable."
+            ]
+          ]
+        ],
+        [
+          "Matriz de confusão e confiabilidade",
+          "Confusion matrix and reliability",
+          [
+            [
+              "Métricas derivadas",
+              "Derived metrics",
+              "Para binário, TP=positivos corretos, TN=negativos corretos, FP=alarmes falsos, FN=positivos perdidos. Accuracy=(TP+TN)/N; precision=TP/(TP+FP); recall=TP/(TP+FN); F1=2TP/(2TP+FP+FN). Se TP=18, FP=6, FN=2, TN=74, accuracy=92%, precision=75%, recall=90% e F1=81.8%. Um detector raro pode obter 99% de accuracy dizendo sempre normal; recall de anomalias será zero. Defina convenção de linhas e colunas antes de interpretar uma matriz. Em multiclasses, calcule métricas por classe e média macro para não esconder classes raras.",
+              "For binary classification, TP=true positives, TN=true negatives, FP=false alarms, FN=missed positives. Accuracy=(TP+TN)/N; precision=TP/(TP+FP); recall=TP/(TP+FN); F1=2TP/(2TP+FP+FN). If TP=18, FP=6, FN=2, TN=74, accuracy=92%, precision=75%, recall=90% and F1=81.8%. A rare-event detector can achieve 99% accuracy by always predicting normal; anomaly recall will be zero. Define row and column conventions before interpreting a matrix. For multiclass problems, compute per-class metrics and macro average to expose rare classes."
+            ],
+            [
+              "Calibração e custo",
+              "Calibration and cost",
+              "ROC compara taxa de verdadeiros positivos e falsos positivos ao variar limiar. Curva precision-recall é informativa em eventos raros. Calibração compara p previsto com frequência observada em faixas de probabilidade; redes podem ser confiantes mesmo quando erram. Para ação de custo desigual, um limiar pode ser escolhido usando custo de FP e FN; em uma classificação binária calibrada, escolher positivo se p>C_FP/(C_FP+C_FN) minimiza custo esperado sob hipóteses simples. Em automação residencial, a rejeição de comandos desconhecidos é uma classe/política própria.",
+              "ROC compares true-positive and false-positive rates across thresholds. Precision-recall curves are informative for rare events. Calibration compares predicted p to observed frequency in probability bins; networks may be confident even when wrong. For unequal action costs, a threshold may be chosen using FP and FN costs; for a calibrated binary classifier, predicting positive if p>C_FP/(C_FP+C_FN) minimizes expected cost under simple assumptions. In home automation, rejecting unknown commands is its own class/policy."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/04_classification",
+              "go run ./labs/04_classification"
+            ],
+            [
+              "Laboratório e revisão",
+              "Lab and review",
+              "Lab 04 gera duas distribuições gaussianas com médias 0 e 3, sementes distintas para treino e teste. Refaça com distância 1 entre médias; a sobreposição aumenta e as métricas devem cair. Varie o limiar, registre FP e FN, e não ajuste o limiar pelo teste final. Exercício: TP=8, FP=2, FN=12, TN=78. Resposta: precision=0.8, recall=0.4, F1=0.533. Compare à regressão: a classificação estima uma distribuição e usa entropia cruzada; regressão estima valor contínuo e usa erro como MSE. [4,5]",
+              "Lab 04 generates two Gaussian distributions with means 0 and 3, with separate training and test seeds. Repeat with mean distance 1; overlap grows and metrics should decline. Vary the threshold, record FP and FN, and do not tune the threshold on the final test. Exercise: TP=8, FP=2, FN=12, TN=78. Answer: precision=0.8, recall=0.4, F1=0.533. Compare with regression: classification estimates a distribution and uses cross-entropy; regression estimates a continuous value and uses an error such as MSE. [4,5]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Redes neurais e backpropagation",
+      "Neural networks and backpropagation",
+      [
+        [
+          "Representação não linear",
+          "Nonlinear representation",
+          [
+            [
+              "Do perceptron ao MLP",
+              "From perceptron to MLP",
+              "Um perceptron aplica uma decisão degrau a w^T x+b; o degrau não é diferenciável de forma útil para SGD. Um neurônio com sigmoide ou ReLU fornece uma operação diferenciável quase em toda parte. Uma rede multicamadas (MLP) compõe mapas afins e não linearidades: a^(l)=phi(W^(l)a^(l-1)+b^(l)). Sem phi não linear, a composição de quaisquer mapas afins é outro mapa afim, independentemente da profundidade. A camada oculta cria representações intermediárias; não é uma regra simbólica escrita à mão. ReLU=max(0,z) preserva gradiente 1 quando z>0; sigmoide satura perto de 0 e 1.",
+              "A perceptron applies a step decision to w^T x+b; the step is not usefully differentiable for SGD. A neuron with sigmoid or ReLU is differentiable almost everywhere. A multilayer perceptron (MLP) composes affine maps and nonlinearities: a^(l)=phi(W^(l)a^(l-1)+b^(l)). Without nonlinear phi, composing any number of affine maps gives another affine map, regardless of depth. Hidden layers create intermediate representations; they are not handwritten symbolic rules. ReLU=max(0,z) preserves gradient 1 when z>0; sigmoid saturates near 0 and 1."
+            ],
+            [
+              "XOR e capacidade de representação",
+              "XOR and representational capacity",
+              "XOR produz 0,1,1,0 para (0,0),(0,1),(1,0),(1,1). Se uma reta separasse as classes, as restrições seriam b<0; w1+b>0; w2+b>0; w1+w2+b<0. Somando as duas desigualdades positivas, obtemos w1+w2+b > -b >0, contradição. Duas unidades ocultas podem aproximar OR e AND; uma combinação delas representa XOR. O Lab 05 usa duas entradas, dois neurônios ocultos sigmoidais e saída sigmoide: 4 pesos + 2 biases + 2 pesos + 1 bias = 9 parâmetros.",
+              "XOR returns 0,1,1,0 for (0,0),(0,1),(1,0),(1,1). If a line separated the classes, constraints would be b<0; w1+b>0; w2+b>0; w1+w2+b<0. Adding the two positive inequalities yields w1+w2+b > -b >0, a contradiction. Two hidden units can approximate OR and AND; a combination represents XOR. Lab 05 uses two inputs, two sigmoid hidden neurons and one sigmoid output: 4 weights + 2 biases + 2 weights + 1 bias = 9 parameters."
+            ],
+            [
+              "Exemplo de passagem direta",
+              "Forward-pass example",
+              "Escolha h1=sigmoid(x1+x2-0.5), h2=sigmoid(x1+x2-1.5); p=sigmoid(4h1-4h2-0.7). Em (0,1), h1=0.622459, h2=0.377541, z=0.27967, p=0.56947. Em (0,0), a diferença entre h é aproximadamente 0.1951 e p=0.5201: a parametrização ainda não separa corretamente. Isso ilustra por que não basta montar neurônios; os pesos precisam ser ajustados. Com unidades de ganho 10 e saída 10(h1-h2)-5, obtém-se separação forte. Analogia: dois filtros sucessivos isolam uma faixa intermediária que uma única porta não consegue.",
+              "Choose h1=sigmoid(x1+x2-0.5), h2=sigmoid(x1+x2-1.5); p=sigmoid(4h1-4h2-0.7). At (0,1), h1=0.622459, h2=0.377541, z=0.27967, p=0.56947. At (0,0), the hidden difference is approximately 0.1951 and p=0.5201: this parameterization still fails to separate correctly. This shows why assembling neurons is not enough; weights must be adjusted. With hidden gain 10 and output 10(h1-h2)-5, strong separation is obtained. Analogy: two successive filters isolate a middle band that a single gate cannot."
+            ]
+          ]
+        ],
+        [
+          "Regra da cadeia e treinamento",
+          "Chain rule and training",
+          [
+            [
+              "Derivação de trás para frente",
+              "Backward derivation",
+              "Para h_j=sigmoid(sum_i W_ji*x_i+b_j), z=sum_j v_j*h_j+c e p=sigmoid(z), a entropia cruzada produz delta=p-y. Logo dL/dv_j=delta*h_j; dL/dc=delta. A derivada local oculta é delta_j=delta*v_j*h_j*(1-h_j). Assim dL/dW_ji=delta_j*x_i e dL/db_j=delta_j. Calcule todos os deltas com os pesos antigos antes de atualizá-los. Caso contrário, o gradiente não corresponde ao forward usado. Backpropagation reutiliza derivadas locais; diferenças finitas exigem dois forwards por parâmetro, inviáveis para redes grandes.",
+              "For h_j=sigmoid(sum_i W_ji*x_i+b_j), z=sum_j v_j*h_j+c and p=sigmoid(z), cross-entropy gives delta=p-y. Thus dL/dv_j=delta*h_j; dL/dc=delta. The local hidden derivative is delta_j=delta*v_j*h_j*(1-h_j). Therefore dL/dW_ji=delta_j*x_i and dL/db_j=delta_j. Compute every delta with the old weights before updating them. Otherwise the gradient does not correspond to the forward pass used. Backpropagation reuses local derivatives; finite differences require two forwards per parameter, infeasible for large networks."
+            ],
+            [
+              "Exemplo de uma atualização",
+              "One-update example",
+              "Suponha y=1, p=0.6, h=[0.5,0.25], v=[0.8,-0.4], x=[1,0]. delta=-0.4, grad(v)=[-0.2,-0.1], grad(c)=-0.4. delta_1=-0.4*0.8*0.25=-0.08; delta_2=-0.4*(-0.4)*0.25*0.75=0.03. Assim grad(W)=[[-0.08,0],[0.03,0]], grad(b)=[-0.08,0.03]. Com eta=0.5, W_11 aumenta 0.04, W_21 diminui 0.015 e v_1 aumenta 0.1. O segundo input é zero, portanto seus pesos não recebem gradiente nesta amostra.",
+              "Suppose y=1, p=0.6, h=[0.5,0.25], v=[0.8,-0.4], x=[1,0]. delta=-0.4, grad(v)=[-0.2,-0.1], grad(c)=-0.4. delta_1=-0.4*0.8*0.25=-0.08; delta_2=-0.4*(-0.4)*0.25*0.75=0.03. Thus grad(W)=[[-0.08,0],[0.03,0]], grad(b)=[-0.08,0.03]. With eta=0.5, W_11 increases by 0.04, W_21 decreases by 0.015 and v_1 increases by 0.1. The second input is zero, so its weights get no gradient in this sample."
+            ],
+            [
+              "!code",
+              "!code",
+              "(cd labs/05_xor && go run .)",
+              "(cd labs/05_xor && go run .)"
+            ],
+            [
+              "Laboratório e revisão",
+              "Lab and review",
+              "Observe loss e as quatro probabilidades; o programa verifica classes e exporta weights.h. Experimente remover uma unidade oculta; a capacidade pode deixar de ser suficiente para XOR. Mude a semente e compare convergência. Teste um peso com diferenças centrais como no Lab 02. Pergunta: por que o firmware não precisa de backpropagation? Ele só calcula h e p com pesos fixos. Pergunta: treinar em quatro exemplos prova generalização? Não: XOR tem domínio discreto conhecido e o teste cobre a tabela; problemas reais têm distribuições e domínios diferentes. [4,5]",
+              "Observe loss and the four probabilities; the program checks classes and exports weights.h. Try removing one hidden unit; capacity may no longer suffice for XOR. Change the seed and compare convergence. Check a weight with central differences as in Lab 02. Why does firmware not need backpropagation? It only computes h and p with fixed weights. Does training on four samples prove generalization? No: XOR has a known discrete domain and testing covers the table; real problems have different distributions and domains. [4,5]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Deep learning e otimização",
+      "Deep learning and optimization",
+      [
+        [
+          "Profundidade, inicialização e gradientes",
+          "Depth, initialization and gradients",
+          [
+            [
+              "Gradiente em redes profundas",
+              "Gradients in deep networks",
+              "Cada camada cria uma transformação aprendida. No backpropagation, Jacobianos locais são multiplicados; se seus valores singulares forem repetidamente muito menores que 1, gradientes desaparecem; muito maiores que 1, explodem. Sigmoide tem derivada máxima 0.25. Dez fatores 0.25 já resultam em aproximadamente 9.54e-7, antes de considerar pesos. ReLU, inicialização adequada e conexões residuais mitigam isso, mas não garantem estabilidade. Inicialização Xavier para ativações simétricas usa variância aproximada 2/(fan_in+fan_out); He para ReLU usa 2/fan_in. A intenção é evitar que variância das ativações colapse ou cresça demais.",
+              "Each layer creates a learned transformation. In backpropagation, local Jacobians multiply; if singular values are repeatedly much smaller than 1, gradients vanish; much larger than 1, they explode. Sigmoid's maximum derivative is 0.25. Ten factors of 0.25 yield about 9.54e-7 before accounting for weights. ReLU, suitable initialization and residual connections mitigate this but do not guarantee stability. Xavier initialization for symmetric activations uses approximate variance 2/(fan_in+fan_out); He for ReLU uses 2/fan_in. The aim is to avoid activation variance collapse or excessive growth."
+            ],
+            [
+              "Normalização, residual e dropout",
+              "Normalization, residuals and dropout",
+              "LayerNorm normaliza características de um token: mu=mean(x), var=mean((x-mu)^2), y=gamma*(x-mu)/sqrt(var+eps)+beta. BatchNorm usa estatísticas de lote e comportamento distinto na inferência; não confunda as duas. Uma residual y=x+F(x) dá dy/dx=I+J_F, oferecendo caminho de gradiente direto. Dropout aplica máscara aleatória no treino e ajusta escala; na inferência não se sorteiam máscaras. Weight decay, early stopping e augmentation reduzem sobreajuste em condições adequadas. Em modelos modernos, escolha e posição da normalização afetam estabilidade.",
+              "LayerNorm normalizes a token's features: mu=mean(x), var=mean((x-mu)^2), y=gamma*(x-mu)/sqrt(var+eps)+beta. BatchNorm uses batch statistics and has different inference behavior; do not confuse the two. A residual y=x+F(x) gives dy/dx=I+J_F, providing a direct gradient path. Dropout applies a random mask during training and rescales; inference does not sample masks. Weight decay, early stopping and augmentation can reduce overfitting. In modern models, the choice and placement of normalization affect stability."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Para x=[1,3], LayerNorm sem escala/bias e com eps desprezível resulta em mu=2,var=1,y=[-1,1]. Uma residual F(x)=0.1x possui derivada 1.1, enquanto uma pilha de F isoladas tem derivada 0.1^L. Analogia: em uma cadeia de correções de um documento, cada revisor pode acrescentar mudanças sem apagar todo o texto anterior. A residual preserva uma rota de informação, não significa que a rede ignore a transformação.",
+              "For x=[1,3], LayerNorm without scale/bias and negligible eps gives mu=2,var=1,y=[-1,1]. A residual F(x)=0.1x has derivative 1.1, while a stack of F alone has derivative 0.1^L. Analogy: in a chain of document revisions, each reviewer can add changes without erasing all earlier text. A residual preserves an information route; it does not mean the network ignores the transformation."
+            ]
+          ]
+        ],
+        [
+          "SGD, momentum, Adam e diagnóstico",
+          "SGD, momentum, Adam and diagnosis",
+          [
+            [
+              "Otimização além da descida simples",
+              "Optimization beyond simple descent",
+              "GD de lote usa todas as observações; SGD usa amostra ou mini-lote, uma aproximação ruidosa do gradiente. Momentum acumula v_t=beta*v_(t-1)+g_t, w_t=w_(t-1)-eta*v_t (convenções de escala variam). Adam usa m_t=beta1*m_prev+(1-beta1)g_t; v_t=beta2*v_prev+(1-beta2)g_t^2; mhat=m_t/(1-beta1^t), vhat=v_t/(1-beta2^t); w-=eta*mhat/(sqrt(vhat)+eps). Os quadrados são elemento a elemento. AdamW separa weight decay do gradiente adaptativo. Não compare otimizadores sem especificar taxa, batch, inicialização e número de passos. [6]",
+              "Batch GD uses all observations; SGD uses a sample or minibatch, a noisy gradient approximation. Momentum accumulates v_t=beta*v_(t-1)+g_t, w_t=w_(t-1)-eta*v_t (scaling conventions vary). Adam uses m_t=beta1*m_prev+(1-beta1)g_t; v_t=beta2*v_prev+(1-beta2)g_t^2; mhat=m_t/(1-beta1^t), vhat=v_t/(1-beta2^t); w-=eta*mhat/(sqrt(vhat)+eps). Squares are elementwise. AdamW decouples weight decay from the adaptive gradient. Do not compare optimizers without specifying rate, batch, initialization and step count. [6]"
+            ],
+            [
+              "Quadrática mal condicionada",
+              "Ill-conditioned quadratic",
+              "Lab 06 usa J=x^2+100y^2, Hessiana diag(2,200), número de condição 100. Em (3,3), g=(6,600). Com eta=0.005, novo ponto (2.97,0). A coordenada y zera imediatamente enquanto x decai por fator 0.99. Para estabilidade de GD nesta quadrática, 0<eta<2/200=0.01; taxa 0.02 faz y crescer em magnitude. Em problemas não convexos, Hessiana varia, e esse limite local não é garantia global. Adam pode reduzir a disparidade de escalas, mas requer cuidado com hiperparâmetros.",
+              "Lab 06 uses J=x^2+100y^2, Hessian diag(2,200), condition number 100. At (3,3), g=(6,600). With eta=0.005, the next point is (2.97,0). The y coordinate immediately vanishes while x decays by factor 0.99. For GD stability in this quadratic, 0<eta<2/200=0.01; rate 0.02 makes y grow in magnitude. In nonconvex problems, the Hessian varies and such a local limit is not a global guarantee. Adam may reduce scale disparity but requires careful hyperparameters."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/06_optimization",
+              "go run ./labs/06_optimization"
+            ],
+            [
+              "Diagnóstico e revisão cumulativa",
+              "Diagnosis and cumulative review",
+              "Registre loss de treino e validação, norma de gradiente e tempo por passo. Se loss vira NaN, inspecione logits, divisões e taxa. Se treino cai e validação piora, investigue sobreajuste/vazamento. Se ambos estão altos, confira representação, labels e capacidade. Exercício: primeiro passo Adam com g=10 e eta=0.01, momentos zero, eps desprezível. mhat=10, vhat=100; atualização=-0.01. Compare com SGD, atualização=-0.1. Analogia: momentum é inércia de uma bola numa ravina; Adam ajusta o comprimento do passo por coordenada. Reutilize o gradient check de XOR antes de escalar.",
+              "Record training and validation loss, gradient norm and time per step. If loss becomes NaN, inspect logits, divisions and rate. If training falls while validation worsens, investigate overfitting/leakage. If both are high, check representation, labels and capacity. Exercise: first Adam step with g=10 and eta=0.01, zero moments and negligible eps. mhat=10, vhat=100; update=-0.01. Compare SGD's update=-0.1. Analogy: momentum is a ball's inertia in a ravine; Adam adjusts step length per coordinate. Reuse XOR gradient checking before scaling."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Sinais, amostragem e convolução",
+      "Signals, sampling and convolution",
+      [
+        [
+          "Representação temporal e espectral",
+          "Time and frequency representations",
+          [
+            [
+              "Da realidade ao vetor",
+              "From the physical world to a vector",
+              "Um sensor converte uma grandeza em amostras discretas x[n]. A frequência de amostragem f_s determina intervalo 1/f_s; N amostras representam uma janela de N/f_s segundos. Para sinal limitado em banda B, f_s>2B permite reconstrução ideal sob hipóteses de Nyquist. Componentes acima de f_s/2 podem aparecer falsamente em frequências menores (aliasing); filtro anti-alias analógico deve preceder a amostragem. Quantização do ADC, offset, ruído e saturação precisam ser caracterizados. Não confunda taxa de amostragem com frequência do fenômeno. Um buffer circular armazena janela deslizante sem mover todo o vetor; stride S permite classificar a cada S/f_s segundos.",
+              "A sensor converts a quantity into discrete samples x[n]. Sample rate f_s determines interval 1/f_s; N samples represent a window of N/f_s seconds. For a B-bandlimited signal, f_s>2B allows ideal reconstruction under Nyquist assumptions. Components above f_s/2 may falsely appear at lower frequencies (aliasing); an analog anti-alias filter should precede sampling. Characterize ADC quantization, offset, noise and saturation. Do not confuse sample rate with phenomenon frequency. A ring buffer stores a sliding window without moving the whole vector; stride S permits classification every S/f_s seconds."
+            ],
+            [
+              "Features e transformadas",
+              "Features and transforms",
+              "Média captura componente DC; RMS=sqrt(sum x[n]^2/N) mede magnitude energética; média de |x[n]-x[n-1]| mede variação local. DFT: X[k]=sum x[n] exp(-j*2*pi*k*n/N), k=0...N-1. A resolução em frequência é f_s/N e o módulo quadrado fornece potência relativa. DFT direta custa O(N^2) para todos os bins; FFT reduz para O(N log N). Janelamento Hann reduz vazamento espectral, ao custo de alargar picos. A representação tempo-frequência resulta de aplicar DFT a janelas sobrepostas (STFT). A fase contém informação; magnitude sozinha pode perder ordem temporal.",
+              "Mean captures DC; RMS=sqrt(sum x[n]^2/N) measures energy magnitude; mean |x[n]-x[n-1]| measures local variation. DFT: X[k]=sum x[n] exp(-j*2*pi*k*n/N), k=0...N-1. Frequency resolution is f_s/N and squared magnitude gives relative power. Direct DFT costs O(N^2) for all bins; FFT reduces this to O(N log N). Hann windowing reduces spectral leakage at the cost of widening peaks. A time-frequency representation applies DFT to overlapping windows (STFT). Phase contains information; magnitude alone may lose temporal order."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Com f_s=8000 Hz e N=256, janela=32 ms e bin=31.25 Hz. Uma senoide de 1000 Hz ocupa bin 32; 9000 Hz amostrados a 8000 Hz podem parecer 1000 Hz. Para senoide de amplitude 2 e ciclos completos, RMS=2/sqrt(2)=1.414. Analogia: filmar uma roda girando lentamente pode fazê-la parecer girar para trás; a amostragem não observou todos os estados intermediários. O filtro analógico evita ambiguidade antes que a rede tente aprender.",
+              "With f_s=8000 Hz and N=256, window=32 ms and bin=31.25 Hz. A 1000 Hz sine occupies bin 32; 9000 Hz sampled at 8000 Hz may appear as 1000 Hz. For a sine of amplitude 2 over full cycles, RMS=2/sqrt(2)=1.414. Analogy: filming a spinning wheel slowly may make it appear to rotate backwards; sampling missed intermediate states. An analog filter prevents ambiguity before the network tries to learn."
+            ]
+          ]
+        ],
+        [
+          "Convolução e laboratório 07",
+          "Convolution and Lab 07",
+          [
+            [
+              "Operação local com pesos compartilhados",
+              "Local operation with shared weights",
+              "Em deep learning, convolução normalmente significa correlação cruzada: y[t]=sum_{k=0}^{K-1} w[k] x[t+k], sem inverter kernel. Em 2D, soma-se sobre canais e janela espacial. Para entrada de comprimento N, padding P, stride S, dilatação D, saída tem floor((N+2P-D*(K-1)-1)/S)+1. Uma camada Conv2D com C_in canais, C_out filtros e kernel k_h por k_w possui C_out*(C_in*k_h*k_w+1) parâmetros com bias. O mesmo filtro desliza sobre posições e aprende padrões locais. Pooling ou stride reduz tamanho da ativação, mas pode perder detalhes.",
+              "In deep learning, convolution usually means cross-correlation: y[t]=sum_{k=0}^{K-1} w[k] x[t+k], without flipping the kernel. In 2D, sum over channels and a spatial window. For input length N, padding P, stride S, dilation D, output length is floor((N+2P-D*(K-1)-1)/S)+1. Conv2D with C_in channels, C_out filters and kernel k_h by k_w has C_out*(C_in*k_h*k_w+1) parameters including bias. The same filter slides across positions to learn local patterns. Pooling or stride reduces activation size but can lose details."
+            ],
+            [
+              "Exemplo resolvido",
+              "Worked example",
+              "Para x=[1,2,4,7], w=[-1,1], stride=1 e sem padding, y=[1,2,3]. Filtro é uma diferença discreta. No Lab 07, imagem 3x3 contém três linhas [0,1,1]; kernel 2x2 tem duas linhas [-1,1]. Mapa 2x2 esperado: [[2,0],[2,0]]. Uma rede pode aprender esse filtro em vez de recebê-lo fixo. Para imagem 32x32x3, 16 filtros 3x3, stride 1 e padding 1, saída 32x32x16 e 448 parâmetros. Ativações FP32 da saída ocupam 65536 bytes.",
+              "For x=[1,2,4,7], w=[-1,1], stride=1 and no padding, y=[1,2,3]. The filter is a discrete difference. In Lab 07, a 3x3 image contains three rows [0,1,1]; the 2x2 kernel contains two rows [-1,1]. Expected 2x2 map: [[2,0],[2,0]]. A network can learn such a filter instead of receiving it fixed. For a 32x32x3 image, 16 3x3 filters, stride 1 and padding 1, output is 32x32x16 with 448 parameters. FP32 output activations take 65536 bytes."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/07_signals",
+              "go run ./labs/07_signals"
+            ],
+            [
+              "Laboratório e revisão cumulativa",
+              "Lab and cumulative review",
+              "Treine a classificação de senoides com três features: média, RMS e diferença média. Mude frequência, ruído e amplitude; crie semente independente para avaliação (o programa base usa a sequência de PRNG contínua). Compare features com DFT. Em dados reais, agrupe janelas da mesma gravação no mesmo split: janelas sobrepostas não são observações independentes. Analogia: o kernel é um estêncil que percorre a imagem procurando a mesma borda. Pergunta: por que uma convolução pode consumir muita RAM mesmo com poucos pesos? Resposta: mapas de ativação são grandes; os parâmetros são compartilhados, mas a saída ocupa espaço por posição. Essa é a ponte entre álgebra, classificação e hardware.",
+              "Train sine-wave classification using three features: mean, RMS and average difference. Change frequency, noise and amplitude; create an independent evaluation seed (the base program uses one continuous PRNG stream). Compare features with DFT. For real data, keep windows from the same recording in the same split: overlapping windows are not independent observations. Analogy: the kernel is a stencil scanning the image for the same edge. Why can convolution consume substantial RAM with few weights? Activation maps are large; parameters are shared but output uses memory per position. This bridges algebra, classification and hardware."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "TinyML e reconhecimento de gestos",
+      "TinyML and gesture recognition",
+      [
+        [
+          "Pipeline de sensores inerciais",
+          "Inertial sensor pipeline",
+          [
+            [
+              "Modelo do problema",
+              "Problem model",
+              "Um acelerômetro triaxial mede aceleração específica; a orientação altera a projeção da gravidade e movimentos introduzem componentes dinâmicas. Um giroscópio mede velocidade angular. Para reconhecimento de gestos, capture janelas a taxa estável, calibração de offset/escala, alinhamento de eixos e rótulos temporais. O modelo pode consumir séries (N,3) ou features. RMS por eixo, energia, magnitude sqrt(ax^2+ay^2+az^2), autocorrelação e duração capturam padrões diferentes. Remoção de DC ou filtro passa-altas pode separar gravidade aproximadamente em certos movimentos; não é solução universal.",
+              "A three-axis accelerometer measures specific force; orientation changes gravity projection and motion adds dynamic components. A gyroscope measures angular velocity. For gesture recognition, capture windows at stable sampling rates, offset/scale calibration, axis alignment and temporal labels. A model can consume sequences (N,3) or features. Per-axis RMS, energy, magnitude sqrt(ax^2+ay^2+az^2), autocorrelation and duration capture different patterns. DC removal or high-pass filtering can approximately separate gravity for some movements; it is not a universal solution."
+            ],
+            [
+              "Da feature à rede",
+              "From feature to network",
+              "Lab 08 simula gesto horizontal versus vertical, adicionando senoide ao eixo 0 ou 1 e ruído aos três eixos. O classificador logístico recebe RMS de cada eixo. Uma extensão real utiliza Conv1D com canais de sensores, seguida de pooling global e softmax. Para N=64, 3 canais, 8 filtros de tamanho 5 e bias, há 8*(3*5+1)=128 parâmetros e saída válida 60x8. O campo receptivo cresce ao empilhar camadas; sem padding e stride 1, dois kernels de 5 cobrem 9 amostras, não 10. Compare classificação por features com redes aprendidas sob mesmo orçamento.",
+              "Lab 08 simulates horizontal versus vertical gestures by adding a sine to axis 0 or 1 and noise to all three axes. A logistic classifier receives RMS of each axis. A real extension uses Conv1D with sensor channels, followed by global pooling and softmax. For N=64, 3 channels, 8 size-5 filters and bias, there are 8*(3*5+1)=128 parameters and valid output 60x8. Receptive field grows through stacked layers; with no padding and stride 1, two size-5 kernels cover 9 samples, not 10. Compare feature-based and learned networks under the same budget."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Janela ax=[1,-1,1,-1], ay=[0.1,-0.1,0.1,-0.1], az=[0,0,0,0]. RMS=(1,0.1,0). Se w=[2,-2,0], b=0, z=1.8, p=0.858 para classe horizontal. Ao girar sensor 90 graus, RMS pode trocar de eixo; o mesmo gesto pode ser classificado errado. Analogia: observar alguém acenar de frente ou de lado muda a projeção do movimento, não o significado do gesto. Uma coleta representativa é mais importante que aumentar parâmetros.",
+              "Window ax=[1,-1,1,-1], ay=[0.1,-0.1,0.1,-0.1], az=[0,0,0,0]. RMS=(1,0.1,0). If w=[2,-2,0], b=0, z=1.8, p=0.858 for horizontal class. Rotating a sensor 90 degrees can swap axes; the same gesture may be misclassified. Analogy: observing a wave from the front or side changes its projection, not its meaning. Representative collection matters more than increasing parameter count."
+            ]
+          ]
+        ],
+        [
+          "Laboratório e coleta real",
+          "Lab and real data collection",
+          [
+            [
+              "Sem acessórios: experimento controlado",
+              "Without accessories: controlled experiment",
+              "Execute Lab 08. Ele compara dois tipos sintéticos de gesto, duas imagens e um detector de anomalia; cada experimento tem sua própria função. Sementes separadas criam treino e teste da mesma família. Experimente trocar ruído 0.15 por 0.5 e reduzir amplitude. Compare a matriz de confusão. Faça um teste adverso: inverta os eixos somente no teste. A avaliação revela se o modelo depende da orientação. Não publique os resultados como precisão para gestos humanos.",
+              "Run Lab 08. It compares two synthetic gesture types, two images and an anomaly detector; each experiment has its own function. Separate seeds create training and test from the same family. Try changing noise 0.15 to 0.5 and reducing amplitude. Compare the confusion matrix. Make an adverse test: swap axes only in test. Evaluation reveals whether the model depends on orientation. Do not publish these results as human-gesture accuracy."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/08_tinyml",
+              "go run ./labs/08_tinyml"
+            ],
+            [
+              "Com acelerômetro opcional",
+              "With optional accelerometer",
+              "Escolha módulo I2C compatível com 3,3 V e confira o datasheet. Em muitas placas ESP32 clássicas, SDA=GPIO21 e SCL=GPIO22 são padrões comuns, mas configuráveis; use o pinout da sua placa, GND comum e alimentação especificada pelo módulo. Não assuma que um breakout tolera 5 V. Programe captura serial CSV com timestamp, ax, ay, az, label e session_id; valide frequência e perdas. Colete repouso e gestos de pessoas/orientações variadas; deixe uma sessão/pessoa inteira fora do treino. No Go, recorte janelas, normalize usando estatísticas de treino, exporte modelo e teste no dispositivo. Use estado de repouso/UNKNOWN para reduzir ações involuntárias.",
+              "Choose a 3.3 V-compatible I2C module and check the datasheet. On many classic ESP32 boards, SDA=GPIO21 and SCL=GPIO22 are common but configurable defaults; use your board's pinout, common ground and module-specified power. Do not assume a breakout tolerates 5 V. Program serial CSV capture with timestamp, ax, ay, az, label and session_id; validate sampling and dropped samples. Collect rest and gestures from varied people/orientations; hold out an entire session/person. In Go, cut windows, normalize using training statistics, export the model and test on-device. Use a rest/UNKNOWN state to reduce unintended actions."
+            ],
+            [
+              "Revisão e solução",
+              "Review and solution",
+              "A 100 Hz, uma janela de 64 amostras dura 0.64 s; com stride 16, uma decisão ocorre a cada 0.16 s, depois de preencher a janela. Latência real inclui aquisição, pré-processamento e inferência. Pergunta: por que 200 janelas sobrepostas da mesma gravação não substituem 200 sessões? Porque compartilham eventos e ruído, violando independência. Pergunta: qual técnica do capítulo de classificação evita confundir precisão com confiabilidade? Matriz de confusão, métricas por classe e avaliação agrupada. O produto desta etapa é um classificador de padrão, não uma linguagem.",
+              "At 100 Hz, a 64-sample window lasts 0.64 s; with stride 16, a decision occurs every 0.16 s after filling the window. Real latency includes acquisition, preprocessing and inference. Why do 200 overlapping windows from one recording not replace 200 sessions? They share events and noise, violating independence. Which technique from classification prevents confusing accuracy with reliability? Confusion matrices, per-class metrics and grouped evaluation. The product of this stage is a pattern classifier, not a language model."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Visão computacional",
+      "Computer vision",
+      [
+        [
+          "Pixels, features e CNN",
+          "Pixels, features and CNNs",
+          [
+            [
+              "Representação e arquitetura",
+              "Representation and architecture",
+              "Imagem em tons de cinza é matriz HxW; RGB usa três canais. Em um modelo, pixels são convertidos ao tipo e faixa de treinamento, por exemplo uint8/255 -> float32 em [0,1]. Classificação gera um rótulo da imagem inteira; detecção prevê posição e classe; segmentação atribui rótulo a pixels. Cada tarefa usa alvos, losses e métricas diferentes. Uma CNN usa correlação cruzada, ReLU, downsampling e projeção final. Convoluções separáveis depthwise e pointwise reduzem custo: depthwise k^2*C_in + pointwise C_in*C_out pesos (sem bias), em vez de k^2*C_in*C_out. A qualidade pode mudar.",
+              "A grayscale image is an HxW matrix; RGB uses three channels. In a model, pixels are converted to the training type/range, for example uint8/255 -> float32 in [0,1]. Classification labels an entire image; detection predicts positions and classes; segmentation labels pixels. Each uses different targets, losses and metrics. A CNN uses cross-correlation, ReLU, downsampling and a final projection. Depthwise and pointwise separable convolutions reduce cost: depthwise k^2*C_in + pointwise C_in*C_out weights (without bias), instead of k^2*C_in*C_out. Quality may change."
+            ],
+            [
+              "Exemplo de orçamento",
+              "Budget example",
+              "Para 3x3, C_in=16, C_out=32, convolução densa usa 4608 pesos, separável usa 144+512=656 (cerca de 7 vezes menos). Saída 32x32x32 em int8 ocupa 32768 bytes, em FP32 131072. A memória de pico inclui entradas, saídas vivas, buffers temporários e alinhamento. Em um ESP32 clássico, não basta olhar número de pesos. Uma imagem 320x240 RGB888 crua ocupa 230400 bytes antes do modelo; reduzir resolução e canais pode ser necessário, ou usar uma variante com PSRAM compatível.",
+              "For 3x3, C_in=16, C_out=32, dense convolution uses 4608 weights, separable uses 144+512=656 (about 7 times fewer). A 32x32x32 output takes 32768 bytes in int8, 131072 in FP32. Peak memory includes live inputs/outputs, scratch buffers and alignment. On a classic ESP32, parameter count is not enough. A raw 320x240 RGB888 image takes 230400 bytes before the model; reducing resolution and channels may be necessary, or using a compatible PSRAM-equipped variant."
+            ],
+            [
+              "Analogia",
+              "Analogy",
+              "Uma CNN aprende uma hierarquia como um inspetor: primeiro bordas e contrastes, depois texturas e combinações, por fim evidência global. A analogia não implica que cada filtro tenha interpretação humana. A posição e o tamanho do campo receptivo limitam que padrões o filtro consegue combinar. A rede pode aprender atalhos como fundo ou iluminação, em vez do objeto; por isso o desenho do dataset é parte da engenharia.",
+              "A CNN learns a hierarchy like an inspector: first edges and contrasts, then textures and combinations, finally global evidence. The analogy does not imply that each filter has a human interpretation. Receptive field position and size limit which patterns a filter can combine. The network may learn shortcuts such as background or lighting rather than the object; dataset design is therefore part of engineering."
+            ]
+          ]
+        ],
+        [
+          "Laboratório de imagem e validação",
+          "Image lab and validation",
+          [
+            [
+              "Classificação sintética no Lab 08",
+              "Synthetic classification in Lab 08",
+              "O gerador cria imagens 8x8 com uma linha vertical ou horizontal em posição aleatória mais ruído. As features dx e dy são a soma de diferenças absolutas entre pixels adjacentes nas duas direções, dividida por 56. Para uma linha vertical interior perfeita, dx soma 16 transições e dy=0, logo dx=16/56=0.2857. Para horizontal, inverte. Um classificador linear separa as duas features. Teste linhas diagonais, deslocamento, ruído e baixa intensidade: a classe real pode sair do domínio. Não confunda esse experimento com detecção de objetos em câmera.",
+              "The generator makes 8x8 images with a vertical or horizontal line at random position plus noise. Features dx and dy sum absolute differences between adjacent pixels in the two directions, divided by 56. For a perfect interior vertical line, dx sums 16 transitions and dy=0, so dx=16/56=0.2857. For horizontal, this reverses. A linear classifier separates the two features. Try diagonal lines, displacement, noise and low intensity: the true class may leave the domain. Do not confuse this experiment with camera object detection."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/08_tinyml",
+              "go run ./labs/08_tinyml"
+            ],
+            [
+              "Extensão para câmera",
+              "Camera extension",
+              "Para um primeiro dataset real, use uma câmera do computador ou imagens autorizadas; redimensione a 32x32 ou 64x64, se a tarefa permitir. Defina duas classes e uma UNKNOWN. Salve origem, iluminação, sessão e rótulo. Divida por objeto/sessão antes de augmentar. Teste mudança de fundo e luz. Uma câmera ESP32 requer placa, interface e pinagem específicas, frequência e RAM suficientes; o módulo de desenvolvimento comum não possui câmera integrada. Comece no PC, exporte um modelo pequeno e avalie memória no alvo antes de comprar hardware. Evite pessoas identificáveis ou imagens sem permissão.",
+              "For a first real dataset, use a computer camera or authorized images; resize to 32x32 or 64x64 if the task permits. Define two classes plus UNKNOWN. Record source, lighting, session and label. Split by object/session before augmentation. Test background and lighting changes. An ESP32 camera needs board-specific interface and pinout, adequate frequency and RAM; the common development module has no built-in camera. Start on PC, export a small model and evaluate target memory before buying hardware. Avoid identifiable people or images without permission."
+            ],
+            [
+              "Revisão cumulativa",
+              "Cumulative review",
+              "Exercício: uma entrada 28x28x1 passa por 8 filtros 3x3 sem padding, stride 1. Saída=26x26x8, pesos=8*(9+1)=80; ativações FP32=21632 bytes. O cálculo retoma o capítulo de sinais. Por que separar fotos quase idênticas do mesmo objeto entre treino/teste é ruim? A rede pode memorizar a cena; dividir por objeto e sessão testa generalização melhor. Compare a CNN proposta ao baseline dx/dy em custo e métricas, e só escolha CNN se houver ganho comprovado.",
+              "Exercise: a 28x28x1 input passes through 8 3x3 filters without padding, stride 1. Output=26x26x8, weights=8*(9+1)=80; FP32 activations=21632 bytes. This revisits the signal chapter. Why is splitting nearly identical pictures of one object across train/test bad? The network may memorize the scene; object/session splits test generalization better. Compare proposed CNN with the dx/dy baseline in cost and metrics; choose CNN only if improvement is demonstrated."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Detecção de anomalias",
+      "Anomaly detection",
+      [
+        [
+          "Estatística e comportamento normal",
+          "Statistics and normal behavior",
+          [
+            [
+              "Supervisionado versus não supervisionado",
+              "Supervised versus unsupervised",
+              "Anomalia é desvio de um contexto definido, não sinônimo de falha. Em dados rotulados, classificação binária aprende normal/falha; quando falhas são raras ou desconhecidas, estima-se distribuição normal e detecta-se desvio. O z-score z=(x-mu)/sigma usa média e desvio do treino normal. Para gaussiana ideal, |z|>=3 tem probabilidade aproximada de 0.27%; dados reais podem ter caudas pesadas, autocorrelação e sazonalidade. Estatísticas robustas: mediana e MAD=median(|x-median(x)|); para gaussiana, sigma aproximadamente 1.4826*MAD. Em múltiplas variáveis, distância de Mahalanobis d^2=(x-mu)^T Sigma^-1 (x-mu) considera correlação; regularize a covariância se quase singular.",
+              "An anomaly is deviation from a defined context, not synonymous with failure. With labeled data, binary classification learns normal/failure; when failures are rare or unknown, estimate the normal distribution and detect deviations. The z-score z=(x-mu)/sigma uses mean and deviation fitted on normal training. Under an ideal Gaussian, |z|>=3 has probability about 0.27%; real data may have heavy tails, autocorrelation and seasonality. Robust statistics: median and MAD=median(|x-median(x)|); for Gaussian data, sigma is approximately 1.4826*MAD. For multiple variables, Mahalanobis distance d^2=(x-mu)^T Sigma^-1 (x-mu) accounts for correlation; regularize covariance if nearly singular."
+            ],
+            [
+              "Autoencoder e modelos temporais",
+              "Autoencoder and temporal models",
+              "Um autoencoder aprende encoder f e decoder g minimizando erro ||x-g(f(x))||^2 em dados normais. O gargalo força compressão; erro alto pode indicar padrão novo. Mas autoencoder poderoso pode reconstruir anomalias também. Um modelo de previsão temporal aprende x_t a partir de histórico e usa resíduos como sinal; se carga diária muda, normalize por horário/estado operacional. EWMA s_t=alpha*x_t+(1-alpha)*s_prev suaviza ruído, mas atrasa resposta. Em infraestrutura, combine CPU, latência, tráfego e erros, não interprete CPU alta isoladamente.",
+              "An autoencoder learns encoder f and decoder g by minimizing ||x-g(f(x))||^2 on normal data. The bottleneck forces compression; high error may indicate a new pattern. But a powerful autoencoder may reconstruct anomalies too. A temporal forecast predicts x_t from history and uses residuals as signals; if daily load varies, normalize by time/operating state. EWMA s_t=alpha*x_t+(1-alpha)*s_prev smooths noise but delays response. For infrastructure, combine CPU, latency, traffic and errors; do not interpret high CPU in isolation."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Se mu=5, sigma=1, medições 6.5 e 9 dão z=1.5 e 4. Com limiar 3, a segunda é suspeita. Uma máquina que normalmente vibra mais em alta rotação exige distribuição condicionada à rotação; comparar com repouso gera falso positivo. Analogia: temperatura de 38 graus pode ser normal no motor, mas não em outro contexto. O limiar precisa de unidade, referência e custo de erro.",
+              "If mu=5, sigma=1, measurements 6.5 and 9 give z=1.5 and 4. With threshold 3, the latter is suspicious. A machine that normally vibrates more at high speed requires a distribution conditioned on speed; comparing with idle creates false positives. Analogy: 38 degrees can be normal in a motor but not in another context. A threshold needs a unit, reference and error cost."
+            ]
+          ]
+        ],
+        [
+          "Laboratório 08 e avaliação temporal",
+          "Lab 08 and temporal evaluation",
+          [
+            [
+              "Experimento e variações",
+              "Experiment and variations",
+              "O programa estima mu e sigma em 500 amostras normais sintetizadas em torno de 5. O teste gera normais e anômalas deslocadas de +5, alternando classes; |z|>=3 decide. Esse teste balanceado não reproduz incidência rara do mundo real. Altere deslocamento para 2, ruído para 1.5 e introduza uma mudança lenta da média. Compare recall, precision e taxa de falsos positivos por hora. A probabilidade de falso alarme por janela não é igual à de um dia inteiro. Janelas correlacionadas exigem avaliação por eventos.",
+              "The program estimates mu and sigma from 500 synthetic normal samples centered on 5. Test generates normals and anomalies shifted by +5, alternating classes; |z|>=3 decides. This balanced test does not represent rare real-world incidence. Change shift to 2, noise to 1.5 and introduce gradual mean drift. Compare recall, precision and false positives per hour. False alarm probability per window is not the same as per day. Correlated windows require event-based evaluation."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/08_tinyml",
+              "go run ./labs/08_tinyml"
+            ],
+            [
+              "Projeto de monitoramento real",
+              "Real monitoring project",
+              "Registre métricas ao longo do tempo com timestamp, unidade, frequência e contexto. Defina baseline por máquina ou serviço, mantenha uma janela de validação posterior ao treino e uma terceira janela final. Aplique histerese, por exemplo entrar em alarme após K janelas consecutivas e sair após M normais, escolhidos com validação. Monitore drift e atualize somente com períodos confirmados como normais; atualização automática em falhas pode normalizar a própria falha. Para vibração, use acelerômetro adequadamente fixado, mantenha sensores e cabos fora de partes móveis, e nunca provoque defeitos perigosos para coletar exemplos.",
+              "Record metrics over time with timestamp, unit, sample rate and context. Define a baseline per machine/service, keep a validation period after training and a third final period. Apply hysteresis, e.g. enter alarm after K consecutive windows and exit after M normal windows, chosen on validation. Monitor drift and update only with periods confirmed normal; automatic updates during failures may normalize the failure itself. For vibration, use a properly mounted accelerometer, keep sensors and cables away from moving parts, and never induce hazardous faults to gather examples."
+            ],
+            [
+              "Revisão cumulativa e resposta",
+              "Cumulative review and answer",
+              "Se prevalência é 1%, recall 90%, FPR 5%, em 10000 eventos há 90 TP e 495 FP; precision=90/585=15.38%. Isso recupera métricas e mostra por que um detector com boa recall pode gerar fadiga. Pergunta: quando escolher autoencoder em vez de z-score? Quando relações multivariadas e não lineares justificam complexidade e há dados normais representativos, com ganho em avaliação temporal. Não confunda detecção de anomalia com diagnóstico causal ou previsão de tempo até falha.",
+              "If prevalence is 1%, recall 90%, FPR 5%, in 10000 events there are 90 TP and 495 FP; precision=90/585=15.38%. This revisits metrics and shows why a high-recall detector can cause alert fatigue. When choose an autoencoder over z-score? When multivariate nonlinear relationships justify complexity and representative normal data exists, with gain on temporal evaluation. Do not confuse anomaly detection with causal diagnosis or prediction of remaining useful life."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Áudio e reconhecimento de voz",
+      "Audio and speech recognition",
+      [
+        [
+          "Da onda acústica ao classificador",
+          "From waveform to classifier",
+          [
+            [
+              "Três tarefas distintas",
+              "Three distinct tasks",
+              "Detecção de palavra-chave (KWS) reconhece um vocabulário curto e pode rodar em microcontroladores. Reconhecimento automático de fala (ASR) converte áudio em texto; usa modelagem acústica e/ou sequência para palavras arbitrárias e é bem mais exigente. Identificação de locutor responde quem falou, não o que falou, e levanta questões de privacidade. Para automação local, KWS pode detectar comandos fixos; para frases variadas, ASR alimenta um modelo textual. Nosso Lab 13 classifica tons sintéticos e ensina a representação espectral; não implementa KWS de voz humana nem ASR.",
+              "Keyword spotting (KWS) recognizes a small vocabulary and can run on microcontrollers. Automatic speech recognition (ASR) converts audio into text; it uses acoustic and/or sequence modeling for arbitrary words and is much more demanding. Speaker identification answers who spoke, not what was said, and raises privacy concerns. For local automation, KWS can detect fixed commands; for varied phrases, ASR feeds a text model. Lab 13 classifies synthetic tones and teaches spectral representation; it does not implement human-speech KWS or ASR."
+            ],
+            [
+              "Mel, log-mel e MFCC",
+              "Mel, log-mel and MFCC",
+              "Captura PCM mono a 16 kHz é comum em fala. Segmente em janelas de 25 ms (400 amostras) com stride 10 ms (160), aplique Hann e FFT. Mel(f)=2595 log10(1+f/700) é uma escala perceptual aproximada. Um banco de filtros triangulares agrega potência espectral em bandas mel; aplique log(max(E,eps)) para reduzir faixa dinâmica. MFCC aplica DCT às energias log-mel. CNNs pequenas podem operar diretamente no espectrograma log-mel. Para 1 segundo e sem padding, 1+floor((16000-400)/160)=98 quadros; 40 bandas produzem 3920 valores, cerca de 3.83 KiB em int8.",
+              "Mono PCM capture at 16 kHz is common for speech. Segment into 25 ms windows (400 samples) with 10 ms stride (160), apply Hann and FFT. Mel(f)=2595 log10(1+f/700) is an approximate perceptual scale. A triangular filterbank aggregates spectral power into mel bands; apply log(max(E,eps)) to reduce dynamic range. MFCC applies DCT to log-mel energies. Small CNNs can operate directly on log-mel spectrograms. For 1 second without padding, 1+floor((16000-400)/160)=98 frames; 40 bands produce 3920 values, about 3.83 KiB in int8."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Se potência no bin 32 é 100 e no bin 8 é 4, a feature do Lab 13 vale ln((100+1)/(4+1))=ln(20.2)=3.006. A razão distingue qual faixa domina, apesar de ruído. Para fala, uma palavra varia de duração e fonemas, de modo que um único bin não basta. Analogia: em uma partitura, espectrograma mostra energia por altura e tempo; reconhecer palavra exige sequência de padrões, não uma única nota.",
+              "If power at bin 32 is 100 and at bin 8 is 4, Lab 13 feature is ln((100+1)/(4+1))=ln(20.2)=3.006. The ratio distinguishes the dominant band despite noise. Speech words vary in duration and phonemes, so one bin is insufficient. Analogy: like a score, a spectrogram shows energy by pitch and time; recognizing a word requires a pattern sequence, not a single note."
+            ]
+          ]
+        ],
+        [
+          "Laboratório 13 e voz real",
+          "Lab 13 and real speech",
+          [
+            [
+              "!code",
+              "!code",
+              "go run ./labs/13_audio",
+              "go run ./labs/13_audio"
+            ],
+            [
+              "Investigação com tons",
+              "Tone investigation",
+              "O programa calcula a potência em dois bins com DFT janelada Hann, gera senoides de bins 8 e 32 com ruído e treina classificação logística. Fixe f_s=8000 Hz hipotético para interpretar esses bins como 250 e 1000 Hz. Experimente trocar a frequência do teste para bin 9 ou 31 e variar ruído. Compare DFT pontual com FFT completa. Se mudar taxa de amostragem, as frequências físicas associadas aos bins mudam. A medição valida apenas distinção de tons na distribuição simulada.",
+              "The program computes power at two bins using a Hann-windowed DFT, generates sine waves at bins 8 and 32 plus noise and trains logistic classification. Assume f_s=8000 Hz to interpret these bins as 250 and 1000 Hz. Try changing test frequency to bin 9 or 31 and vary noise. Compare selected-bin DFT with a full FFT. Changing sample rate changes physical frequencies associated with bins. The measurement validates tone distinction only in the simulated distribution."
+            ],
+            [
+              "Extensão de palavra-chave",
+              "Keyword extension",
+              "Use o microfone do PC inicialmente. Grave clips PCM WAV mono, normalize taxa de amostragem e preserve o rótulo e ID da sessão/locutor; colete 'ligar', 'desligar', silêncio e palavras desconhecidas, com autorização. Speech Commands é referência pública de metodologia e dados em inglês; para português, colete vocabulário adequado. Separe locutores entre conjuntos antes de aplicar ruído e deslocamento temporal. Implemente leitor WAV, STFT, banco mel e um classificador em Go; compare regressão logística com CNN pequena. Depois avalie microfone I2S compatível com a placa, seguindo datasheet/pinout e orçamento de energia/memória. Não conecte microfone com nível incompatível.",
+              "Start with the PC microphone. Record mono PCM WAV clips, normalize sample rate and preserve label and session/speaker ID; collect 'ligar', 'desligar', silence and unknown words with permission. Speech Commands is a public methodological and English-data reference; collect an appropriate Portuguese vocabulary. Split speakers before applying noise and time shifts. Implement a WAV reader, STFT, mel filterbank and classifier in Go; compare logistic regression with a small CNN. Then evaluate an I2S microphone compatible with the board, following datasheet/pinout and power/memory budget. Do not connect a microphone with incompatible levels."
+            ],
+            [
+              "Revisão e critérios de sucesso",
+              "Review and success criteria",
+              "Exercício: 2 segundos mono a 16 kHz e PCM16 ocupam 64000 bytes de amostras, sem cabeçalho WAV. Para reduzir RAM, processe janelas em buffer circular. O classificador de tons não recebe letras e não pode gerar transcrição. No projeto final, texto é entrada inicial; voz exige KWS ou ASR treinado/testado separadamente. Um wake word e confirmação podem reduzir acionamentos acidentais, mas não garantem segurança. Meça recall por comando, rejeição UNKNOWN e falsos acionamentos por hora em áudio contínuo. [10]",
+              "Exercise: 2 seconds of mono 16 kHz PCM16 take 64000 bytes of samples, excluding WAV header. To reduce RAM, process windows in a ring buffer. The tone classifier receives no letters and cannot produce transcripts. In the capstone, text is initial input; voice needs separately trained/tested KWS or ASR. A wake word and confirmation can reduce accidental actuation but do not guarantee safety. Measure per-command recall, UNKNOWN rejection and false triggers per hour in continuous audio. [10]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "NLP, tokenização e embeddings",
+      "NLP, tokenization and embeddings",
+      [
+        [
+          "Da string ao espaço vetorial",
+          "From string to vector space",
+          [
+            [
+              "Tokenização e vocabulário",
+              "Tokenization and vocabulary",
+              "Um modelo de linguagem recebe IDs inteiros, não letras abstratas. Tokenizador converte texto em sequência e um decodificador realiza transformação inversa quando possível. Tokenização por palavra é simples, mas cria vocabulário enorme e OOV. Por caracteres evita OOV comum, porém alonga contexto; byte-level cobre qualquer sequência UTF-8 com até 256 símbolos base, mas caracteres acentuados podem usar múltiplos bytes. BPE começa com símbolos base, conta pares adjacentes e funde repetidamente o par mais frequente durante ajuste no corpus de treino. As fusões são aprendidas e versionadas. Tokens especiais PAD, UNK, BOS, EOS e SEP têm funções distintas; máscaras impedem que PAD afete atenção ou loss. [7]",
+              "A language model receives integer IDs, not abstract letters. A tokenizer converts text to a sequence and a decoder reverses the transform when possible. Word tokenization is simple but produces a huge vocabulary and OOV. Character tokenization avoids common OOV but lengthens context; byte-level covers any UTF-8 sequence with up to 256 base symbols, though accented characters can span multiple bytes. BPE begins with base symbols, counts adjacent pairs and repeatedly merges the most frequent pair while fitting the training corpus. Merges are learned and versioned. Special PAD, UNK, BOS, EOS and SEP tokens have distinct roles; masks prevent PAD from affecting attention or loss. [7]"
+            ],
+            [
+              "Embeddings e semântica",
+              "Embeddings and semantics",
+              "Embedding E tem dimensão V por d. O token t seleciona linha E[t,:]; equivalentemente, one-hot de V multiplicado por E. No treino, gradiente atualiza apenas linhas presentes (somando ocorrências) e, se embeddings de saída forem compartilhados, também recebe gradiente da projeção. Vetores próximos podem representar contextos semelhantes, mas não significam verdade factual. Positional embedding P[i,:] ou codificação rotacional/senoidal fornece informação de ordem. Sem posição, uma atenção sem máscara é equivariante a permutações; a posição é necessária para distinguir 'cão morde homem' de 'homem morde cão'.",
+              "Embedding E has shape V by d. Token t selects row E[t,:]; equivalently, a V-dimensional one-hot multiplied by E. During training, gradients update rows present (summing occurrences) and, if output embeddings are tied, also receive gradients from projection. Nearby vectors may represent similar contexts but do not imply factual truth. Position embeddings P[i,:] or rotational/sinusoidal encodings provide order information. Without positions, unmasked attention is permutation equivariant; position helps distinguish 'dog bites man' from 'man bites dog'."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Vocabulário {luz:0, ligada:1, desligada:2, SEP:3}; E[0]=[1,0], E[1]=[0.8,0.2]. Similaridade cosseno=0.8/sqrt(0.68)=0.970. Se E[2]=[-0.8,0.2], similaridade com luz=-0.970. São valores ilustrativos, não significados inatos. Para V=32000, d=512, tabela tem 16,384,000 pesos (62.5 MiB em FP32, 15.625 MiB em int8 antes de metadados). Analogia: o ID é uma chave de catálogo; embedding é a ficha numérica aprendida do item, não o significado em texto.",
+              "Vocabulary {luz:0, ligada:1, desligada:2, SEP:3}; E[0]=[1,0], E[1]=[0.8,0.2]. Cosine similarity=0.8/sqrt(0.68)=0.970. If E[2]=[-0.8,0.2], similarity with luz=-0.970. These are illustrative values, not innate meanings. For V=32000, d=512, the table has 16,384,000 weights (62.5 MiB FP32, 15.625 MiB int8 before metadata). Analogy: the ID is a catalog key; embedding is the learned numeric record, not the meaning in text."
+            ]
+          ]
+        ],
+        [
+          "Modelos n-gram e linguagem",
+          "N-gram models and language",
+          [
+            [
+              "Distribuição de próximo token",
+              "Next-token distribution",
+              "Um modelo autorregressivo fatoriza P(t_1,...,t_T)=prod P(t_i|t_<i). Um bigrama aproxima P(t_i|t_<i) por P(t_i|t_(i-1)); limita contexto, mas é um baseline claro. Estimativa por contagem: P(j|i)=C_ij/sum_j C_ij; Laplace smoothing adiciona alpha a cada transição, denominador C_i+alpha*V. Evita probabilidade zero em combinações não vistas. Cross-entropy média em nats mede log-probabilidade do próximo token; perplexity=exp(loss) se tokens/política de avaliação são iguais. Tokenizadores diferentes não permitem comparação direta de perplexity sem normalização adequada.",
+              "An autoregressive model factorizes P(t_1,...,t_T)=prod P(t_i|t_<i). A bigram approximates P(t_i|t_<i) by P(t_i|t_(i-1)); it limits context but is a clear baseline. Count estimate: P(j|i)=C_ij/sum_j C_ij; Laplace smoothing adds alpha to each transition, denominator C_i+alpha*V. This avoids zero probability for unseen transitions. Mean cross-entropy in nats measures next-token log-probability; perplexity=exp(loss) when tokenization/evaluation policies match. Different tokenizers do not permit direct perplexity comparisons without suitable normalization."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/09_language",
+              "go run ./labs/09_language"
+            ],
+            [
+              "Exemplo e laboratório",
+              "Example and lab",
+              "Lab 09 usa texto de código Go com tokens separados por espaços. Após ')' aparecem três '{' e o vocabulário tem 7 tokens (func, main, (, ), {, }, add). Com alpha=1, P('{'|')')=(3+1)/(3+7)=0.4, cada um dos outros vale 0.1. A loss nessa transição é -ln(0.4)=0.916. Implemente geração: sorteie próximo ID por distribuição cumulativa, acrescente-o ao contexto e repita até EOS ou limite. Compare greedy (argmax) com amostragem. Adicione trigrama e veja onde contagens ficam esparsas. Separe corpus de teste antes de contar.",
+              "Lab 09 uses Go-like code with whitespace-delimited tokens. After ')' there are three '{' tokens and vocabulary has 7 tokens (func, main, (, ), {, }, add). With alpha=1, P('{'|')')=(3+1)/(3+7)=0.4; each other token is 0.1. Loss on that transition is -ln(0.4)=0.916. Implement generation: draw the next ID by cumulative distribution, append it to context and repeat until EOS or limit. Compare greedy (argmax) with sampling. Add a trigram and see where counts become sparse. Split the test corpus before counting."
+            ],
+            [
+              "Revisão cumulativa",
+              "Cumulative review",
+              "Um vocabulário de 50000 tokens com d=768 tem 38.4 milhões de valores só na tabela. Qual o custo FP16? 76.8 MB decimais. Se loss=ln(4), perplexity=4; não significa exatamente quatro palavras possíveis em cada posição. Pergunta: por que um bigrama não aprende dependências distantes? A condição é só o token anterior. O Transformer utiliza atenção para acessar posições relevantes, e seus pesos são aprendidos por gradientes como no MLP.",
+              "A vocabulary of 50000 tokens with d=768 has 38.4 million values in its table alone. FP16 cost? 76.8 decimal MB. If loss=ln(4), perplexity=4; this does not mean exactly four possible words at each position. Why cannot a bigram learn long dependencies? It conditions only on the previous token. A Transformer uses attention to access relevant positions, and its weights are learned by gradients as in the MLP."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Transformers: atenção e arquitetura",
+      "Transformers: attention and architecture",
+      [
+        [
+          "Atenção escalada",
+          "Scaled attention",
+          [
+            [
+              "Derivação matricial",
+              "Matrix derivation",
+              "Se X tem T tokens e largura d_model, Q=XW_Q, K=XW_K, V=XW_V têm T linhas. Para uma cabeça de dimensão d_k, scores S=Q K^T/sqrt(d_k), shape T por T. A linha i representa a relevância de cada chave j para a consulta i; softmax é aplicado por linha. A máscara causal soma -infinito aos scores j>i, de modo que o token i não observe o futuro; em código, exclua essas entradas do softmax. A saída A=softmax(S+M)V, de dimensão T por d_v. A divisão por sqrt(d_k) controla a variância do produto escalar: se componentes independentes têm variância 1, a soma de d_k produtos tem variância d_k. Scores muito grandes saturam softmax. [8]",
+              "If X has T tokens and width d_model, Q=XW_Q, K=XW_K, V=XW_V have T rows. For a head of dimension d_k, scores S=Q K^T/sqrt(d_k), shape T by T. Row i represents relevance of each key j to query i; softmax is applied per row. The causal mask adds negative infinity to scores j>i, so token i cannot see the future; in code, exclude these entries from softmax. Output A=softmax(S+M)V has shape T by d_v. Dividing by sqrt(d_k) controls dot-product variance: if independent components have variance 1, summing d_k products has variance d_k. Large scores saturate softmax. [8]"
+            ],
+            [
+              "Atenção calculada à mão",
+              "Attention calculated by hand",
+              "Para q=[1,0], k1=[1,0], k2=[0,1], d_k=2, scores=[0.7071,0]. Softmax=[exp(0.7071)/(exp(0.7071)+1),1/(exp(0.7071)+1)] = [0.66976,0.33024]. Se v1=[2,0], v2=[0,4], saída=[1.33952,1.32096]. Na posição inicial, máscara causal permite somente v1; saída=[2,0]. Observe que chaves e valores são projeções diferentes: pontuação pode consultar uma característica e transportar outra. Analogia: consulta é pergunta de pesquisa, chave é índice de catálogo e valor é o conteúdo recuperado; atenção combina resultados ponderados, não busca literal em banco.",
+              "For q=[1,0], k1=[1,0], k2=[0,1], d_k=2, scores=[0.7071,0]. Softmax=[exp(0.7071)/(exp(0.7071)+1),1/(exp(0.7071)+1)] = [0.66976,0.33024]. If v1=[2,0], v2=[0,4], output=[1.33952,1.32096]. At the first position the causal mask permits only v1; output=[2,0]. Keys and values are different projections: scores may query one characteristic and carry another. Analogy: query is a research question, key is a catalog index and value is retrieved content; attention combines weighted results rather than literal database retrieval."
+            ],
+            [
+              "!diagram",
+              "!diagram",
+              "Tokens + posição | Q, K, V | Scores + máscara | Softmax e soma",
+              "Tokens + position | Q, K, V | Scores + mask | Softmax and sum"
+            ]
+          ]
+        ],
+        [
+          "Bloco decoder e custo",
+          "Decoder block and cost",
+          [
+            [
+              "Multi-head, FFN e residual",
+              "Multi-head, FFN and residuals",
+              "Cada cabeça usa projeções distintas, concatena saídas e aplica W_O. Se d_model=512 e 8 cabeças iguais, d_k=d_v=64. Não são oito modelos inteiros; são subespaços projetados. Uma configuração pre-norm típica é R=X+Attention(LN(X)); Y=R+FFN(LN(R)), onde FFN aplica W_1, ativação (GELU, ReLU ou variante gated) e W_2 a cada posição independentemente. Atenção mistura posições, FFN mistura canais. No final, projeção para V logits e softmax. Decoder-only usa máscara causal e prevê próximos tokens; encoder bidirecional usa contexto em ambos os lados; encoder-decoder cruza atenção com representações do encoder. A arquitetura original de 2017 é encoder-decoder; modelos GPT-style usam decoder causal.",
+              "Each head uses distinct projections, concatenates outputs and applies W_O. If d_model=512 and 8 equal heads, d_k=d_v=64. These are not eight whole models; they are projected subspaces. A typical pre-norm block is R=X+Attention(LN(X)); Y=R+FFN(LN(R)), where FFN applies W_1, an activation (GELU, ReLU or gated variant) and W_2 to each position independently. Attention mixes positions, FFN mixes channels. A final projection produces V logits and softmax. Decoder-only uses causal masking and predicts next tokens; bidirectional encoders see both sides; encoder-decoder crosses attention with encoder representations. The original 2017 architecture is encoder-decoder; GPT-style models use causal decoders."
+            ],
+            [
+              "Parâmetros e complexidade",
+              "Parameters and complexity",
+              "Com Q,K,V,O quadradas d por d e FFN d por 4d por d, cada bloco tem aproximadamente 4d^2+8d^2=12d^2 pesos, excluindo biases e normalização. Para d=512, 3,145,728 pesos por bloco; 12 blocos cerca de 37.75 milhões, antes de embeddings. Atenção densa tem custo O(T^2*d) e score matrix O(T^2) por cabeça; projeções/FFN custam O(T*d^2). Para T=2048 e 8 cabeças, materializar scores FP32 ocupa 2048^2*8*4=128 MiB numa camada. Kernels que processam blocos podem evitar materializar toda matriz. Não confunda complexidade assintótica com tempo medido: largura de banda, kernel e tamanho importam.",
+              "With square d-by-d Q,K,V,O and FFN d-by-4d-by-d, each block has approximately 4d^2+8d^2=12d^2 weights, excluding biases and normalization. At d=512, 3,145,728 weights per block; 12 blocks have about 37.75 million before embeddings. Dense attention costs O(T^2*d), and score matrices O(T^2) per head; projections/FFN cost O(T*d^2). For T=2048 and 8 heads, materializing FP32 scores takes 2048^2*8*4=128 MiB in one layer. Tiled kernels may avoid materializing the whole matrix. Do not confuse asymptotic complexity with measured time: bandwidth, kernels and size matter."
+            ],
+            [
+              "Revisão de shapes",
+              "Shape review",
+              "Exercício: X=10x8, uma cabeça d_k=d_v=4. Q,K,V=10x4; QK^T=10x10; A=10x4. A máscara altera valores, não shape. Se duplicar T, scores quadruplicam. Por que usar residual? Retome o capítulo de profundidade: gradiente dispõe de caminho identidade. Por que FFN precisa não linearidade? Sem ela, as duas matrizes poderiam ser fundidas numa única transformação linear.",
+              "Exercise: X=10x8, one head d_k=d_v=4. Q,K,V=10x4; QK^T=10x10; A=10x4. The mask changes values, not shape. Doubling T quadruples scores. Why residuals? Recall the depth chapter: gradients have an identity path. Why does FFN need a nonlinearity? Without it, the two matrices could be fused into one linear transform."
+            ]
+          ]
+        ],
+        [
+          "Derivação do backward e laboratório 10",
+          "Backward derivation and Lab 10",
+          [
+            [
+              "Gradiente da atenção",
+              "Attention gradient",
+              "Para uma consulta, a_i=softmax(s)_i e c=sum a_i v_i. Dado g_c=dL/dc, g_v_i=a_i g_c e g_a_i=dot(g_c,v_i). A derivada softmax é da_i/ds_j=a_i*(delta_ij-a_j). Portanto g_s_i=a_i*(g_a_i-sum_j a_j*g_a_j). Como s_i=dot(q,k_i)/sqrt(d), g_q=sum_i g_s_i*k_i/sqrt(d); g_k_i=g_s_i*q/sqrt(d). Para Q=xW_Q, use a relação do capítulo 2: g_W_Q=x^T g_Q e g_x=g_Q W_Q^T. Gradientes de Q,K,V e residual se somam na entrada compartilhada. Para embedding, acumule g_x na linha do ID; ocorrências repetidas somam, não sobrescrevem.",
+              "For one query, a_i=softmax(s)_i and c=sum a_i v_i. Given g_c=dL/dc, g_v_i=a_i g_c and g_a_i=dot(g_c,v_i). Softmax derivative is da_i/ds_j=a_i*(delta_ij-a_j). Therefore g_s_i=a_i*(g_a_i-sum_j a_j*g_a_j). Since s_i=dot(q,k_i)/sqrt(d), g_q=sum_i g_s_i*k_i/sqrt(d); g_k_i=g_s_i*q/sqrt(d). For Q=xW_Q, apply chapter 2: g_W_Q=x^T g_Q and g_x=g_Q W_Q^T. Q,K,V and residual gradients add at the shared input. For embeddings, accumulate g_x at the ID row; repeated occurrences sum rather than overwrite."
+            ],
+            [
+              "Exemplo de gradiente",
+              "Gradient example",
+              "Para a=[0.75,0.25] e g_a=[2,6], média ponderada=3. Logo g_s=[0.75*(2-3),0.25*(6-3)]=[-0.75,0.75]. Soma zero: adicionar mesma constante aos scores não altera softmax. Se g_a for constante, gradiente nos scores é zero. No Lab 14, use esse cálculo no backward e verifique por diferenças centrais. Para ReLU, derivada local é 1 acima de zero e 0 abaixo; em zero, a implementação usa 0.",
+              "For a=[0.75,0.25] and g_a=[2,6], weighted mean=3. Thus g_s=[0.75*(2-3),0.25*(6-3)]=[-0.75,0.75]. Sum is zero: adding the same constant to all scores leaves softmax unchanged. If g_a is constant, score gradients are zero. In Lab 14, use this backward calculation and check by central differences. For ReLU, local derivative is 1 above zero and 0 below; at zero, the implementation uses 0."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/10_transformer",
+              "go run ./labs/10_transformer"
+            ],
+            [
+              "Laboratório e revisão cumulativa",
+              "Lab and cumulative review",
+              "Lab 10 tem V=4, T=2, d=2, embedding=8, posição=4, projeções Q/K/V/O=16, FFN=8 e saída=8: 44 parâmetros, sem biases/normalização. Prediz o próximo token de oito triplas sintéticas; treinamento usa 88 forwards por gradiente (diferenças centrais), além de avaliações. A geração greedy desliza janela de dois tokens. Modifique exemplos e compare loss; não interprete como linguagem humana. Revise gradiente, embeddings, softmax e residual. O Lab 14 estende a ideia com backward analítico; é um decoder simplificado de tokens de ação, não um LLM geral.",
+              "Lab 10 has V=4, T=2, d=2, embeddings=8, positions=4, Q/K/V/O=16, FFN=8 and output=8: 44 parameters without biases/normalization. It predicts the next token of eight synthetic triples; training uses 88 forwards per gradient (central differences), plus evaluations. Greedy generation slides a two-token window. Modify examples and compare loss; do not interpret it as human language. Review gradients, embeddings, softmax and residuals. Lab 14 extends the idea with analytic backward; it is a simplified action-token decoder, not a general LLM."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Treinamento de modelos de linguagem",
+      "Training language models",
+      [
+        [
+          "Corpus, objetivo e processamento",
+          "Corpus, objective and processing",
+          [
+            [
+              "Pré-treinamento autorregressivo",
+              "Autoregressive pretraining",
+              "Um LLM é um modelo de linguagem com grande número de parâmetros e treinamento em corpus amplo; não há limiar universal de tamanho. O objetivo causal é L=-(1/N) sum ln P_theta(t_next|context). Teacher forcing fornece tokens reais anteriores durante o treino; na geração, o próprio token produzido vira entrada, de modo que erros podem acumular. Para uma sequência [BOS,a,b,c,EOS], entrada [BOS,a,b,c], alvo [a,b,c,EOS]. Calcule logits para todas as posições permitidas e faça máscara de padding; normalize loss pelo número de alvos válidos. Separe documentos, não apenas janelas, para evitar vazamento. Remova duplicatas, dados pessoais desnecessários e material sem direitos de uso. Registre licença, qualidade e distribuição linguística.",
+              "An LLM is a language model with many parameters and broad corpus training; there is no universal size threshold. The causal objective is L=-(1/N) sum ln P_theta(t_next|context). Teacher forcing supplies previous true tokens during training; in generation, the model's own token becomes input, so errors can accumulate. For sequence [BOS,a,b,c,EOS], input [BOS,a,b,c], target [a,b,c,EOS]. Compute logits at all allowed positions and mask padding; normalize loss by valid target count. Split documents, not just windows, to avoid leakage. Remove duplicates, unnecessary personal data and material without usage rights. Record license, quality and linguistic distribution."
+            ],
+            [
+              "Pipeline de treino",
+              "Training pipeline",
+              "Tokenize documentos com tokenizer ajustado apenas no treino; agrupe lotes por comprimento ou use packing com limites explícitos. Inicialize pesos, escolha otimizador, warmup e schedule (p.ex. cosine decay), faça forward, loss, backward, acumule gradientes, clip global e update. Gradient accumulation simula batch maior quando a loss é normalizada corretamente, mas não reduz custo total. Mixed precision usa tipos menores para alguns cálculos; FP16 tem faixa limitada, BF16 tem expoente semelhante a FP32 e mantissa menor. Checkpoint deve guardar pesos, estado do otimizador, passo, tokenizer/config e sementes/estado de dados quando necessário para retomada. Avalie validação periodicamente; mantenha teste final separado.",
+              "Tokenize documents with a tokenizer fitted only on training; bucket by length or pack with explicit boundaries. Initialize weights, choose optimizer, warmup and schedule (e.g. cosine decay), run forward, loss, backward, accumulate gradients, global clipping and update. Gradient accumulation simulates larger batch when loss is normalized correctly, but does not reduce total compute. Mixed precision uses smaller types for some calculations; FP16 has limited range, BF16 has exponent similar to FP32 and smaller mantissa. A checkpoint should save weights, optimizer state, step, tokenizer/config and seeds/data state when needed to resume. Evaluate validation periodically; reserve the final test."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Quatro tokens-alvo recebem probabilidades [0.5,0.25,0.8,0.1]. Loss média=(-ln0.5-ln0.25-ln0.8-ln0.1)/4=1.1513; perplexity=3.1623. Um modelo com loss menor no mesmo teste atribui maior probabilidade geométrica aos alvos. Analogia: estudar um livro preenchendo a próxima palavra repetidamente ensina regularidades, mas acertar palavras não comprova compreensão factual ou capacidade segura de agir.",
+              "Four target tokens receive probabilities [0.5,0.25,0.8,0.1]. Mean loss=(-ln0.5-ln0.25-ln0.8-ln0.1)/4=1.1513; perplexity=3.1623. A lower-loss model on the same test assigns higher geometric probability to targets. Analogy: studying a book by repeatedly filling the next word teaches regularities, but predicting words does not prove factual understanding or safe action capability."
+            ]
+          ]
+        ],
+        [
+          "Escala, memória e alinhamento",
+          "Scale, memory and alignment",
+          [
+            [
+              "Quanto custa treinar?",
+              "What does training cost?",
+              "Para Transformer denso, uma aproximação de primeira ordem é 6*P*N FLOPs para treino de P parâmetros e N tokens, ignorando efeitos importantes de atenção e outros termos. Em P=100 milhões e N=1 bilhão, dá 6e17 FLOPs. A 10 TFLOP/s sustentados seriam 60000 s (16.7 h) só de compute idealizado; desempenho real depende de memória, paralelismo, I/O e eficiência. Em FP32, pesos, gradientes e dois momentos de Adam podem ocupar aproximadamente 16P bytes, sem ativações. Para P=100 milhões, 1.6 GB decimais antes de temporários. Estratégias como checkpointing de ativações trocam recomputação por memória; paralelismo de dados replica modelo, tensor/pipeline/sharding distribuem partes, com custo de comunicação. Leis de escala são empíricas e dependem de dados e regime. [9]",
+              "For a dense Transformer, a first-order training estimate is 6*P*N FLOPs for P parameters and N tokens, ignoring important attention and other terms. At P=100 million and N=1 billion, that is 6e17 FLOPs. At sustained 10 TFLOP/s, ideal compute alone would take 60000 s (16.7 h); real performance depends on memory, parallelism, I/O and efficiency. In FP32, weights, gradients and two Adam moments may occupy roughly 16P bytes excluding activations. For P=100 million, 1.6 decimal GB before scratch. Activation checkpointing trades recomputation for memory; data parallelism replicates the model, tensor/pipeline/sharding distribute parts with communication costs. Scaling laws are empirical and depend on data and regime. [9]"
+            ],
+            [
+              "Pré-treino, ajuste e ferramentas",
+              "Pretraining, fine-tuning and tools",
+              "Pré-treino aprende distribuição geral de tokens. SFT usa exemplos de instrução/resposta; preferências humanas ou sintéticas podem orientar treinamento por métodos de RL ou objetivos diretos. Fine-tuning altera pesos; LoRA restringe atualização a matrizes de baixo posto, reduzindo parâmetros treináveis; RAG recupera contexto externo na inferência, não altera pesos. Function calling gera ação estruturada que software valida e executa. Nenhuma técnica elimina alucinações. Nosso capstone usa previsão supervisionada de um token de ação, parecido com intent classification condicionada a prompt. Não é pré-treino massivo, SFT de LLM existente ou ASR. O corpus sintético é pequeno para favorecer inspeção de cada etapa.",
+              "Pretraining learns a broad token distribution. SFT uses instruction/response examples; human or synthetic preferences may guide training via RL methods or direct objectives. Fine-tuning changes weights; LoRA restricts updates to low-rank matrices, reducing trainable parameters; RAG retrieves external context during inference, not changing weights. Function calling produces structured actions that software validates and executes. None removes hallucinations. Our capstone uses supervised prediction of one action token, akin to prompt-conditioned intent classification. It is not massive pretraining, SFT of an existing LLM or ASR. The synthetic corpus is small to allow inspection of every stage."
+            ],
+            [
+              "Exercício cumulativo e solução",
+              "Cumulative exercise and solution",
+              "Para P=10 milhões, N=100 milhões, aproximação de treino=6e15 FLOPs. Memória dos estados FP32 com Adam~160 MB, antes de ativações. Por que a inferência usa menos memória? Não precisa gradientes, momentos e ativações de todas as camadas para backward, embora cache KV e buffers continuem. Proponha no PC um corpus pequeno autorizado com tokenizer e Transformer ampliado; meça perplexity de validação, tempo e memória. Compare com bigrama e mantenha avaliação separada. O exercício é extensão, não código de pré-treino de grande escala fornecido.",
+              "For P=10 million, N=100 million, estimated training=6e15 FLOPs. FP32 Adam state memory~160 MB before activations. Why does inference use less memory? It needs no gradients, moments or every layer's activations for backward, although KV cache and buffers remain. Propose a small authorized corpus on PC with tokenizer and expanded Transformer; measure validation perplexity, time and memory. Compare with bigram and keep evaluation separate. This is an extension, not supplied large-scale pretraining code."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Inferência e engenharia de execução",
+      "Inference and execution engineering",
+      [
+        [
+          "Geração token a token",
+          "Token-by-token generation",
+          [
+            [
+              "Prefill, decode e cache KV",
+              "Prefill, decode and KV cache",
+              "Inferência mantém pesos fixos e calcula distribuição condicionada à entrada. Em decoder, prefill processa prompt e produz caches das chaves/valores por camada; decode gera um token por vez usando o cache anterior. Para MHA com L camadas, contexto T, H cabeças KV, dimensão d_h, e b bytes por elemento, cache KV aproximado =2*L*T*H*d_h*b por sequência. GQA/MQA reduzem H_KV; não confunda H de queries com H_KV. Exemplo: L=24,T=2048,H_KV=8,d_h=64,b=2 => 100663296 bytes=96 MiB, sem metadados. Cache cresce linearmente com T. Batching aumenta throughput e memória; latência por requisição pode piorar.",
+              "Inference keeps weights fixed and computes the input-conditioned distribution. In a decoder, prefill processes the prompt and builds key/value caches per layer; decode generates one token at a time using the previous cache. For MHA with L layers, context T, H KV heads, head dimension d_h, and b bytes per element, approximate KV cache =2*L*T*H*d_h*b per sequence. GQA/MQA reduce H_KV; do not confuse query H with H_KV. Example: L=24,T=2048,H_KV=8,d_h=64,b=2 => 100663296 bytes=96 MiB excluding metadata. Cache grows linearly with T. Batching increases throughput and memory; per-request latency may worsen."
+            ],
+            [
+              "Políticas de decodificação",
+              "Decoding policies",
+              "Greedy escolhe argmax; temperatura tau>0 usa softmax(logits/tau). Tau baixa concentra; alta espalha. Top-k restringe aos k maiores; top-p conserva o menor prefixo ordenado cuja massa acumulada atinge p e renormaliza. Nenhuma política garante qualidade factual. Um modelo gerador encerra em EOS, limite ou critério explícito. Para ações físicas, escolha restrita e validação são preferíveis a amostragem livre. Se logits=[2,1,0], tau=1 produz aproximadamente [0.665,0.245,0.090]; tau=0.5 produz [0.867,0.117,0.016]. Top-p=0.8 com tau=1 conserva os dois primeiros e renormaliza para [0.731,0.269].",
+              "Greedy chooses argmax; temperature tau>0 uses softmax(logits/tau). Lower tau concentrates; higher spreads. Top-k restricts to the largest k; top-p retains the smallest sorted prefix whose cumulative mass reaches p and renormalizes. No policy guarantees factual quality. A generator stops at EOS, a limit or explicit criterion. For physical actions, restricted choice and validation are preferable to free sampling. If logits=[2,1,0], tau=1 gives about [0.665,0.245,0.090]; tau=0.5 gives [0.867,0.117,0.016]. Top-p=0.8 at tau=1 keeps the first two and renormalizes to [0.731,0.269]."
+            ],
+            [
+              "Analogia e contraste",
+              "Analogy and contrast",
+              "O cache KV é um caderno de referências já calculadas: a próxima consulta usa as páginas anteriores sem reescrever o livro todo. Não é memória permanente de treinamento. Remover a sessão ou reiniciar descarta cache; pesos persistem no checkpoint. O Lab 10 recalcula contexto minúsculo a cada passo, opção simples para aprendizado; o Lab 14 prevê um token de ação por frase e não precisa loop de geração ou cache.",
+              "The KV cache is a notebook of already calculated references: the next query uses previous pages without rewriting the entire book. It is not permanent training memory. Removing the session or restarting discards cache; weights persist in the checkpoint. Lab 10 recomputes tiny context each step, a simple educational choice; Lab 14 predicts one action token per sentence and does not need a generation loop or cache."
+            ]
+          ]
+        ],
+        [
+          "Implantação, observabilidade e testes",
+          "Deployment, observability and tests",
+          [
+            [
+              "Modelo como artefato",
+              "Model as an artifact",
+              "Uma entrega de inferência inclui arquitetura/configuração, tokenizer e IDs, pesos, tipo numérico, pré-processamento, versão, checksum e metadados de licença. A mesma entrada deve gerar a mesma saída dentro de tolerância definida, se política determinística. Um arquivo JSON é legível e útil para modelos minúsculos; formatos binários reduzem tamanho e custo de parse. Separe treinamento de serviço de inferência. API local pode aceitar POST /predict com texto, devolver intenção, confiança, status e erro; nunca aceite comandos shell livres como saída do modelo. Controle tamanho de entrada, autenticação quando exposta e timeouts. Não exponha o serviço diretamente à internet no laboratório.",
+              "An inference delivery includes architecture/configuration, tokenizer and IDs, weights, numeric type, preprocessing, version, checksum and license metadata. The same input should produce the same output within a defined tolerance under deterministic policy. JSON is readable and useful for tiny models; binary formats reduce size and parse cost. Separate training from inference service. A local API can accept POST /predict with text and return intent, confidence, status and error; never accept free-form shell commands as model output. Control input size, authentication if exposed, and timeouts. Do not expose the lab service directly to the internet."
+            ],
+            [
+              "Métricas de performance",
+              "Performance metrics",
+              "Meça latência ponta a ponta e separadamente tokenização, forward, transporte e ação física; registre p50, p95, p99, throughput, RAM/flash e consumo. Para geração, time-to-first-token (TTFT) mede prefill e fila; tokens/s mede decode. Aquecimento, cache, concorrência, thread count e precisão alteram resultados. Exemplo: se 100 requisições levam 2 s em lote, throughput=50 req/s, mas isso não informa p95. Se modelo usa 2 ms e serial 50 ms, otimizar modelo para 1 ms reduz total de 52 para 51 ms (aprox. 1.9%). Otimize o gargalo medido, não o componente mais interessante.",
+              "Measure end-to-end latency and separately tokenization, forward, transport and physical action; record p50, p95, p99, throughput, RAM/flash and power. For generation, time-to-first-token (TTFT) measures prefill and queue; tokens/s measures decode. Warm-up, cache, concurrency, thread count and precision change results. Example: if 100 requests take 2 s in a batch, throughput=50 req/s, but that does not reveal p95. If model uses 2 ms and serial 50 ms, optimizing model to 1 ms reduces total 52 to 51 ms (about 1.9%). Optimize the measured bottleneck, not the most interesting component."
+            ],
+            [
+              "Experimento proposto e revisão",
+              "Proposed experiment and review",
+              "Use go test -bench e time para comparar buffers novos versus reutilizados; se criar benchmark, separe inicialização do loop e registre alocações. Em firmware, micros() mede passagem direta; Serial.printf e USB não devem entrar na mesma medição sem intenção. Compare saída Go e C++ de pesos idênticos; tolerância depende de FP32/FP64. Pergunta: quantos bytes KV usa ao dobrar T? O dobro, enquanto cálculo de atenção densa sobre todo prompt cresce aproximadamente ao quadrado. Pergunta: status de luz deve ser gerado livremente? Não; deve ser obtido de resposta do dispositivo. Essa separação será usada no capstone.",
+              "Use go test -bench and time to compare fresh versus reused buffers; if creating a benchmark, separate initialization from the loop and record allocations. In firmware, micros() measures the forward pass; Serial.printf and USB should not enter that measurement unintentionally. Compare Go and C++ outputs using identical weights; tolerance depends on FP32/FP64. How many KV bytes if T doubles? Twice as many, while dense attention over the entire prompt grows roughly quadratically. Should light status be freely generated? No; obtain it from the device response. This separation is used in the capstone."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Quantização e hardware de IA",
+      "Quantization and AI hardware",
+      [
+        [
+          "Representação numérica e kernels",
+          "Numeric representation and kernels",
+          [
+            [
+              "FP32, FP16, BF16, INT8 e INT4",
+              "FP32, FP16, BF16, INT8 and INT4",
+              "FP32 usa sinal, expoente e mantissa; FP16 reduz alcance e precisão, BF16 preserva faixa aproximada de FP32 com menos precisão. Inteiros quantizados representam valor real por x ~= s*(q-z), com escala positiva s e zero point z. Quantização simétrica int8 de pesos usa z=0, q em [-127,127], s=max(abs(w))/127, q=clip(round(w/s)). Reconstrução s*q difere do original por até s/2 sem saturação e com arredondamento ideal. INT4 pode usar 4 bits por valor (empacotando dois em byte), mas kernel, escalas e alinhamento consomem espaço; velocidade não é automática. Quantização por canal permite escalas distintas por filtro; por grupo reduz erro com custo de metadados. [11]",
+              "FP32 uses sign, exponent and mantissa; FP16 reduces range and precision, BF16 keeps approximately FP32 range with lower precision. Quantized integers represent real value x ~= s*(q-z), with positive scale s and zero point z. Symmetric int8 weight quantization uses z=0, q in [-127,127], s=max(abs(w))/127, q=clip(round(w/s)). Reconstructed s*q differs from original by at most s/2 without clipping and with ideal rounding. INT4 can use 4 bits per value (packing two per byte), but kernels, scales and alignment consume space; speed is not automatic. Per-channel quantization gives distinct scales per filter; grouping reduces error with metadata cost. [11]"
+            ],
+            [
+              "Acumulação inteira e requantização",
+              "Integer accumulation and requantization",
+              "Se x=s_x(q_x-z_x) e w=s_w(q_w-z_w), produto escalar real ~=s_x*s_w*sum(q_x-z_x)(q_w-z_w). Use acumulador int32 com verificação de overflow; para pesos/ativações simétricos em [-127,127], pior soma absoluta K*16129, então K<=133144 cabe em int32 positivo (sem bias). Bias pode usar escala s_x*s_w. Para saída com escala s_y, q_y=clip(round((s_x*s_w/s_y)*acc)+z_y), frequentemente usando multiplicador inteiro e shift. PTQ calibra usando dados representativos após treino; QAT simula efeitos de quantização durante treino. O Lab 11 apenas quantiza e reconstrói pesos; não executa kernel inteiro completo.",
+              "If x=s_x(q_x-z_x) and w=s_w(q_w-z_w), real dot product ~=s_x*s_w*sum(q_x-z_x)(q_w-z_w). Use an int32 accumulator and check overflow; for symmetric weights/activations in [-127,127], worst absolute sum K*16129, so K<=133144 fits positive int32 (excluding bias). Bias may use scale s_x*s_w. For output scale s_y, q_y=clip(round((s_x*s_w/s_y)*acc)+z_y), often using integer multiplier and shift. PTQ calibrates with representative data after training; QAT simulates quantization effects during training. Lab 11 only quantizes and reconstructs weights; it does not run a full integer kernel."
+            ],
+            [
+              "Exemplo numérico",
+              "Numerical example",
+              "Para pesos do Lab 11 com máximo 1.5, s=1.5/127=0.011811. Peso 0.8 -> q=68 -> 0.80315, erro +0.00315; peso -0.4 -> q=-34 -> -0.40157. Para dot de q_x=[2,-3], q_w=[4,5], acc=8-15=-7. Se s_x=0.1,s_w=0.2, resultado real=-0.14. Com s_y=0.05,z_y=0, q_y=round(-2.8)=-3, reconstrução=-0.15. Analogia: arredondar medidas numa régua grossa economiza espaço, mas pequenos detalhes podem se perder.",
+              "For Lab 11 weights with maximum 1.5, s=1.5/127=0.011811. Weight 0.8 -> q=68 -> 0.80315, error +0.00315; weight -0.4 -> q=-34 -> -0.40157. For dot of q_x=[2,-3], q_w=[4,5], acc=8-15=-7. If s_x=0.1,s_w=0.2, real result=-0.14. With s_y=0.05,z_y=0, q_y=round(-2.8)=-3, reconstruction=-0.15. Analogy: rounding measurements on a coarse ruler saves space but small details may be lost."
+            ]
+          ]
+        ],
+        [
+          "CPU, GPU, NPU, ASIC e largura de banda",
+          "CPU, GPU, NPU, ASIC and bandwidth",
+          [
+            [
+              "O que o hardware acelera",
+              "What hardware accelerates",
+              "CPU oferece execução geral, caches e poucas unidades de alto desempenho; GPU executa muitos threads e operações matriciais em paralelo, favorecendo grandes lotes/matrizes. NPU é acelerador especializado em operações de redes; suporte de operadores, formatos e compilador determina uso real. ASIC é circuito projetado para aplicação específica; pode sacrificar flexibilidade por área/energia/desempenho. FPGA permite reconfigurar lógica. O ESP32 clássico tem CPU com instruções DSP e unidade de ponto flutuante de precisão simples, não GPU/NPU dedicada. Em arquiteturas com pesos fixos em circuitos, parte do custo de mover pesos pode cair; atualizar modelo pode exigir novo circuito ou mecanismo de programação. Nosso firmware armazena pesos na flash, não fisicamente na lógica do chip.",
+              "CPU offers general execution, caches and a few high-performance units; GPU runs many threads and matrix operations in parallel, favoring large batches/matrices. An NPU is a network-operation accelerator; supported operators, formats and compiler determine actual use. ASIC is a circuit designed for a specific application; it may trade flexibility for area/energy/performance. FPGA permits logic reconfiguration. Classic ESP32 has a CPU with DSP instructions and single-precision floating-point hardware, not a dedicated GPU/NPU. In architectures with weights fixed in circuits, some weight movement cost may fall; updating a model may require a new circuit or programming mechanism. Our firmware stores weights in flash, not physically in chip logic."
+            ],
+            [
+              "Roofline e orçamento",
+              "Roofline and budget",
+              "Intensidade aritmética I=FLOPs/bytes transferidos. Roofline limita desempenho por min(pico compute, largura de banda*I). Se pico=100 GFLOP/s, banda=5 GB/s e I=2 FLOP/byte, limite=10 GFLOP/s, memory-bound. Otimizar acesso e reuso de dados ajuda mais que aumentar unidades aritméticas. Para 1 milhão de pesos FP32=4 MB, int8=1 MB, int4=0.5 MB decimais, sem escalas. Na SRAM total de um ESP32 clássico não cabem 1 milhão de int8 simultaneamente; mesmo 0.5 MB deixaria praticamente nenhum espaço, e SRAM livre é menor. Pesos const podem ficar em flash mapeada; ativações, stack e temporários exigem RAM. Meça heap livre e mínimo, latência e energia; não infira execução só por capacidade de flash.",
+              "Arithmetic intensity I=FLOPs/bytes moved. Roofline bounds performance by min(compute peak, bandwidth*I). If peak=100 GFLOP/s, bandwidth=5 GB/s and I=2 FLOP/byte, bound=10 GFLOP/s, memory-bound. Optimize data access/reuse rather than arithmetic units. For 1 million weights FP32=4 MB, int8=1 MB, int4=0.5 decimal MB before scales. Classic ESP32 total SRAM cannot hold 1 million int8 weights simultaneously; even 0.5 MB leaves almost no room and free SRAM is smaller. Const weights may reside in mapped flash; activations, stack and scratch need RAM. Measure free/minimum heap, latency and energy; do not infer feasibility from flash capacity alone."
+            ],
+            [
+              "!code",
+              "!code",
+              "go run ./labs/11_quantization",
+              "go run ./labs/11_quantization"
+            ],
+            [
+              "Revisão e extensão",
+              "Review and extension",
+              "Implemente dot int8 com acumulador int32 e compare contra float64 com muitas amostras; inclua valores extremos e caso escala zero (todos pesos zero). Refaça XOR quantizando pesos, compare classes e erro absoluto de p. Use tolerância baseada na tarefa; se acurácia cai, considere calibração, grupos ou QAT. Para acelerar, investigue ESP-DSP e ESP-DL somente depois de entender operação. Pergunta: por que reduzir de 32 para 8 bits não garante 4x velocidade? Kernel pode desquantizar para float, memória/acesso podem dominar, hardware pode não ter instruções eficientes. [12]",
+              "Implement int8 dot with int32 accumulator and compare against float64 across many samples; include extremes and zero-scale case (all weights zero). Redo XOR with quantized weights and compare classes and absolute p error. Use task-based tolerances; if accuracy falls, consider calibration, groups or QAT. For acceleration, investigate ESP-DSP and ESP-DL only after understanding the operation. Why does 32-to-8-bit reduction not guarantee 4x speed? Kernel may dequantize to float, memory/access may dominate, or hardware may lack efficient instructions. [12]"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "TinyML: inferência no ESP32",
+      "TinyML: inference on ESP32",
+      [
+        [
+          "Exportação de pesos e firmware",
+          "Weight export and firmware",
+          [
+            [
+              "Contrato entre Go e C++",
+              "Go-to-C++ contract",
+              "Treinar no PC e inferir no microcontrolador divide trabalho. O treino produz pesos e biases; exportação define ordem, shape e precisão; firmware implementa exatamente a mesma transformação. No XOR, W[2][2], B[2], V[2] e C somam 9 floats FP32 (36 bytes de dados brutos). O Lab 05 grava arquivo weights.h na pasta do Lab 12 usando caminho relativo; execute dentro da pasta do laboratório. O C++ lê constantes, calcula sigmoides e classifica p>=0.5. Se preprocessing ou ordem das entradas divergir entre Go e C++, a previsão muda mesmo com pesos idênticos. O firmware não atualiza parâmetros durante inferência.",
+              "Training on PC and inferring on a microcontroller divides work. Training produces weights/biases; export defines order, shape and precision; firmware implements exactly the same transformation. In XOR, W[2][2], B[2], V[2] and C total 9 FP32 floats (36 raw bytes). Lab 05 writes weights.h in the Lab 12 folder via relative path; run from the lab directory. C++ reads constants, computes sigmoids and classifies p>=0.5. If preprocessing or input ordering differs between Go and C++, prediction changes even with identical weights. Firmware does not update parameters during inference."
+            ],
+            [
+              "!diagram",
+              "!diagram",
+              "Dados e loss | Treino em Go | weights.h | Inferência C++",
+              "Data and loss | Go training | weights.h | C++ inference"
+            ],
+            [
+              "Procedimento de verificação",
+              "Verification procedure",
+              "Execute o comando abaixo e guarde as quatro probabilidades. Abra firmware/12_inference/12_inference.ino em Arduino IDE, mantendo weights.h ao lado. Selecione placa e porta, grave via USB e abra Serial Monitor 115200 baud, Newline. Envie 00, 01, 10 e 11. Espera-se classe 0,1,1,0. A mensagem contém p e tempo em microssegundos; compare p com Go, aceitando pequena diferença de float32/float64 e arredondamento. LED depende de GPIO2/polaridade; confirme pela saída serial. Se um caso falhar, confira se weights.h foi regenerado e se ordem de W/v e inputs coincide. Não altere pesos só para forçar resultado sem entender a causa.",
+              "Run the command below and save the four probabilities. Open firmware/12_inference/12_inference.ino in Arduino IDE, keeping weights.h alongside it. Select board and port, upload over USB and open Serial Monitor at 115200 baud, Newline. Send 00, 01, 10 and 11. Expected classes are 0,1,1,0. The response includes p and time in microseconds; compare p with Go, allowing small float32/float64 and rounding differences. LED depends on GPIO2/polarity; confirm through serial output. If a case fails, check that weights.h was regenerated and that W/v and input ordering match. Do not change weights merely to force results without understanding the cause."
+            ],
+            [
+              "!code",
+              "!code",
+              "(cd labs/05_xor && go run .)",
+              "(cd labs/05_xor && go run .)"
+            ]
+          ]
+        ],
+        [
+          "Memória, tempos e teste embarcado",
+          "Memory, timing and embedded testing",
+          [
+            [
+              "Arquitetura de execução",
+              "Execution architecture",
+              "Em um microcontrolador, buffer de entrada, tensor arena ou arrays de ativação, pesos, pilhas de tarefas, heap, driver USB/UART e Wi-Fi competem por recursos. Para TinyML, prefira shapes fixos, buffers reutilizáveis, operações suportadas e controle de alocação. Um runtime geral (TensorFlow Lite Micro ou ESP-DL, se compatível) usa arena/operadores para interpretar grafo; escrever kernels C++ manualmente ajuda a aprender e reduzir dependências. Para rede 32->16->4 com biases, P=32*16+16+16*4+4=596; FP32=2384 bytes de pesos/biases. Ativações entrada+hidden+saída somam 52 floats=208 bytes, mas temporários e runtime elevam uso real. A versão int8 necessita escalas, bias e acumuladores apropriados.",
+              "On a microcontroller, input buffer, tensor arena or activation arrays, weights, task stacks, heap, USB/UART driver and Wi-Fi compete for resources. For TinyML prefer fixed shapes, reusable buffers, supported operations and controlled allocation. A general runtime (TensorFlow Lite Micro or ESP-DL, if compatible) uses arena/operators to interpret a graph; writing C++ kernels manually teaches the operations and reduces dependencies. For a 32->16->4 network with biases, P=32*16+16+16*4+4=596; FP32=2384 bytes of weights/biases. Input+hidden+output activations total 52 floats=208 bytes, but scratch/runtime increase real usage. Int8 needs scales, bias and suitable accumulators."
+            ],
+            [
+              "Protocolo e teste",
+              "Protocol and testing",
+              "Separe serial e função predict. Valide formato antes de acessar índices; descarte entradas desconhecidas. Para benchmark, repita predict centenas de vezes sem imprimir a cada iteração; use resultado para evitar otimização que remova cálculo. Em Arduino-ESP32, consulte métricas de heap e tamanho do sketch compilado. Relate frequência de CPU, versão do core, precisão, número de execuções e distribuição de tempo. Se o alvo não está disponível, um simulador de protocolo pode testar host, mas não prova pinos, eletricidade ou tempo real. O Lab 12 deve ser testado na placa física pelo estudante.",
+              "Separate serial and predict. Validate format before indexing; discard unknown input. For benchmarks, repeat predict hundreds of times without printing each iteration; consume results to prevent optimization removing computation. In Arduino-ESP32, check heap metrics and compiled sketch size. Report CPU frequency, core version, precision, run count and timing distribution. If the target is unavailable, a protocol simulator can test host but does not prove pins, electrical behavior or real timing. Lab 12 must be tested on the physical board by the student."
+            ],
+            [
+              "Analogia e revisão",
+              "Analogy and review",
+              "Exportar um modelo é como transferir uma receita com medidas e ordem de etapas; mudar unidades ou trocar ingrediente altera resultado. Exercício: 10000 pesos FP32=40000 bytes, int8=10000 bytes mais metadados. Se 64x64 imagem cinza FP32 entra no modelo, só entrada custa 16384 bytes. Qual deve ser o primeiro teste? Vetores conhecidos e equivalência numérica antes de sensor real. Por que manter classes 0/1 e medir p? Classe pode coincidir apesar de erro numérico crescente; p detecta divergência antes de cruzar limiar. O próximo projeto usa o ESP32 como atuador e executa modelo de linguagem no PC.",
+              "Exporting a model is like transferring a recipe with measures and operation order; changing units or swapping ingredients changes the result. Exercise: 10000 FP32 weights=40000 bytes, int8=10000 bytes plus metadata. If a 64x64 grayscale FP32 image enters the model, input alone costs 16384 bytes. First test? Known vectors and numerical equivalence before real sensors. Why retain classes 0/1 and measure p? Classes can match despite rising numerical error; p reveals divergence before crossing threshold. The next project uses the ESP32 as actuator and runs the language model on PC."
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "Projeto final: assistente residencial local",
+      "Capstone: local home automation assistant",
+      [
+        [
+          "Arquitetura e limites do modelo",
+          "Architecture and model limits",
+          [
+            [
+              "O que será construído",
+              "What will be built",
+              "Um assistente de automação residencial offline interpreta frases em português e produz um token de ação entre ON, OFF, STATUS e UNKNOWN. O computador executa Go, treinamento e inferência. O ESP32 recebe apenas comandos ASCII definidos e controla o LED integrado. O modelo não escreve comandos de sistema, não decide pinagem e não informa estado físico sem confirmação serial. O firmware confirma estado lógico de saída, não prova luz visível por sensor. Comece com texto e simulador, depois USB. Não é necessário microfone, câmera, GPU ou biblioteca externa. Voz e API REST são extensões propostas, não implementadas nesta versão. O pequeno decoder prevê uma classe de ação; não é um LLM de conversação livre.",
+              "An offline home automation assistant interprets Portuguese sentences and produces one action token among ON, OFF, STATUS and UNKNOWN. The computer runs Go, training and inference. ESP32 receives only defined ASCII commands and controls the onboard LED. The model does not write system commands, choose pins or report physical state without serial confirmation. Firmware confirms logical output state, not visible light via a sensor. Start with text and simulator, then USB. No microphone, camera, GPU or external library is needed. Voice and REST API are proposed extensions, not implemented in this version. The small decoder predicts an action class; it is not a free-conversation LLM."
+            ],
+            [
+              "!diagram",
+              "!diagram",
+              "Frase | Tokenizador e Transformer | Validação | USB / ESP32",
+              "Prompt | Tokenizer and Transformer | Validation | USB / ESP32"
+            ],
+            [
+              "Do dataset à inferência",
+              "From dataset to inference",
+              "O código usa normalização de caixa e acentos, IDs por palavra, UNK=0 e SEP=1, comprimento máximo 16 incluindo SEP. O corpus sintético combina verbos, objetos e prefixos em português. O teste de dez frases é excluído por string normalizada exata, mas famílias de templates são compartilhadas; não é benchmark independente. Embeddings de largura d=8, posição aprendida P e uma cabeça de atenção; consulta apenas no SEP final, que pode atender a todos os tokens anteriores e a si. Residual, FFN ReLU com h=12 e projeção W para quatro logits completam o bloco. Sem biases/LayerNorm, o número de parâmetros é 8V+128+4*64+2*8*12+8*4=8V+608. Todas as matrizes são treinadas com backward analítico e SGD.",
+              "The code uses case/accent normalization, word IDs, UNK=0 and SEP=1, maximum length 16 including SEP. Synthetic corpus combines verbs, objects and prefixes in Portuguese. The ten test sentences are excluded by exact normalized string, but template families are shared; this is not an independent benchmark. Width-d=8 embeddings, learned position P and one attention head; query only at final SEP, which attends all preceding tokens and itself. Residual, h=12 ReLU FFN and projection W to four logits complete the block. Without biases/LayerNorm, parameter count is 8V+128+4*64+2*8*12+8*4=8V+608. All matrices train with analytic backward and SGD."
+            ],
+            [
+              "Exemplo e analogia",
+              "Example and analogy",
+              "Texto 'acenda a luz' vira IDs [id(acenda),id(a),id(luz),1]. Para logits hipotéticos [4,0,-1,-2], softmax de ON=exp(4)/(exp(4)+1+exp(-1)+exp(-2))~=0.973. A classe é candidata, não autorização. A camada de política verifica alvo, negação, verbos conflitantes e confiança; só depois comunica ação. Analogia: um atendente interpreta pedido e um controlador independente verifica se a operação é permitida; o atendente nunca liga fios diretamente.",
+              "Text 'acenda a luz' becomes IDs [id(acenda),id(a),id(luz),1]. For hypothetical logits [4,0,-1,-2], softmax ON=exp(4)/(exp(4)+1+exp(-1)+exp(-2))~=0.973. The class is a candidate, not authorization. A policy layer checks target, negation, conflicting verbs and confidence; only then does it communicate action. Analogy: an attendant interprets a request and an independent controller checks whether the operation is permitted; the attendant never connects wires directly."
+            ]
+          ]
+        ],
+        [
+          "Execução do laboratório 14",
+          "Running Lab 14",
+          [
+            [
+              "Treine e avalie no computador",
+              "Train and evaluate on the computer",
+              "Na raiz do repositório, execute os comandos abaixo. O primeiro faz testes locais: verificação numérica de gradientes, igualdade de probabilidades após salvar/carregar JSON e estados do simulador. O segundo cria pesos novos com semente reproduzível; o terceiro avalia sem treinar. O último abre CLI usando simulador por padrão. Digite frases em português e encerre com Ctrl-D. Treino usa 250 épocas e SGD com clipping por componente. Durante o desenvolvimento, loss caiu de 1.34256 para 0.00003, modelo bruto acertou 9/10 e pipeline com regras 10/10. O teste foi consultado durante desenvolvimento; use novos exemplos independentes antes de afirmar desempenho. Confidence não é calibração.",
+              "At repository root, run the commands below. The first runs local tests: numerical gradient checking, equality of probabilities after JSON save/load and simulator states. The second creates new weights with a reproducible seed; the third evaluates without training. The last opens CLI with simulator by default. Type Portuguese sentences and exit with Ctrl-D. Training uses 250 epochs and SGD with componentwise clipping. During development, loss fell from 1.34256 to 0.00003, raw model got 9/10 and guarded pipeline 10/10. The test was consulted during development; use new independent examples before making performance claims. Confidence is not calibration."
+            ],
+            [
+              "!code",
+              "!code",
+              "go test ./labs/14_local_assistant\ngo run ./labs/14_local_assistant -mode train -model /tmp/assistant.json\ngo run ./labs/14_local_assistant -mode eval -model /tmp/assistant.json\ngo run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json",
+              "go test ./labs/14_local_assistant\ngo run ./labs/14_local_assistant -mode train -model /tmp/assistant.json\ngo run ./labs/14_local_assistant -mode eval -model /tmp/assistant.json\ngo run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json"
+            ],
+            [
+              "Transcrição de demonstração",
+              "Demonstration transcript",
+              "Digite 'acenda a luz' -> ON / STATE ON. Em seguida 'qual o estado da lampada' -> STATUS / STATE ON. Digite 'apague a luz' -> OFF / STATE OFF. 'nao ligue a luz' -> UNKNOWN, sem ação. As quatro entradas demonstram interpretação, consulta, controle e rejeição no simulador. Teste frases novas, como ordem invertida, condição, dupla negação, comandos mistos e palavras fora do vocabulário; registre falhas e não treine nos exemplos reservados. A classificação de uma frase ambígua não deve causar ação; as regras atuais são limitadas e não cobrem toda semântica.",
+              "Type 'acenda a luz' -> ON / STATE ON. Then 'qual o estado da lampada' -> STATUS / STATE ON. Type 'apague a luz' -> OFF / STATE OFF. 'nao ligue a luz' -> UNKNOWN, no action. These four inputs demonstrate interpretation, querying, control and rejection in the simulator. Test new phrases, such as inverted order, conditional requests, double negation, mixed commands and out-of-vocabulary words; record failures and do not train on held-out examples. Ambiguous classification should not cause action; current rules are limited and do not cover all semantics."
+            ],
+            [
+              "Compare com baseline",
+              "Compare with a baseline",
+              "Implemente bag-of-words com contagens de tokens e regressão softmax. Use o mesmo corpus, splits e política de rejeição. Reporte raw vs guarded, matriz por classe e erros de ação indevida separados de UNKNOWN. Compare treinamento, parâmetros, latência. Se baseline for tão bom, o Transformer ainda tem valor educacional, mas não se justifica como arquitetura de produção para quatro ações. Para avaliação independente, peça a outra pessoa criar frases sem ver templates e preserve-as para teste final.",
+              "Implement bag-of-words with token counts and softmax regression. Use the same corpus, splits and rejection policy. Report raw vs guarded results, per-class confusion matrix and incorrect actuation errors separately from UNKNOWN. Compare training, parameter count and latency. If baseline performs equally well, the Transformer still has educational value, but is not justified as production architecture for four actions. For independent evaluation, ask another person to create phrases without seeing templates and reserve them for final test."
+            ]
+          ]
+        ],
+        [
+          "Integração física, segurança e evolução",
+          "Physical integration, safety and evolution",
+          [
+            [
+              "Grave e conecte o dispositivo",
+              "Upload and connect device",
+              "Abra firmware/14_local_assistant/14_local_assistant.ino na Arduino IDE. Configure LED_PIN e ACTIVE_LOW conforme placa; mantenha apenas LED onboard, sem cargas externas. Grave usando procedimento do Lab 01. No Serial Monitor 115200 baud com newline, envie ON, STATUS, OFF: aguarde STATE ON, STATE ON, STATE OFF. Envie INVALID; resposta ERR COMMAND. Feche Serial Monitor, detecte a porta e execute o comando de chat abaixo (troque /dev/ttyUSB0). Go usa stty no Ubuntu para 115200 8N1 raw e protocolo de linha. Se não houver confirmação ou desconectar, interrompa o programa e diagnostique; não presuma estado. O teste físico não foi realizado nesta edição.",
+              "Open firmware/14_local_assistant/14_local_assistant.ino in Arduino IDE. Configure LED_PIN and ACTIVE_LOW for the board; use only onboard LED with no external loads. Upload using Lab 01 procedure. In Serial Monitor at 115200 baud with newline, send ON, STATUS, OFF: expect STATE ON, STATE ON, STATE OFF. Send INVALID; expect ERR COMMAND. Close Serial Monitor, detect the port and execute chat command below (replace /dev/ttyUSB0). Go uses stty on Ubuntu for 115200 8N1 raw and line protocol. If confirmation fails or device disconnects, stop program and diagnose; do not assume state. Physical testing was not performed in this edition."
+            ],
+            [
+              "!code",
+              "!code",
+              "ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null\ngo run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json -port \\\n  /dev/ttyUSB0",
+              "ls /dev/ttyUSB* /dev/ttyACM* 2>/dev/null\ngo run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json -port \\\n  /dev/ttyUSB0"
+            ],
+            [
+              "Arquitetura para evoluir",
+              "Architecture for evolution",
+              "Proposta futura: ASR ou KWS local -> texto -> modelo -> intenção estruturada -> validador -> adaptador de dispositivo. API local separa interface de inferência; interface de texto pode ser uma página local. Para vários dispositivos, adicione esquema com action, target, parâmetros e validação de tipos; use allowlist de IDs, autorização, confirmação para ações de impacto e estado confirmado pelo dispositivo. O firmware só aceita três comandos e rejeita linhas longas. Não conecte lâmpadas de rede, motores, fechaduras ou aquecedores a esse protótipo; hardware de automação real requer interfaces apropriadas, intertravamentos e projeto elétrico seguro. Reconhecimento de voz precisa dados ou modelo de fala separado; não confunda microfone com tokenizador textual.",
+              "Future proposal: local ASR or KWS -> text -> model -> structured intent -> validator -> device adapter. A local API separates UI from inference; text interface can be a local page. For multiple devices, add a schema with action, target, parameters and type checks; use allowed IDs, authorization, confirmation for impactful actions and device-confirmed state. Firmware accepts only three commands and rejects long lines. Do not connect mains lamps, motors, locks or heaters to this prototype; real automation needs suitable interfaces, interlocks and safe electrical design. Speech recognition needs data or a separate speech model; do not confuse microphone with text tokenizer."
+            ],
+            [
+              "Revisão final e critério de conclusão",
+              "Final review and completion criterion",
+              "Documente: shapes e parâmetros, gradient check, seed, perda, matriz de confusão bruta e com política, checksum do checkpoint, latência, firmware, porta e estado observado. Explique por que weights.h é inferência embarcada no Lab 12, enquanto no Lab 14 pesos ficam no PC. O projeto se conclui quando o estudante reproduz treino, recarrega pesos, testa entradas inéditas, confirma estado simulado e depois valida os comandos na placa real. Se o modelo errar, volte ao dataset, métricas e gradiente; não esconda falhas. A inteligência construída é especializada e reproduzível, não um substituto de assistentes gerais.",
+              "Document: shapes and parameters, gradient check, seed, loss, raw and guarded confusion matrices, checkpoint checksum, latency, firmware, port and observed state. Explain why weights.h is embedded inference in Lab 12, while in Lab 14 weights remain on PC. The project is complete when the learner reproduces training, reloads weights, tests unseen inputs, verifies simulated state and then validates commands on the real board. If the model errs, revisit dataset, metrics and gradient; do not hide failures. The intelligence built is specialized and reproducible, not a replacement for general assistants."
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "references": [
+    [
+      "1",
+      "Espressif. ESP32 chip series comparison and hardware specifications.",
+      "https://docs.espressif.com/projects/esp-idf/en/v5.0.2/esp32/hw-reference/chip-series-comparison.html"
+    ],
+    [
+      "2",
+      "Espressif. Establish Serial Connection with ESP32; Arduino-ESP32 installation.",
+      "https://docs.espressif.com/projects/esp-idf/en/stable/esp32/get-started/establish-serial-connection.html",
+      "https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html"
+    ],
+    [
+      "3",
+      "Arduino Help Center. Fix port access on Linux.",
+      "https://support.arduino.cc/hc/en-us/articles/360016495679-Fix-port-access-on-Linux"
+    ],
+    [
+      "4",
+      "Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016. Ch. 2-9.",
+      "https://www.deeplearningbook.org/"
+    ],
+    [
+      "5",
+      "Stanford CS229. Machine Learning: lecture notes and course materials.",
+      "https://see.stanford.edu/Course/CS229"
+    ],
+    [
+      "6",
+      "Kingma, D. P.; Ba, J. Adam: A Method for Stochastic Optimization. 2014/2015.",
+      "https://arxiv.org/abs/1412.6980"
+    ],
+    [
+      "7",
+      "Sennrich, R.; Haddow, B.; Birch, A. Neural Machine Translation of Rare Words with Subword Units. 2016.",
+      "https://arxiv.org/abs/1508.07909"
+    ],
+    [
+      "8",
+      "Vaswani, A. et al. Attention Is All You Need. NeurIPS, 2017.",
+      "https://arxiv.org/abs/1706.03762"
+    ],
+    [
+      "9",
+      "Hoffmann, J. et al. Training Compute-Optimal Large Language Models. 2022.",
+      "https://arxiv.org/abs/2203.15556"
+    ],
+    [
+      "10",
+      "Warden, P. Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition. 2018.",
+      "https://arxiv.org/abs/1804.03209"
+    ],
+    [
+      "11",
+      "Jacob, B. et al. Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference. CVPR, 2018.",
+      "https://arxiv.org/abs/1712.05877"
+    ],
+    [
+      "12",
+      "Espressif. ESP-DSP and ESP-DL quantization documentation.",
+      "https://docs.espressif.com/projects/esp-dsp/en/latest/esp32/index.html",
+      "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html"
+    ],
+    [
+      "13",
+      "Williams, S.; Waterman, A.; Patterson, D. Roofline: An Insightful Visual Performance Model. 2009.",
+      "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-134.html"
+    ],
+    [
+      "14",
+      "The Go Project. Download and install; language documentation.",
+      "https://go.dev/doc/install",
+      "https://go.dev/doc/"
+    ]
+  ]
+}
