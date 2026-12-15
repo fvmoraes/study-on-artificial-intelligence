@@ -32,4 +32,4 @@ XOR and the Transformer are tiny demonstrations, not evidence of generalization.
 
 ## License
 
-No license has been selected by the repository owner yet.
+Licensed under the [Apache License, Version 2.0](LICENSE).
