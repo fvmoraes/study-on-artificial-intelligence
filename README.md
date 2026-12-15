@@ -21,6 +21,7 @@ Install Go 1.22 or newer from https://go.dev/doc/install (or a suitable distro p
 | 11 | Symmetric weight quantization | `go run ./labs/11_quantization` |
 | 12 | Embedded XOR inference | Open `firmware/12_inference/12_inference.ino` |
 | 13 | Windowed DFT and tone classifier | `go run ./labs/13_audio` |
+| 14 | Local home automation assistant | `go run ./labs/14_local_assistant -mode train -model /tmp/assistant.json` |
 
 ## Repository layout
 

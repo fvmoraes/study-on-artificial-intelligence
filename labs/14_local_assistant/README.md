@@ -1,62 +1,49 @@
-# Lab 14 — Local language assistant
+# Lab 14 — Local AI home automation assistant
 
-## Goal
+This is a small trainable causal attention model in Go with analytic backpropagation, learned token and position embeddings, residual connections and a feed-forward network. It predicts one of four action tokens (ON, OFF, STATUS, UNKNOWN), rather than generating free-form answers. The ESP32 runs only the bounded actuator protocol; this lab does not put the language model on the microcontroller.
 
-Build a small, locally trained language model in Go that interprets natural-language commands in Portuguese and controls an ESP32 over USB serial. This is the final integration exercise, not a general-purpose LLM. No cloud inference, third-party model, external sensors or CI pipeline are required.
+## Run on Ubuntu
 
-## Architecture
+From the repository root, with Go 1.22+ installed:
 
-```text
-Typed prompt -> tokenizer -> causal attention model -> action token
-                                                    |
-                                             validation layer
-                                                    |
-                                             USB serial (115200)
-                                                    |
-                                           ESP32 onboard LED
-                                                    |
-                                     acknowledged state -> response
+```bash
+go test ./labs/14_local_assistant
+go run ./labs/14_local_assistant -mode train -model /tmp/assistant.json
+go run ./labs/14_local_assistant -mode eval -model /tmp/assistant.json
+go run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json
 ```
 
-The Go host trains and runs the model. The microcontroller executes a small, deterministic command protocol and reports its state. The model must never produce arbitrary shell or serial commands.
+Try:
+```text
+acenda a luz
+a luz esta ligada
+apague a luz
+nao acenda a luz
+```
+Expected: ON, STATUS, OFF and UNKNOWN. The default device is a stateful simulator. Ctrl-D exits.
 
-## Learning sequence
+The corpus is synthetic Portuguese text. The ten held-out examples are excluded by normalized exact string; paraphrase templates are shared, so this is only a small smoke test, not an independent benchmark. The rules reject selected negation, conflicting verbs, unrelated targets and low confidence. A high softmax value does not establish correctness. Keep the output limited to a low-voltage onboard LED.
 
-1. Create a labeled Portuguese corpus of paraphrases, negatives and ambiguous requests. Normalize case and accents consistently. Reserve paraphrase families for evaluation before training; never train on the held-out set.
-2. Build a vocabulary with unknown, padding and separator tokens and four output tokens: ON, OFF, STATUS, UNKNOWN. Tokenize and pad/truncate prompts with an explicit mask.
-3. Extend Lab 10 into a small causal decoder: embeddings, positional information, scaled dot-product attention, residual paths and output projection. Train with cross-entropy for next-token prediction of the action token. Start with a tiny architecture, use numerical gradient checks on a tiny subset, then implement analytic backpropagation or an explicit reverse-mode engine for practical training. Report seed, architecture, parameter count, loss and runtime.
-4. Compare with a bag-of-words baseline; report held-out accuracy, per-class precision/recall and a confusion matrix. Reject low-confidence or unknown requests; calibrate thresholds on validation data rather than the final test set. Include negation, unrelated requests and ambiguous or conflicting commands. A toy model cannot guarantee semantic understanding.
-5. Save and reload weights, vocabulary and architecture metadata. Verify predictions match after loading. Measure model size and inference latency.
-6. Build a serial simulator first, then connect the ESP32 using a USB data cable on Ubuntu. Identify the actual device (e.g. /dev/ttyUSB0 or /dev/ttyACM0); configure 115200 baud, 8N1, and close other serial monitors. Use an allowlist of exact protocol messages and handle timeouts and unexpected responses.
-7. Implement an ESP32 sketch accepting only ON, OFF and STATUS followed by a newline, with bounded input and explicit acknowledgements. Configure the onboard LED pin and polarity for the actual board (GPIO2 is common but not guaranteed). Keep external mains-powered devices out of this lab.
-8. Present a local CLI and optional loopback-only REST API. Responses about hardware state must be based on the last successful device acknowledgement, not invented by the model. Start with deterministic response templates; optional autoregressive text generation is a separate extension. Voice input is optional and needs a speech recognition component; it is not supplied by the text model itself.
+## Real hardware
 
-## Example interactions
+1. Connect the ESP32 with a USB data cable. Verify the actual board LED pin and polarity. No mains wiring or relay.
+2. Upload firmware/14_local_assistant/14_local_assistant.ino using Arduino IDE 2, ESP32 Dev Module if appropriate, then use the serial monitor (115200 baud, newline) to verify ON, STATUS and OFF.
+3. Close the serial monitor. Run ls /dev/ttyUSB* /dev/ttyACM* before and after plugging in. If permission is denied, run sudo usermod -aG dialout "$USER", log out and in, and check groups. Replace the example port below with the detected device.
+4. Run:
+```bash
+go run ./labs/14_local_assistant -mode chat -model /tmp/assistant.json -port /dev/ttyUSB0
+```
 
-| Typed input | Expected action |
-| --- | --- |
-| acenda a luz | ON |
-| desligue a lâmpada | OFF |
-| a luz está ligada? | STATUS |
-| qual é a capital do Brasil? | UNKNOWN |
-| não acenda a luz | UNKNOWN (no actuation) |
-| ligue e desligue a luz | UNKNOWN (no actuation) |
+State replies reflect the firmware's logical GPIO state, not independent optical sensing. If the board disconnects or a timeout occurs, exit and reconnect rather than assuming an action succeeded. Real board testing remains pending.
 
-These are expected behaviors, not measured results. Use different paraphrases in the final test set. A small model may fail, especially on negation or unfamiliar phrasing; the evaluation must report failures honestly.
+## Mathematics and experiments
 
-## Acceptance checklist
+With embedding width d=8, feed-forward width h=12 and maximum sequence length 16, each input token receives a learned position vector. The final separator query attends to every preceding token and itself. The residual path passes the final input and attention output to a two-matrix ReLU FFN; the final matrix yields four logits. There are 8V + 608 trainable scalars for vocabulary size V. The softmax-cross-entropy gradient is p minus the one-hot target. The attention softmax gradient for score i is a_i times (da_i minus the weighted sum of da). Every matrix and embedding is updated with SGD; test one gradient per tensor by central finite differences. Save/load verifies identical probabilities. Compare raw predictions with guarded predictions and keep an untouched, independently authored evaluation corpus for any subsequent claims.
 
-- [ ] Training and inference run offline using Go.
-- [ ] Model checkpoint reload gives equivalent predictions.
-- [ ] Held-out paraphrases and rejection tests are reported against a baseline.
-- [ ] Invalid or uncertain predictions do not actuate the device.
-- [ ] Serial simulator passes protocol and timeout tests.
-- [ ] Physical ESP32 acknowledges all allowed commands; LED pin and polarity verified.
-- [ ] CLI returns actual device state or an explicit error.
-- [ ] Optional local API and voice extension documented separately.
+## Observed local reference run
 
-## Planned deliverables
+Training loss: 1.34256 at epoch 0; 0.00003 at epoch 249. Raw model 9/10 and guarded pipeline 10/10 on the small held-out set. Go tests cover numerical gradients, checkpoint round-trip and simulated device. Results were obtained during development on Go 1.23.2. Re-run locally; firmware was not physically tested.
 
-Training corpus and split, Go trainer and inference CLI, automated local tests, checkpoint format, simulator, ESP32 firmware, and matching Portuguese and English handbook sections. Code and comments will be in English under the repository's Apache-2.0 license.
+## Extensions
 
-Status: design specification only. Implementation, tests and both handbook editions are pending.
+Add independently authored paraphrases, calibrated validation thresholds and a bag-of-words baseline before claiming generalization. Add a localhost API and a speech-to-text component separately; voice input and free-form autoregressive generation are not implemented in this lab. No CI or external model is required.
