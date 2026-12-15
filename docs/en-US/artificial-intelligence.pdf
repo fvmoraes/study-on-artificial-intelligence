@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R /PageLayout /SinglePage /Lang (en-US) >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 43 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R 65 0 R 67 0 R 69 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 89 0 R 91 0 R] >>
+<< /Type /Pages /Count 61 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R 55 0 R 57 0 R 59 0 R 61 0 R 63 0 R 65 0 R 67 0 R 69 0 R 71 0 R 73 0 R 75 0 R 77 0 R 79 0 R 81 0 R 83 0 R 85 0 R 87 0 R 89 0 R 91 0 R 93 0 R 95 0 R 97 0 R 99 0 R 101 0 R 103 0 R 105 0 R 107 0 R 109 0 R 111 0 R 113 0 R 115 0 R 117 0 R 119 0 R 121 0 R 123 0 R 125 0 R 127 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 1594 >>
+<< /Length 1593 >>
 stream
 0.065 0.13 0.22 rg 0 0 595.28 841.89 re f
 0.02 0.44 0.46 rg 0 828.89 595.28 13 re f
@@ -45,7 +45,7 @@ BT /F1 17 Tf 0.77 0.86 0.9 rg 1 0 0 1 47 496.89 Tm (embedded inference with Go a
 BT /F2 11 Tf 1 1 1 rg 1 0 0 1 289 194 Tm (GO) Tj ET
 BT /F2 11 Tf 1 1 1 rg 1 0 0 1 405 194 Tm (ESP32) Tj ET
 0.27 0.43 0.49 RG 0.7 w 47 110 m 548.28 110 l S
-BT /F2 10 Tf 0.61 0.88 0.86 rg 1 0 0 1 47 82 Tm (INTERMEDIATE TO ADVANCED) Tj ET
+BT /F2 10 Tf 0.61 0.88 0.86 rg 1 0 0 1 47 82 Tm (FOUNDATIONS TO ADVANCED) Tj ET
 BT /F1 11 Tf 1 1 1 rg 1 0 0 1 47 58 Tm (18 chapters  /  14 labs  /  English edition) Tj ET
 endstream
 endobj
@@ -53,7 +53,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 4891 >>
+<< /Length 4892 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (NAVIGATION) Tj ET
@@ -65,63 +65,63 @@ BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 709.89 Tm (ESP32 and Ubuntu environmen
 BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 709.89 Tm (4) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 679.89 Tm (02) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 679.89 Tm (Computational mathematics) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 679.89 Tm (6) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 679.89 Tm (7) Tj ET
 0.93 0.96 0.96 rg 47 641.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 649.89 Tm (03) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 649.89 Tm (Machine learning and regression) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 531.61 649.89 Tm (8) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 649.89 Tm (10) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 619.89 Tm (04) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 619.89 Tm (Classification and metrics) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 619.89 Tm (10) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 619.89 Tm (13) Tj ET
 0.93 0.96 0.96 rg 47 581.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 589.89 Tm (05) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 589.89 Tm (Neural networks and backpropagation) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 589.89 Tm (12) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 589.89 Tm (16) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 559.89 Tm (06) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 559.89 Tm (Deep learning and optimization) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 559.89 Tm (14) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 559.89 Tm (19) Tj ET
 0.93 0.96 0.96 rg 47 521.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 529.89 Tm (07) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 529.89 Tm (Signals, sampling and convolution) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 529.89 Tm (16) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 529.89 Tm (22) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 499.89 Tm (08) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 499.89 Tm (TinyML and gesture recognition) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 499.89 Tm (18) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 499.89 Tm (25) Tj ET
 0.93 0.96 0.96 rg 47 461.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 469.89 Tm (09) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 469.89 Tm (Computer vision) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 469.89 Tm (20) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 469.89 Tm (28) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 439.89 Tm (10) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 439.89 Tm (Anomaly detection) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 439.89 Tm (22) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 439.89 Tm (31) Tj ET
 0.93 0.96 0.96 rg 47 401.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 409.89 Tm (11) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 409.89 Tm (Audio and speech recognition) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 409.89 Tm (24) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 409.89 Tm (34) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 379.89 Tm (12) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 379.89 Tm (NLP, tokenization and embeddings) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 379.89 Tm (26) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 379.89 Tm (37) Tj ET
 0.93 0.96 0.96 rg 47 341.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 349.89 Tm (13) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 349.89 Tm (Transformers: attention and architecture) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 349.89 Tm (28) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 349.89 Tm (40) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 319.89 Tm (14) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 319.89 Tm (Training language models) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 319.89 Tm (31) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 319.89 Tm (44) Tj ET
 0.93 0.96 0.96 rg 47 281.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 289.89 Tm (15) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 289.89 Tm (Inference and execution engineering) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 289.89 Tm (33) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 289.89 Tm (47) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 259.89 Tm (16) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 259.89 Tm (Quantization and AI hardware) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 259.89 Tm (35) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 259.89 Tm (50) Tj ET
 0.93 0.96 0.96 rg 47 221.89 501.28 27 re f
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 229.89 Tm (17) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 229.89 Tm (TinyML: inference on ESP32) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 229.89 Tm (37) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 229.89 Tm (53) Tj ET
 BT /F2 11 Tf 0.02 0.44 0.46 rg 1 0 0 1 56 199.89 Tm (18) Tj ET
 BT /F1 12 Tf 0.12 0.18 0.24 rg 1 0 0 1 92 199.89 Tm (Capstone: local home automation assistant) Tj ET
-BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 199.89 Tm (39) Tj ET
+BT /F2 12 Tf 0.065 0.13 0.22 rg 1 0 0 1 524.94 199.89 Tm (56) Tj ET
 BT /F1 10.5 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 161.89 Tm (Appendices: lab map and references.) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
@@ -132,7 +132,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
 endobj
 10 0 obj
-<< /Length 3298 >>
+<< /Length 3359 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (ORIENTATION) Tj ET
@@ -148,11 +148,11 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (material assumes no elec
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (USB data cable. Initial examples use the Go standard library. Initial installation may require internet;) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (lab training and inference work offline. No GPU required.) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Study method) Tj ET
-BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (For each chapter, first derive formulas on paper, then reproduce the numerical example, run the) Tj ET
-BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (indicated lab and change one variable at a time. Record hypothesis, seed, data, parameters, metrics) Tj ET
-BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (and failures. Solve reviews before reading the answer. Use numbered references to deepen) Tj ET
-BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (definitions, architecture and limitations. Allow roughly 8 to 12 weeks depending on availability; this is a) Tj ET
-BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (suggestion, not a validated duration.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (For each chapter, begin with the intuitive explanation, analogy and guided exercise. Then derive) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (formulas on paper, reproduce the numerical example, run the indicated lab and change one variable at) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (a time. Record hypothesis, seed, data, parameters, metrics and failures. Solve reviews before reading) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (the answer. Use numbered references to deepen definitions, architecture and limitations. Allow) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (roughly 8 to 12 weeks depending on availability; this is a suggestion, not a validated duration.) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 500.29 Tm (Final deliverable) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (Two projects complement one another: an XOR network trained in Go and executed on ESP32 \(Lab) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (12\), and a small language decoder trained in Go that controls ESP32's LED over USB \(Lab 14\).) Tj ET
@@ -168,16 +168,52 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
 endobj
 12 0 obj
-<< /Length 4447 >>
+<< /Length 3317 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 01  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (ESP32 and Ubuntu environment) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (From board to communication) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (04) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An ESP32 is a small computer that executes a program stored in its memory. It does not need a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (desktop operating system to blink an LED or read a sensor. The Ubuntu computer edits and compiles) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (the program and sends it over USB. After flashing, the board executes firmware; the serial monitor) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (merely lets you observe or send messages. First identify the board, then install the tools, upload a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (minimal program and verify output. Do not connect external components yet.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 589.89 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (Imagine a workshop: the PC is the designer, firmware is the work manual delivered to the workshop,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (and the ESP32 is the worker carrying it out. A GPIO pin is an electrical input or output; UART is the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (counter through which messages arrive. A charge-only cable is like a delivery without a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (communication channel.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 500.29 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (Inspect the USB connector, metal module and BOOT/EN buttons if present. On Ubuntu, run lsusb) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (before and after connecting the board. Identify the new interface rather than guessing the port. Predict) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (the result: an alternating HIGH/LOW message every second. If the port appears but the LED does not) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 437.09 Tm (blink, the problem may be pin selection, not upload.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 410.69 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (You are ready for the technical stage when you distinguish 5 V supply, 3.3 V logic, flash and SRAM,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 378.29 Tm (and can explain why firmware is not the same as the host Go program. Next, configure the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 362.89 Tm (environment, flash and debug the first application.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 4461 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 01  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (ESP32 and Ubuntu environment) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: From board to communication) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (05) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Architecture and power) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (The classic ESP32 integrates a 32-bit Xtensa LX6 processor, Wi-Fi, Bluetooth, GPIOs, UART, ADC) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (and other peripherals. The family typically offers up to 240 MHz and 520 KiB of total SRAM; free RAM) Tj ET
@@ -220,20 +256,20 @@ BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 345.77 347.49 Tm (ESP32) Tj ET
 BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 462.64 347.49 Tm (GPIO / LED) Tj ET
 endstream
 endobj
-13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
 endobj
-14 0 obj
-<< /Length 4088 >>
+16 0 obj
+<< /Length 4098 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 01  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 01  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (ESP32 and Ubuntu environment) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Lab 01: first upload) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Lab 01: first upload) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (05) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (06) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Step-by-step installation) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Download Arduino IDE 2 from arduino.cc/en/software. On Ubuntu, use the appropriate Linux package;) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (for an AppImage, make the file executable and open it \(the FUSE library may be required\). Under) Tj ET
@@ -266,20 +302,55 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 286.29 Tm (go.dev/doc/install and c
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 270.89 Tm (not depend on AI libraries.) Tj ET
 endstream
 endobj
-15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
 endobj
-16 0 obj
-<< /Length 3436 >>
+18 0 obj
+<< /Length 3103 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 02  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computational mathematics) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Vectors, matrices and tensors) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (06) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (07) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (AI mathematics transforms information into organized numbers. A temperature is a scalar; three) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (sensor readings form a vector; repeated readings of three sensors form a matrix. A function) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (transforms those numbers and a derivative tells how its output changes when an input changes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (slightly. You need not memorize every formula: track the numbers going in, their dimensions and the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (numbers coming out.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 589.89 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (A grade spreadsheet has students in rows and subjects in columns. A weight vector describes each) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (subject's importance. Multiplying each grade by its weight and adding gives a final grade: this is the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (dot product. A gradient is like an indication of how much the final grade changes as each weight is) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 526.69 Tm (adjusted.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 500.29 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (On paper, use x=[2,4] and w=[0.5,0.25]. Multiply pairs: 1 and 1; sum to obtain 2. Add bias 0.5 to get) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (2.5. Increasing only w[0] by 0.1 increases output by 0.2. Repeat in Go using two arrays; also test) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (unequal lengths to see why shape validation matters.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 426.09 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (Now generalize from one vector to a batch and from one change to the gradient of a loss. At the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (intermediate stage derive matrix operations; in the deeper stage compare analytic and numerical) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 378.29 Tm (derivatives, probabilities, entropy and floating-point stability.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 3450 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 02  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computational mathematics) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Vectors, matrices and tensors) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (08) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Operations and shapes) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An observation x with d features is a vector. A batch of B observations forms X of shape B by d. An) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (affine map Y = XW + b uses W of shape d by m and a length-m bias; b is broadcast rather than) Tj ET
@@ -306,20 +377,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 365.29 Tm (16x8 and 4096. If dL/dY 
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 349.89 Tm (generalizing.) Tj ET
 endstream
 endobj
-17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
 endobj
-18 0 obj
-<< /Length 4129 >>
+22 0 obj
+<< /Length 4139 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 02  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 02  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computational mathematics) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Calculus, probability and stability) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Calculus, probability and stability) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (07) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (09) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Gradients and finite differences) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (The gradient collects partial derivatives and points toward the steepest local increase. For) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (f\(w\)=\(2w-3\)^2, f'\(w\)=4\(2w-3\). At w=1, f'=-4: with rate 0.1, the descent step is w'=1-0.1*\(-4\)=1.4; f) Tj ET
@@ -352,20 +423,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 281.09 Tm (gradients? Active and in
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 265.69 Tm (storage capacity is not throughput. [4,5]) Tj ET
 endstream
 endobj
-19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
 endobj
-20 0 obj
-<< /Length 3533 >>
+24 0 obj
+<< /Length 3021 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 03  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Machine learning and regression) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (From hypothesis to risk) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (08) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (10) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Machine learning fits a model to examples instead of manually programming each response.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (Regression predicts a continuous number such as temperature or consumption. An initial model may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (be wrong; measure the difference between prediction and target, calculate an adjustment direction) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (and repeat. Training fits parameters; inference uses those fitted parameters. Low error on familiar data) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 616.29 Tm (does not guarantee the model works tomorrow.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 589.89 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (Imagine a ruler over dots on a graph. Rotate and shift it to reduce distances to the dots. Its slope is the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (weight, starting height is the bias, and mean squared distance is the loss. Learning means finding a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (useful ruler position, not memorizing each dot.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Use pairs \(0,1\), \(1,3\), \(2,5\). Try yhat=x+1: predictions 1,2,3; errors 0,-1,-2; MSE=5/3. Try yhat=2x+1:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (MSE=0. Hold out x=3 for testing; prediction=7. This example is perfect by construction and does not) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (represent real noise. Then run Lab 03 and track the weights.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (The next step replaces manual trial with gradients using chapter 2. Derive least squares, choose) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (learning rates and split training, validation and test. Advanced material discusses rank, conditioning,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (regularization and bias-variance.) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 3547 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 03  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Machine learning and regression) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: From hypothesis to risk) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (11) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Learning formulation) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (In supervised learning we have examples \(x,y\) and choose a family f_theta. Training minimizes) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (empirical risk: J\(theta\) = \(1/n\) sum L\(f_theta\(x_i\),y_i\) + lambda R\(theta\). The real objective is) Tj ET
@@ -390,20 +495,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm ([0.4,1.25,2.1,2.95], new
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (residuals. Analogy: adjust a ruler's slope and height to fit points without moving each point.) Tj ET
 endstream
 endobj
-21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
 endobj
-22 0 obj
-<< /Length 4292 >>
+28 0 obj
+<< /Length 4302 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 03  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 03  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Machine learning and regression) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Experiments and evaluation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Experiments and evaluation) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (09) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (12) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Realistic validation) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Split training, validation and test before transforming data. Fit normalization mean and standard) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (deviation only on training; reuse them elsewhere. For time series, preserve order; random splits may) Tj ET
@@ -435,20 +540,53 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 274.69 Tm (distribution participate
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 259.29 Tm (Before neural networks, confirm shapes and finite differences from the preceding chapter. [4,5]) Tj ET
 endstream
 endobj
-23 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 28 0 R >>
 endobj
-24 0 obj
-<< /Length 2995 >>
+30 0 obj
+<< /Length 2911 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 04  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Classification and metrics) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Probability, logits and decisions) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (10) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (13) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Classification chooses a category rather than estimating a continuous value. A fault detector can say) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (normal or anomalous. Rather than outputting a label directly, many classifiers compute a score,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (convert it into an estimated probability and apply a threshold. The threshold is an operational choice;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (the model and action policy are different things.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a spam filter. If too strict, it blocks legitimate messages; if permissive, it lets spam through. It) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (may have high overall accuracy yet fail on the cases that matter most. Precision measures alert) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (quality; recall measures how many actual cases were found.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (Among ten messages, three are spam. The model marks four as spam, two correctly. Thus TP=2,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (FP=2, FN=1 and TN=5. Accuracy=7/10, precision=2/4, recall=2/3. Raising the threshold may remove) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (some alerts, including true alerts. Build a 2x2 matrix and identify its axes before running Lab 04.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 456.89 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 439.89 Tm (Logistic regression combines chapter 2's affine map with sigmoid. Next derive binary loss and its) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (gradient, compare classes and thresholds, and study calibration and unequal-cost decisions. Do not) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (interpret every probability as calibrated confidence.) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 3009 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 04  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Classification and metrics) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Probability, logits and decisions) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (14) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Logistic model) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (For y in {0,1}, z=w^T x+b and p=sigmoid\(z\). The log-odds ln\(p/\(1-p\)\) is z; each unit of a feature raises) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (log-odds by w_i. Bernoulli likelihood is p^y\(1-p\)^\(1-y\). Its negative logarithm is L=-y ln p-\(1-y\)ln\(1-p\).) Tj ET
@@ -470,20 +608,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 428.09 Tm (by a single line. In the
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 412.69 Tm (boundaries representable.) Tj ET
 endstream
 endobj
-25 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 32 0 R >>
 endobj
-26 0 obj
-<< /Length 3663 >>
+34 0 obj
+<< /Length 3673 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 04  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 04  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Classification and metrics) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Confusion matrix and reliability) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Confusion matrix and reliability) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (11) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (15) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Derived metrics) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (For binary classification, TP=true positives, TN=true negatives, FP=false alarms, FN=missed) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (positives. Accuracy=\(TP+TN\)/N; precision=TP/\(TP+FP\); recall=TP/\(TP+FN\); F1=2TP/\(2TP+FP+FN\). If) Tj ET
@@ -510,20 +648,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 337.49 Tm (estimates a distribution
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 322.09 Tm (error such as MSE. [4,5]) Tj ET
 endstream
 endobj
-27 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 34 0 R >>
 endobj
-28 0 obj
-<< /Length 3373 >>
+36 0 obj
+<< /Length 3020 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 05  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Neural networks and backpropagation) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Nonlinear representation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (12) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (16) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A neural network is a composition of numerical operations with learned parameters. A neuron receives) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (numbers, multiplies by weights, adds a bias and applies an activation. A layer groups neurons; later) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (layers use their outputs. Prediction is the forward pass; backward computes each weight's contribution) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (to error. Updating weights is a separate step.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a factory with two stations: one identifies features of parts, another combines features to) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (decide whether a part passes. The stations need not have handwritten rules: during training, the final) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (result guides adjustment of each station. The analogy does not mean software neurons work like a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (biological brain.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Build a neuron with x=[1,2], w=[0.5,-0.25] and b=0.1. The sum is 0.5-0.5+0.1=0.1; ReLU returns 0.1,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (sigmoid about 0.525. Build another unit with different weights. Their two outputs form a new vector that) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (feeds the next layer. Write each step's shapes, then draw the XOR truth table.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (Why not stack only sums and products? Composed affine maps remain affine. Nonlinear activation) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (makes XOR representable. Next prove this limitation, calculate forward and backward using the chain) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (rule, and export Lab 05's nine parameters.) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 36 0 R >>
+endobj
+38 0 obj
+<< /Length 3387 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 05  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Neural networks and backpropagation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Nonlinear representation) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (17) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (From perceptron to MLP) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A perceptron applies a step decision to w^T x+b; the step is not usefully differentiable for SGD. A) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (neuron with sigmoid or ReLU is differentiable almost everywhere. A multilayer perceptron \(MLP\)) Tj ET
@@ -546,20 +718,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (10\(h1-h2\)-5, strong se
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (single gate cannot.) Tj ET
 endstream
 endobj
-29 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 28 0 R >>
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 38 0 R >>
 endobj
-30 0 obj
-<< /Length 3412 >>
+40 0 obj
+<< /Length 3422 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 05  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 05  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Neural networks and backpropagation) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Chain rule and training) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Chain rule and training) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (13) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (18) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Backward derivation) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (For h_j=sigmoid\(sum_i W_ji*x_i+b_j\), z=sum_j v_j*h_j+c and p=sigmoid\(z\), cross-entropy gives) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (delta=p-y. Thus dL/dv_j=delta*h_j; dL/dc=delta. The local hidden derivative is) Tj ET
@@ -584,20 +756,53 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (generalization? No: XOR 
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (have different distributions and domains. [4,5]) Tj ET
 endstream
 endobj
-31 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 30 0 R >>
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 40 0 R >>
 endobj
-32 0 obj
-<< /Length 3433 >>
+42 0 obj
+<< /Length 2896 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 06  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Deep learning and optimization) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Depth, initialization and gradients) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (14) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (19) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Deep learning uses networks with multiple layers of learned transformations. Increasing depth can) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (create richer representations but also makes training harder. The optimizer is the algorithm deciding) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (how to modify weights after receiving gradients. It does not change the learning objective; it changes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (the path taken to minimize it.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine descending a winding mountain road. Short steps are safe but slow; long ones may overshoot) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (a bend. Momentum uses the direction of previous steps. Adam adjusts steps per coordinate based on) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (gradient history. The road represents the loss surface, not necessarily a simple valley.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (Consider J\(w\)=w*w and w=4. The gradient is 8. At learning rate 0.1, w becomes 3.2 and J falls from) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (16 to 10.24. At rate 1.1, w becomes -4.8 and J rises to 23.04. Repeat two steps and observe that) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (signs may alternate while magnitude grows. Compare with Lab 05's gradient.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 456.89 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 439.89 Tm (The deeper material explains why gradients become small or large across layers, how initialization,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (normalization and residuals help, and how SGD, momentum and Adam behave on an ill-conditioned) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (function. Before optimizing, check the gradient.) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 42 0 R >>
+endobj
+44 0 obj
+<< /Length 3447 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 06  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Deep learning and optimization) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Depth, initialization and gradients) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (20) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Gradients in deep networks) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Each layer creates a learned transformation. In backpropagation, local Jacobians multiply; if singular) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (values are repeatedly much smaller than 1, gradients vanish; much larger than 1, they explode.) Tj ET
@@ -621,20 +826,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (chain of document revisi
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (residual preserves an information route; it does not mean the network ignores the transformation.) Tj ET
 endstream
 endobj
-33 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 32 0 R >>
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 44 0 R >>
 endobj
-34 0 obj
-<< /Length 3611 >>
+46 0 obj
+<< /Length 3621 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 06  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 06  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Deep learning and optimization) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (SGD, momentum, Adam and diagnosis) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: SGD, momentum, Adam and diagnosis) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (15) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (21) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Optimization beyond simple descent) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Batch GD uses all observations; SGD uses a sample or minibatch, a noisy gradient approximation.) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (Momentum accumulates v_t=beta*v_\(t-1\)+g_t, w_t=w_\(t-1\)-eta*v_t \(scaling conventions vary\). Adam) Tj ET
@@ -660,20 +865,53 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (update=-0.1. Analogy: mo
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 337.49 Tm (coordinate. Reuse XOR gradient checking before scaling.) Tj ET
 endstream
 endobj
-35 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 34 0 R >>
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 46 0 R >>
 endobj
-36 0 obj
-<< /Length 3574 >>
+48 0 obj
+<< /Length 2916 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 07  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Signals, sampling and convolution) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Time and frequency representations) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (16) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (22) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (The physical world varies continuously, but computers receive numbers separated in time. Sampling) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (means measuring at fixed intervals. A window groups samples; a feature summarizes a useful) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (property such as intensity or frequency. Convolution examines neighboring regions with a repeated set) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (of weights. This chapter connects sensors to neural network mathematics.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (A camera takes pictures of a moving wheel. If it takes too few pictures per second, the wheel may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (appear to turn backward. The same occurs with undersampled signals. A window is a film excerpt; a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (feature is its numeric description. A convolution filter works like a small template scanning the frames.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (For x=[0,2,0,-2], calculate mean=0 and RMS=sqrt\(8/4\)=1.414. An all-zero signal also has mean zero) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (but RMS zero. Mean therefore does not distinguish them. Apply kernel [-1,1] to the vector: [2,-2,-2]. It) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (highlights changes between consecutive samples. Reproduce these calculations in Go.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 456.89 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 439.89 Tm (Next calculate sample rate, duration and frequency bins; derive DFT, aliasing and convolution) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (dimensions. Relate operation counts and activation memory to ESP32 limits, revisiting chapters 1 and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (2.) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 48 0 R >>
+endobj
+50 0 obj
+<< /Length 3588 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 07  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Signals, sampling and convolution) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Time and frequency representations) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (23) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (From the physical world to a vector) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A sensor converts a quantity into discrete samples x[n]. Sample rate f_s determines interval 1/f_s; N) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (samples represent a window of N/f_s seconds. For a B-bandlimited signal, f_s>2B allows ideal) Tj ET
@@ -699,20 +937,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (backwards; sampling miss
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (network tries to learn.) Tj ET
 endstream
 endobj
-37 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 36 0 R >>
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 50 0 R >>
 endobj
-38 0 obj
-<< /Length 3792 >>
+52 0 obj
+<< /Length 3802 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 07  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 07  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Signals, sampling and convolution) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Convolution and Lab 07) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Convolution and Lab 07) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (17) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (24) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Local operation with shared weights) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (In deep learning, convolution usually means cross-correlation: y[t]=sum_{k=0}^{K-1} w[k] x[t+k],) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (without flipping the kernel. In 2D, sum over channels and a spatial window. For input length N, padding) Tj ET
@@ -741,20 +979,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 328.49 Tm (RAM with few weights? Ac
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 313.09 Tm (position. This bridges algebra, classification and hardware.) Tj ET
 endstream
 endobj
-39 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 38 0 R >>
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 52 0 R >>
 endobj
-40 0 obj
-<< /Length 3450 >>
+54 0 obj
+<< /Length 3043 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 08  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML and gesture recognition) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Inertial sensor pipeline) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (18) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (25) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (TinyML applies small models on resource-constrained devices. To recognize a gesture, a system must) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (observe motion, not just receive its name. An inertial sensor produces acceleration series; processing) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (groups samples, extracts features and classifies a window. The first experiment uses simulated data) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (to learn the flow without buying components.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a game controller distinguishing an upward wave from a sideways wave. It does not directly) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (observe your intention; it measures motion along axes. Rotate the controller and the same action may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (produce different readings. The network must learn relevant variations, and the data must represent) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (them.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Draw three series: ax=[2,-2,2,-2], ay=[0,0,0,0], az=[0,0,0,0]. Per-axis RMS=[2,0,0]. Swap ax and ay:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm ([0,2,0]. A simple rule can distinguish the two classes. Add noise and consider diagonal motion or rest:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (a binary classifier always returns some class, so an unknown state is useful.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (In the deeper material compare hand-engineered features with Conv1D, estimate latency and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (memory, and separate training and test sessions. Lab 08 demonstrates only simulated behavior. Real) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (acquisition needs a compatible sensor, data from different orientations and independent tests.) Tj ET
+endstream
+endobj
+55 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 54 0 R >>
+endobj
+56 0 obj
+<< /Length 3464 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 08  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML and gesture recognition) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Inertial sensor pipeline) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (26) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Problem model) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A three-axis accelerometer measures specific force; orientation changes gravity projection and motion) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (adds dynamic components. A gyroscope measures angular velocity. For gesture recognition, capture) Tj ET
@@ -779,20 +1051,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (projection, not its mean
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (count.) Tj ET
 endstream
 endobj
-41 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 40 0 R >>
+57 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 56 0 R >>
 endobj
-42 0 obj
-<< /Length 3798 >>
+58 0 obj
+<< /Length 3808 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 08  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 08  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML and gesture recognition) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Lab and real data collection) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Lab and real data collection) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (19) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (27) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Without accessories: controlled experiment) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Run Lab 08. It compares two synthetic gesture types, two images and an anomaly detector; each) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (experiment has its own function. Separate seeds create training and test from the same family. Try) Tj ET
@@ -821,20 +1093,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (reliability? Confusion m
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (stage is a pattern classifier, not a language model.) Tj ET
 endstream
 endobj
-43 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 42 0 R >>
+59 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 58 0 R >>
 endobj
-44 0 obj
-<< /Length 3225 >>
+60 0 obj
+<< /Length 3036 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 09  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computer vision) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Pixels, features and CNNs) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (20) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (28) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A digital image is a grid of numbers: intensity pixels or color channels. For a model, recognizing an) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (image means finding regularities in these numbers. Classification answers what is present; detection) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (also locates objects; segmentation labels pixels. The first lab uses small synthetic images to make) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (every operation visible.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine identifying a letter on graph paper. First inspect contrasts between neighboring squares, then) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (combine lines and curves. A CNN learns local filters and combines their results. It can recognize) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (similar patterns at different positions because it reuses weights, but is not automatically immune to) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (size, light or perspective changes.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Draw a 3x3 matrix with rows [0,1,0]. Calculate absolute horizontal differences: each row sums to 2,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (total 6. Vertical differences sum to 0. Now rotate the image 90 degrees: the pattern reverses. This is a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (simple orientation classifier, not a network capable of recognizing objects in photographs.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (Use chapter 7's convolution to calculate CNN maps and parameters. Compare dense and separable) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (filters and account for pixel and activation memory. Only then move to cameras and real validation,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (distinguishing the synthetic baseline from detection or segmentation.) Tj ET
+endstream
+endobj
+61 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 60 0 R >>
+endobj
+62 0 obj
+<< /Length 3239 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 09  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computer vision) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Pixels, features and CNNs) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (29) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Representation and architecture) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A grayscale image is an HxW matrix; RGB uses three channels. In a model, pixels are converted to) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (the training type/range, for example uint8/255 -> float32 in [0,1]. Classification labels an entire image;) Tj ET
@@ -856,20 +1162,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 406.29 Tm (shortcuts such as backgr
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 390.89 Tm (engineering.) Tj ET
 endstream
 endobj
-45 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 44 0 R >>
+63 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 62 0 R >>
 endobj
-46 0 obj
-<< /Length 3657 >>
+64 0 obj
+<< /Length 3667 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 09  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 09  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Computer vision) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Image lab and validation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Image lab and validation) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (21) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (30) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Synthetic classification in Lab 08) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (The generator makes 8x8 images with a vertical or horizontal line at random position plus noise.) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (Features dx and dy sum absolute differences between adjacent pixels in the two directions, divided by) Tj ET
@@ -897,20 +1203,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (the scene; object/sessio
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (baseline in cost and metrics; choose CNN only if improvement is demonstrated.) Tj ET
 endstream
 endobj
-47 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 46 0 R >>
+65 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 64 0 R >>
 endobj
-48 0 obj
-<< /Length 3570 >>
+66 0 obj
+<< /Length 2930 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 10  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Anomaly detection) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Statistics and normal behavior) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (22) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (31) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Anomaly detection identifies an observation departing from expected behavior. It is not necessarily a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (fault: a server may use more CPU because traffic increased. First define normal in context, then) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (calculate a deviation score and threshold. The result is a signal for investigation, not an automatic) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (diagnosis.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a smoke alarm. It detects a suspicious pattern, but cooking steam may also trigger it.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (Adjusting it to eliminate all false positives may make it miss real events. Observability works similarly:) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (an alert needs context and a policy considering error costs.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (Use a normal latency series of 95, 100 and 105 ms, mean 100. Compare 102 ms and 150 ms; the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (second deviation is much larger. If the service normally responds in 150 ms during backups, however,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (context changes. Record operational state, unit and time before classification. Test a threshold and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (count false alarms.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (The technical stage formalizes z-scores, robust statistics, covariance, autoencoders and temporal) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (models. Reuse chapter 4's confusion matrix and compare alert frequency per window and per event;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (consider drift and rare prevalence.) Tj ET
+endstream
+endobj
+67 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 66 0 R >>
+endobj
+68 0 obj
+<< /Length 3584 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 10  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Anomaly detection) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Statistics and normal behavior) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (32) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Supervised versus unsupervised) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An anomaly is deviation from a defined context, not synonymous with failure. With labeled data, binary) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (classification learns normal/failure; when failures are rare or unknown, estimate the normal distribution) Tj ET
@@ -935,20 +1275,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (conditioned on speed; co
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (normal in a motor but not in another context. A threshold needs a unit, reference and error cost.) Tj ET
 endstream
 endobj
-49 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 48 0 R >>
+69 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 68 0 R >>
 endobj
-50 0 obj
-<< /Length 3643 >>
+70 0 obj
+<< /Length 3653 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 10  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 10  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Anomaly detection) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Lab 08 and temporal evaluation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Lab 08 and temporal evaluation) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (23) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (33) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Experiment and variations) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (The program estimates mu and sigma from 500 synthetic normal samples centered on 5. Test) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (generates normals and anomalies shifted by +5, alternating classes; |z|>=3 decides. This balanced) Tj ET
@@ -976,20 +1316,55 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 348.89 Tm (evaluation. Do not confu
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (useful life.) Tj ET
 endstream
 endobj
-51 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 50 0 R >>
+71 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 70 0 R >>
 endobj
-52 0 obj
-<< /Length 3346 >>
+72 0 obj
+<< /Length 3101 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 11  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Audio and speech recognition) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (From waveform to classifier) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (24) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (34) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A microphone converts pressure variations into an electrical signal; digital capture transforms it into) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (samples. Speech recognition involves finding speech patterns in those samples. Detecting a keyword,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (transcribing a sentence and identifying a speaker are different problems. In this course we first study) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (simple tones to understand frequency, then discuss extensions to real speech.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine an equalizer showing how much sound exists in low and high frequencies. A word changes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (frequencies over time, so we need a sequence of small equalizers, forming a spectrogram. A single) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (frequency bar can distinguish two whistles but does not contain enough information to transcribe a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (conversation.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (At 8000 samples per second, 256 samples last 32 ms. Compare a sine with 8 cycles in the window) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (and another with 32 cycles: they correspond to 250 and 1000 Hz. In Lab 13, energy at these) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (frequencies distinguishes classes. Consider what happens when both play together or when there is) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (silence.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 426.09 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (Study Hann windows, DFT, log-mel, MFCC, speaker-separated datasets and rejection of unknown) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (commands. Real voice capture and ASR are not implemented in the lab; do not confuse synthetic-tone) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 378.29 Tm (metrics with speech recognition quality.) Tj ET
+endstream
+endobj
+73 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 72 0 R >>
+endobj
+74 0 obj
+<< /Length 3360 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 11  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Audio and speech recognition) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: From waveform to classifier) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (35) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Three distinct tasks) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Keyword spotting \(KWS\) recognizes a small vocabulary and can run on microcontrollers. Automatic) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (speech recognition \(ASR\) converts audio into text; it uses acoustic and/or sequence modeling for) Tj ET
@@ -1013,20 +1388,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 402.29 Tm (phonemes, so one bin is 
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 386.89 Tm (and time; recognizing a word requires a pattern sequence, not a single note.) Tj ET
 endstream
 endobj
-53 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 52 0 R >>
+75 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 74 0 R >>
 endobj
-54 0 obj
-<< /Length 3779 >>
+76 0 obj
+<< /Length 3789 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 11  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 11  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Audio and speech recognition) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Lab 13 and real speech) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Lab 13 and real speech) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (25) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (36) Tj ET
 0.93 0.96 0.96 rg 47 671.89 501.28 29 re f
 0.02 0.44 0.46 rg 47 671.89 3 29 re f
 BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 687.89 Tm (go run ./labs/13_audio) Tj ET
@@ -1055,20 +1430,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 333.49 Tm (do not guarantee safety.
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 318.09 Tm (per hour in continuous audio. [10]) Tj ET
 endstream
 endobj
-55 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 54 0 R >>
+77 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 76 0 R >>
 endobj
-56 0 obj
-<< /Length 3758 >>
+78 0 obj
+<< /Length 2933 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 12  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (NLP, tokenization and embeddings) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (From string to vector space) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (26) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (37) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A language model does not receive words as a person understands them. It receives numbers.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (Tokenization splits a string into units and converts each unit to an ID. Embeddings turn IDs into) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (trainable vectors. The model learns statistical relationships between tokens; a first task is estimating) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (which token likely comes next.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a parts catalog: each part receives a code, but the code alone does not reveal whether two) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (parts are similar. A numeric record describes learned features; parts used in similar contexts may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (have nearby records. Token ID is the code, embedding is the record. Similarity does not establish) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (factual truth.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Write 'ligar luz' and 'desligar luz'. Assign IDs ligar=0, desligar=1, luz=2. Each sentence becomes two) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (integers; a 3x2 table can map each ID to a two-component vector. Notice that luz follows both verbs in) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (the corpus. Count transitions before coding Lab 09's bigram.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (Next compare words, bytes and BPE, calculate table sizes, similarity and cross-entropy, and learn why) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (bigrams lose distant context. This prepares the tensors and next-token objective used in) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (Transformers.) Tj ET
+endstream
+endobj
+79 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 78 0 R >>
+endobj
+80 0 obj
+<< /Length 3772 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 12  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (NLP, tokenization and embeddings) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: From string to vector space) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (38) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Tokenization and vocabulary) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A language model receives integer IDs, not abstract letters. A tokenizer converts text to a sequence) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (and a decoder reverses the transform when possible. Word tokenization is simple but produces a) Tj ET
@@ -1095,20 +1504,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (FP32, 15.625 MiB int8 be
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (learned numeric record, not the meaning in text.) Tj ET
 endstream
 endobj
-57 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 56 0 R >>
+81 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 80 0 R >>
 endobj
-58 0 obj
-<< /Length 3711 >>
+82 0 obj
+<< /Length 3721 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 12  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 12  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (NLP, tokenization and embeddings) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (N-gram models and language) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: N-gram models and language) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (27) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (39) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Next-token distribution) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An autoregressive model factorizes P\(t_1,...,t_T\)=prod P\(t_i|t_<i\). A bigram approximates P\(t_i|t_<i\) by) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (P\(t_i|t_\(i-1\)\); it limits context but is a clear baseline. Count estimate: P\(j|i\)=C_ij/sum_j C_ij; Laplace) Tj ET
@@ -1138,20 +1547,55 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 339.89 Tm (token. A Transformer use
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 324.49 Tm (gradients as in the MLP.) Tj ET
 endstream
 endobj
-59 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 58 0 R >>
+83 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 82 0 R >>
 endobj
-60 0 obj
-<< /Length 3770 >>
+84 0 obj
+<< /Length 3202 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: attention and architecture) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Scaled attention) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (28) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (40) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (A Transformer is a neural architecture that combines information from different sequence positions. Its) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (central operation, attention, calculates how much each position should contribute to a representation.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (In causal models, prediction uses only tokens available up to that point. The block also includes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (per-position transformations and residual paths. It is not literal text search or a collection of rules.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine organizing documents: the question is a query, page indexes are keys and page contents are) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (values. You score the indexes and combine the most relevant contents. In attention, these three) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (representations are learned vectors, and the combination is a weighted sum. Different heads may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 542.09 Tm (learn different ways to relate positions.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 515.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Suppose two positions receive attention weights 0.75 and 0.25 and have values [4,0] and [0,8]. The) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (mixture is [3,2]. Weights sum to 1; changing them changes the mixture. At the first causal position only) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (the first value may be used. Draw a 3x3 matrix and cross out cells above the diagonal to represent the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 452.49 Tm (blocked future.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 426.09 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (Now derive Q, K, V, scaled dot products, softmax, masking, multi-head and FFN. In advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (calculate quadratic cost, parameters and attention gradients. Lab 10 uses a tiny finite-difference) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 378.29 Tm (model; Lab 14 applies analytic backward.) Tj ET
+endstream
+endobj
+85 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 84 0 R >>
+endobj
+86 0 obj
+<< /Length 3784 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: attention and architecture) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Scaled attention) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (41) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Matrix derivation) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (If X has T tokens and width d_model, Q=XW_Q, K=XW_K, V=XW_V have T rows. For a head of) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (dimension d_k, scores S=Q K^T/sqrt\(d_k\), shape T by T. Row i represents relevance of each key j to) Tj ET
@@ -1189,20 +1633,20 @@ BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 325.59 437.09 Tm (Scores + mask) Tj ET
 BT /F2 10.3 Tf 0.065 0.13 0.22 rg 1 0 0 1 447.19 437.09 Tm (Softmax and sum) Tj ET
 endstream
 endobj
-61 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 60 0 R >>
+87 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 86 0 R >>
 endobj
-62 0 obj
-<< /Length 3546 >>
+88 0 obj
+<< /Length 3556 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: attention and architecture) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Decoder block and cost) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Decoder block and cost) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (29) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (42) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Multi-head, FFN and residuals) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Each head uses distinct projections, concatenates outputs and applies W_O. If d_model=512 and 8) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (equal heads, d_k=d_v=64. These are not eight whole models; they are projected subspaces. A typical) Tj ET
@@ -1226,20 +1670,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (have an identity path. W
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (into one linear transform.) Tj ET
 endstream
 endobj
-63 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 62 0 R >>
+89 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 88 0 R >>
 endobj
-64 0 obj
-<< /Length 3435 >>
+90 0 obj
+<< /Length 3445 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  03) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 13  /  04) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Transformers: attention and architecture) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Backward derivation and Lab 10) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Backward derivation and Lab 10) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (30) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (43) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Attention gradient) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (For one query, a_i=softmax\(s\)_i and c=sum a_i v_i. Given g_c=dL/dc, g_v_i=a_i g_c and) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (g_a_i=dot\(g_c,v_i\). Softmax derivative is da_i/ds_j=a_i*\(delta_ij-a_j\). Therefore) Tj ET
@@ -1264,20 +1708,53 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 368.29 Tm (gradients, embeddings, s
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 352.89 Tm (simplified action-token decoder, not a general LLM.) Tj ET
 endstream
 endobj
-65 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 64 0 R >>
+91 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 90 0 R >>
 endobj
-66 0 obj
-<< /Length 3897 >>
+92 0 obj
+<< /Length 2929 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 14  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Training language models) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Corpus, objective and processing) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (31) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (44) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Training a language model means supplying sequence examples and fitting weights to increase) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (target-token probabilities. A human need not write each prediction's answer: in causal pretraining the) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (next token of the sequence itself is the target. Corpus, tokenizer, architecture, loss and optimizer form) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (a system. Quality depends on data and evaluation, not only size.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Think of a book's fill-in-the-blank exercise. During training the teacher shows the correct continuation;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (during generation the student must keep writing from their own output. Correctly completing a) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (memorized book does not guarantee success on unseen text. That is why we hold out test documents.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (Use [BOS,ligar,luz,EOS]. Inputs=[BOS,ligar,luz]; targets=[ligar,luz,EOS]. If correct-token probabilities) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (are 0.5, 0.5 and 0.5, mean loss is -ln\(0.5\)=0.693 and perplexity=2. Assigning higher target probabilities) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (reduces loss. Compare with chapter 12's bigram before considering billions of parameters.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 456.89 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 439.89 Tm (Next study teacher forcing, splits, batches, mixed precision, checkpoints, FLOP cost, Adam states,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (parallelism, SFT, LoRA and RAG. Lab 14 trains a small action predictor; it is not pretraining a general) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (LLM.) Tj ET
+endstream
+endobj
+93 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 92 0 R >>
+endobj
+94 0 obj
+<< /Length 3911 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 14  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Training language models) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Corpus, objective and processing) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (45) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Autoregressive pretraining) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An LLM is a language model with many parameters and broad corpus training; there is no universal) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (size threshold. The causal objective is L=-\(1/N\) sum ln P_theta\(t_next|context\). Teacher forcing) Tj ET
@@ -1305,20 +1782,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 340.69 Tm (next word teaches regula
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 325.29 Tm (action capability.) Tj ET
 endstream
 endobj
-67 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 66 0 R >>
+95 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 94 0 R >>
 endobj
-68 0 obj
-<< /Length 4225 >>
+96 0 obj
+<< /Length 4235 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 14  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 14  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Training language models) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Scale, memory and alignment) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Scale, memory and alignment) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (32) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (46) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (What does training cost?) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (For a dense Transformer, a first-order training estimate is 6*P*N FLOPs for P parameters and N) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (tokens, ignoring important attention and other terms. At P=100 million and N=1 billion, that is 6e17) Tj ET
@@ -1348,20 +1825,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 309.89 Tm (perplexity, time and mem
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 294.49 Tm (extension, not supplied large-scale pretraining code.) Tj ET
 endstream
 endobj
-69 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 68 0 R >>
+97 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 96 0 R >>
 endobj
-70 0 obj
-<< /Length 3546 >>
+98 0 obj
+<< /Length 3006 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 15  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Inference and execution engineering) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Token-by-token generation) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (33) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (47) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Inference uses a trained model to produce output from a new input. Weights stay fixed. A real) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (application also needs tokenization, validation, transport and error handling. In a text generator each) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (predicted token may be appended to generate the next one. Quality and performance should be) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (measured separately.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine a kitchen that already knows a recipe. Preparing a dish is inference; learning and changing) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (the recipe is training. To serve several dishes the kitchen may reuse prepared ingredients. KV cache) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (reuses previous sequence representations; it is not a weight update or permanent memory.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (If a model returns probabilities [0.6,0.3,0.1], greedy picks the first token. Sampling may select any of) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (the three with their respective probabilities. To control an LED, do not randomly sample physical) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (commands: choose an allowed action or reject. If inference takes 5 ms and communication takes 45) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (ms, total is 50 ms before other costs.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (Study prefill, decode, KV cache, temperature, top-k/top-p, artifact contracts, tail latency and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (throughput. Revisit chapter 3's training/inference distinction and chapter 13's attention. Measure) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (bottlenecks before choosing optimizations.) Tj ET
+endstream
+endobj
+99 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 98 0 R >>
+endobj
+100 0 obj
+<< /Length 3560 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 15  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Inference and execution engineering) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Token-by-token generation) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (48) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Prefill, decode and KV cache) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Inference keeps weights fixed and computes the input-conditioned distribution. In a decoder, prefill) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (processes the prompt and builds key/value caches per layer; decode generates one token at a time) Tj ET
@@ -1385,20 +1896,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 375.49 Tm (step, a simple education
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 360.09 Tm (generation loop or cache.) Tj ET
 endstream
 endobj
-71 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 70 0 R >>
+101 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 100 0 R >>
 endobj
-72 0 obj
-<< /Length 3931 >>
+102 0 obj
+<< /Length 3941 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 15  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 15  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Inference and execution engineering) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Deployment, observability and tests) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Deployment, observability and tests) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (34) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (49) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Model as an artifact) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (An inference delivery includes architecture/configuration, tokenizer and IDs, weights, numeric type,) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (preprocessing, version, checksum and license metadata. The same input should produce the same) Tj ET
@@ -1424,20 +1935,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 344.69 Tm (status be freely generat
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 329.29 Tm (capstone.) Tj ET
 endstream
 endobj
-73 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 72 0 R >>
+103 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 102 0 R >>
 endobj
-74 0 obj
-<< /Length 3698 >>
+104 0 obj
+<< /Length 3049 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 16  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Quantization and AI hardware) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Numeric representation and kernels) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (35) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (50) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Models store numbers and perform operations on them. Numeric precision determines how many bits) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (represent each number. Quantization approximates values using fewer bits to reduce storage and,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (with appropriate kernels, execution cost. CPUs, GPUs and NPUs execute operations differently;) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (having an accelerator does not mean every model runs faster.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Think of a ruler measuring millimeters and another measuring only centimeters. The second describes) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (the same distance approximately, with less detail. Quantizing weights is similar: nearby values may) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (become the same integer. Small errors in individual weights may accumulate, so test model outputs.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (With scale 0.1 and zero point 0, weight 0.34 becomes integer 3 and reconstructs as 0.30; error=-0.04.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (Weight -0.66 becomes -7 and reconstructs as -0.70. A vector of 1000 weights takes 4000 bytes in) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (FP32 and 1000 bytes in int8, excluding scales. This does not prove execution becomes four times) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (faster.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (In the technical stage derive scale, zero point, accumulation and requantization, compare PTQ and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (QAT, and calculate overflow limits. Then use roofline to understand bandwidth, compute and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (CPU/GPU/NPU choice. Lab 11 demonstrates weight reconstruction, not full integer inference.) Tj ET
+endstream
+endobj
+105 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 104 0 R >>
+endobj
+106 0 obj
+<< /Length 3712 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 16  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Quantization and AI hardware) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Numeric representation and kernels) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (51) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (FP32, FP16, BF16, INT8 and INT4) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (FP32 uses sign, exponent and mantissa; FP16 reduces range and precision, BF16 keeps) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (approximately FP32 range with lower precision. Quantized integers represent real value x ~= s*\(q-z\),) Tj ET
@@ -1463,20 +2008,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 371.49 Tm (reconstruction=-0.15. An
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 356.09 Tm (details may be lost.) Tj ET
 endstream
 endobj
-75 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 74 0 R >>
+107 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 106 0 R >>
 endobj
-76 0 obj
-<< /Length 4412 >>
+108 0 obj
+<< /Length 4422 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 16  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 16  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Quantization and AI hardware) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (CPU, GPU, NPU, ASIC and bandwidth) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: CPU, GPU, NPU, ASIC and bandwidth) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (36) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (52) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (What hardware accelerates) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (CPU offers general execution, caches and a few high-performance units; GPU runs many threads and) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (matrix operations in parallel, favoring large batches/matrices. An NPU is a network-operation) Tj ET
@@ -1509,20 +2054,54 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 271.89 Tm (dequantize to float, mem
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 256.49 Tm ([12]) Tj ET
 endstream
 endobj
-77 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 76 0 R >>
+109 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 108 0 R >>
 endobj
-78 0 obj
-<< /Length 4119 >>
+110 0 obj
+<< /Length 3009 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 17  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML: inference on ESP32) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Weight export and firmware) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (37) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (53) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Running AI on ESP32 does not require training the network on it. We can train on the computer,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (export weights and flash a program implementing the same forward pass. The device receives data,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 647.09 Tm (computes output and responds. A small XOR model lets us verify that the same parameters and) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 631.69 Tm (operations work in two environments.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 605.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 588.29 Tm (Imagine developing a recipe in a lab and sending measurements and instructions to a small kitchen.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 572.89 Tm (The kitchen need not repeat all experiments to find the ideal measurements; it just follows the recipe.) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 557.49 Tm (Weights are the measurements, C++ code is the procedure and the LED is the observable output.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 531.09 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 514.09 Tm (Run Lab 05 on the computer; record the four XOR probabilities. Before connecting the board, inspect) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 498.69 Tm (weights.h: two rows of two weights, two hidden biases, two output weights and a final bias. Nine) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 483.29 Tm (numbers. Then flash Lab 12 and send 00, 01, 10, 11. Compare probabilities, not only classes, allowing) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 467.89 Tm (small precision differences.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 441.49 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 424.49 Tm (Deeper material covers shapes, export contracts, buffers, heap, inference time and Go/C++ tests. The) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 409.09 Tm (physical board still needs learner validation. Use only USB and onboard LED; the next project) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 393.69 Tm (separates the host text model from the actuator.) Tj ET
+endstream
+endobj
+111 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 110 0 R >>
+endobj
+112 0 obj
+<< /Length 4133 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 17  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML: inference on ESP32) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Intermediate: Weight export and firmware) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (54) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Go-to-C++ contract) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (Training on PC and inferring on a microcontroller divides work. Training produces weights/biases;) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (export defines order, shape and precision; firmware implements exactly the same transformation. In) Tj ET
@@ -1564,20 +2143,20 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 399.09 Tm (ordering match. Do not c
 BT /F3 9.2 Tf 0.065 0.13 0.22 rg 1 0 0 1 59 365.69 Tm (\(cd labs/05_xor && go run .\)) Tj ET
 endstream
 endobj
-79 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 78 0 R >>
+113 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 112 0 R >>
 endobj
-80 0 obj
-<< /Length 3886 >>
+114 0 obj
+<< /Length 3896 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 17  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 17  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (TinyML: inference on ESP32) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Memory, timing and embedded testing) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (In depth: Memory, timing and embedded testing) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (38) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (55) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 694.89 Tm (Execution architecture) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 677.89 Tm (On a microcontroller, input buffer, tensor arena or activation arrays, weights, task stacks, heap,) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 662.49 Tm (USB/UART driver and Wi-Fi compete for resources. For TinyML prefer fixed shapes, reusable buffers,) Tj ET
@@ -1603,21 +2182,58 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 344.69 Tm (0/1 and measure p? Class
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 329.29 Tm (crossing threshold. The next project uses the ESP32 as actuator and runs the language model on PC.) Tj ET
 endstream
 endobj
-81 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 80 0 R >>
+115 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 114 0 R >>
 endobj
-82 0 obj
-<< /Length 5292 >>
+116 0 obj
+<< /Length 3359 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
 BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  01) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Capstone: local home automation) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 734.89 Tm (assistant) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (Architecture and model limits) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (Start here: foundations and intuition) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 686.89 m 548.28 686.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (39) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (56) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 665.89 Tm (Foundations: what it is and why it matters) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 648.89 Tm (The capstone combines what you studied: text input, tokenization, embeddings, attention, training,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 633.49 Tm (inference and serial integration. The goal is interpreting Portuguese sentences and producing one of) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 618.09 Tm (four actions: ON, OFF, STATUS and UNKNOWN. The model runs on the computer, and the ESP32) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 602.69 Tm (executes only allowed LED commands. It is not a free-conversation assistant or speech recognition.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 576.29 Tm (Analogy to build intuition) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 559.29 Tm (Imagine a clerk and an operator. The clerk interprets 'turn on the light' and proposes an action. The) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 543.89 Tm (operator checks authorization and allowed commands, only then acts and returns state. If a request is) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 528.49 Tm (ambiguous or contains negation, the system should prefer not to act. The model does not receive) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 513.09 Tm (direct hardware control.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 486.69 Tm (First guided exercise) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 469.69 Tm (Before training, draw four boxes: text, model, validator, device. Trace 'acenda a luz' to ON; trace 'nao) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 454.29 Tm (ligue a luz' to UNKNOWN with no serial command. Run Lab 14 using the simulator first: training,) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 438.89 Tm (JSON reload, evaluation and chat. Observe how STATUS queries state instead of inventing it. Test) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 423.49 Tm (unseen sentences and record failures.) Tj ET
+BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 397.09 Tm (Bridge to intermediate and advanced material) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 380.09 Tm (Next follow parameter counts, SEP, attention and analytic backward, rejection criteria and USB) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 364.69 Tm (protocol. Compare with a simple baseline and only then connect the board. Ten development) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 349.29 Tm (examples do not measure general robustness; voice, REST and real automation hardware remain) Tj ET
+BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 333.89 Tm (extensions.) Tj ET
+endstream
+endobj
+117 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 116 0 R >>
+endobj
+118 0 obj
+<< /Length 5306 >>
+stream
+0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  02) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Capstone: local home automation) Tj ET
+BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 734.89 Tm (assistant) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (Intermediate: Architecture and model limits) Tj ET
+0.82 0.88 0.89 RG 0.7 w 47 686.89 m 548.28 686.89 l S
+0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (57) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 665.89 Tm (What will be built) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 648.89 Tm (An offline home automation assistant interprets Portuguese sentences and produces one action token) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 633.49 Tm (among ON, OFF, STATUS and UNKNOWN. The computer runs Go, training and inference. ESP32) Tj ET
@@ -1667,21 +2283,21 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 245.69 Tm (does it communicate acti
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 58 230.29 Tm (controller checks whether the operation is permitted; the attendant never connects wires directly.) Tj ET
 endstream
 endobj
-83 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 82 0 R >>
+119 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 118 0 R >>
 endobj
-84 0 obj
-<< /Length 4411 >>
+120 0 obj
+<< /Length 4421 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  02) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  03) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Capstone: local home automation) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 734.89 Tm (assistant) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (Running Lab 14) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (In depth: Running Lab 14) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 686.89 m 548.28 686.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (40) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (58) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 665.89 Tm (Train and evaluate on the computer) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 648.89 Tm (At repository root, run the commands below. The first runs local tests: numerical gradient checking,) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 633.49 Tm (equality of probabilities after JSON save/load and simulator states. The second creates new weights) Tj ET
@@ -1712,21 +2328,21 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 254.09 Tm (architecture for four ac
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 238.69 Tm (seeing templates and reserve them for final test.) Tj ET
 endstream
 endobj
-85 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 84 0 R >>
+121 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 120 0 R >>
 endobj
-86 0 obj
-<< /Length 4559 >>
+122 0 obj
+<< /Length 4569 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
-BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  03) Tj ET
+BT /F2 9 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 797.89 Tm (CHAPTER 18  /  04) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 763.89 Tm (Capstone: local home automation) Tj ET
 BT /F2 25 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 734.89 Tm (assistant) Tj ET
-BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (Physical integration, safety and evolution) Tj ET
+BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 704.89 Tm (In depth: Physical integration, safety and evolution) Tj ET
 0.82 0.88 0.89 RG 0.7 w 47 686.89 m 548.28 686.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (41) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (59) Tj ET
 BT /F2 12.1 Tf 0.02 0.44 0.46 rg 1 0 0 1 47 665.89 Tm (Upload and connect device) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 648.89 Tm (Open firmware/14_local_assistant/14_local_assistant.ino in Arduino IDE. Configure LED_PIN and) Tj ET
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 633.49 Tm (ACTIVE_LOW for the board; use only onboard LED with no external loads. Upload using Lab 01) Tj ET
@@ -1758,10 +2374,10 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 236.29 Tm (failures. The intelligen
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 220.89 Tm (assistants.) Tj ET
 endstream
 endobj
-87 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 86 0 R >>
+123 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 122 0 R >>
 endobj
-88 0 obj
+124 0 obj
 << /Length 4380 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
@@ -1771,7 +2387,7 @@ BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Paths relative to repositor
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (42) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (60) Tj ET
 0.065 0.13 0.22 rg 47 679.89 501.28 26 re f
 BT /F2 9 Tf 1 1 1 rg 1 0 0 1 55 689.89 Tm (LAB) Tj ET
 BT /F2 9 Tf 1 1 1 rg 1 0 0 1 99 689.89 Tm (DIRECTORY) Tj ET
@@ -1830,10 +2446,10 @@ BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 254.89 Tm (Use bash scripts/run-all
 BT /F1 11.05 Tf 0.12 0.18 0.24 rg 1 0 0 1 47 239.49 Tm (not a CI pipeline. Consult each README before uploading firmware.) Tj ET
 endstream
 endobj
-89 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 88 0 R >>
+125 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 124 0 R >>
 endobj
-90 0 obj
+126 0 obj
 << /Length 4713 >>
 stream
 0.02 0.44 0.46 rg 0 832.89 595.28 9 re f
@@ -1843,7 +2459,7 @@ BT /F1 13 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 733.89 Tm (Technical documentation and
 0.82 0.88 0.89 RG 0.7 w 47 715.89 m 548.28 715.89 l S
 0.82 0.88 0.89 RG 0.7 w 47 43 m 548.28 43 l S
 BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 47 28 Tm (AI TO SILICON  /  2026 EDITION) Tj ET
-BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (43) Tj ET
+BT /F2 8 Tf 0.34 0.42 0.48 rg 1 0 0 1 533.28 28 Tm (61) Tj ET
 BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 694.89 Tm (1. Espressif. ESP32 chip series comparison and hardware specifications.) Tj ET
 BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 680.89 Tm (https://docs.espressif.com/projects/esp-idf/en/v5.0.2/esp32/hw-reference/chip-series-comparison.html) Tj ET
 BT /F2 10.8 Tf 0.065 0.13 0.22 rg 1 0 0 1 47 659.89 Tm (2. Espressif. Establish Serial Connection with ESP32; Arduino-ESP32 installation.) Tj ET
@@ -1880,109 +2496,145 @@ BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 159.89 Tm (https://go.dev/doc/install
 BT /F1 9.4 Tf 0.02 0.44 0.46 rg 1 0 0 1 52 147.89 Tm (https://go.dev/doc/) Tj ET
 endstream
 endobj
-91 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 90 0 R >>
+127 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 126 0 R >>
 endobj
-92 0 obj
+128 0 obj
 << /Title (Artificial Intelligence: from model to silicon) /Subject (Go, ESP32, machine learning and Transformers) /Creator (AI to Silicon course) >>
 endobj
 xref
-0 93
+0 129
 0000000000 65535 f 
 0000000009 00000 n 
 0000000096 00000 n 
-0000000447 00000 n 
-0000000544 00000 n 
-0000000646 00000 n 
-0000000741 00000 n 
-0000002386 00000 n 
-0000002538 00000 n 
-0000007480 00000 n 
-0000007632 00000 n 
-0000010982 00000 n 
-0000011136 00000 n 
-0000015635 00000 n 
-0000015789 00000 n 
-0000019929 00000 n 
-0000020083 00000 n 
-0000023571 00000 n 
-0000023725 00000 n 
-0000027906 00000 n 
-0000028060 00000 n 
-0000031645 00000 n 
-0000031799 00000 n 
-0000036143 00000 n 
-0000036297 00000 n 
-0000039344 00000 n 
-0000039498 00000 n 
-0000043213 00000 n 
-0000043367 00000 n 
-0000046792 00000 n 
-0000046946 00000 n 
-0000050410 00000 n 
-0000050564 00000 n 
-0000054049 00000 n 
-0000054203 00000 n 
-0000057866 00000 n 
-0000058020 00000 n 
-0000061646 00000 n 
-0000061800 00000 n 
-0000065644 00000 n 
-0000065798 00000 n 
-0000069300 00000 n 
-0000069454 00000 n 
-0000073304 00000 n 
-0000073458 00000 n 
-0000076735 00000 n 
-0000076889 00000 n 
-0000080598 00000 n 
-0000080752 00000 n 
-0000084374 00000 n 
-0000084528 00000 n 
-0000088223 00000 n 
-0000088377 00000 n 
-0000091775 00000 n 
-0000091929 00000 n 
-0000095760 00000 n 
-0000095914 00000 n 
-0000099724 00000 n 
-0000099878 00000 n 
-0000103641 00000 n 
-0000103795 00000 n 
-0000107617 00000 n 
-0000107771 00000 n 
-0000111369 00000 n 
-0000111523 00000 n 
-0000115010 00000 n 
-0000115164 00000 n 
-0000119113 00000 n 
-0000119267 00000 n 
-0000123544 00000 n 
-0000123698 00000 n 
-0000127296 00000 n 
-0000127450 00000 n 
-0000131433 00000 n 
-0000131587 00000 n 
-0000135337 00000 n 
-0000135491 00000 n 
-0000139955 00000 n 
-0000140109 00000 n 
-0000144280 00000 n 
-0000144434 00000 n 
-0000148372 00000 n 
-0000148526 00000 n 
-0000153870 00000 n 
-0000154024 00000 n 
-0000158487 00000 n 
-0000158641 00000 n 
-0000163252 00000 n 
-0000163406 00000 n 
-0000167838 00000 n 
-0000167992 00000 n 
-0000172757 00000 n 
-0000172911 00000 n 
+0000000587 00000 n 
+0000000684 00000 n 
+0000000786 00000 n 
+0000000881 00000 n 
+0000002525 00000 n 
+0000002677 00000 n 
+0000007620 00000 n 
+0000007772 00000 n 
+0000011183 00000 n 
+0000011337 00000 n 
+0000014706 00000 n 
+0000014860 00000 n 
+0000019373 00000 n 
+0000019527 00000 n 
+0000023677 00000 n 
+0000023831 00000 n 
+0000026986 00000 n 
+0000027140 00000 n 
+0000030642 00000 n 
+0000030796 00000 n 
+0000034987 00000 n 
+0000035141 00000 n 
+0000038214 00000 n 
+0000038368 00000 n 
+0000041967 00000 n 
+0000042121 00000 n 
+0000046475 00000 n 
+0000046629 00000 n 
+0000049592 00000 n 
+0000049746 00000 n 
+0000052807 00000 n 
+0000052961 00000 n 
+0000056686 00000 n 
+0000056840 00000 n 
+0000059912 00000 n 
+0000060066 00000 n 
+0000063505 00000 n 
+0000063659 00000 n 
+0000067133 00000 n 
+0000067287 00000 n 
+0000070235 00000 n 
+0000070389 00000 n 
+0000073888 00000 n 
+0000074042 00000 n 
+0000077715 00000 n 
+0000077869 00000 n 
+0000080837 00000 n 
+0000080991 00000 n 
+0000084631 00000 n 
+0000084785 00000 n 
+0000088639 00000 n 
+0000088793 00000 n 
+0000091888 00000 n 
+0000092042 00000 n 
+0000095558 00000 n 
+0000095712 00000 n 
+0000099572 00000 n 
+0000099726 00000 n 
+0000102814 00000 n 
+0000102968 00000 n 
+0000106259 00000 n 
+0000106413 00000 n 
+0000110132 00000 n 
+0000110286 00000 n 
+0000113268 00000 n 
+0000113422 00000 n 
+0000117058 00000 n 
+0000117212 00000 n 
+0000120917 00000 n 
+0000121071 00000 n 
+0000124224 00000 n 
+0000124378 00000 n 
+0000127790 00000 n 
+0000127944 00000 n 
+0000131785 00000 n 
+0000131939 00000 n 
+0000134924 00000 n 
+0000135078 00000 n 
+0000138902 00000 n 
+0000139056 00000 n 
+0000142829 00000 n 
+0000142983 00000 n 
+0000146237 00000 n 
+0000146391 00000 n 
+0000150227 00000 n 
+0000150381 00000 n 
+0000153989 00000 n 
+0000154143 00000 n 
+0000157640 00000 n 
+0000157794 00000 n 
+0000160775 00000 n 
+0000160929 00000 n 
+0000164892 00000 n 
+0000165046 00000 n 
+0000169333 00000 n 
+0000169487 00000 n 
+0000172545 00000 n 
+0000172699 00000 n 
+0000176312 00000 n 
+0000176468 00000 n 
+0000180462 00000 n 
+0000180618 00000 n 
+0000183720 00000 n 
+0000183876 00000 n 
+0000187641 00000 n 
+0000187797 00000 n 
+0000192272 00000 n 
+0000192428 00000 n 
+0000195490 00000 n 
+0000195646 00000 n 
+0000199832 00000 n 
+0000199988 00000 n 
+0000203937 00000 n 
+0000204093 00000 n 
+0000207505 00000 n 
+0000207661 00000 n 
+0000213020 00000 n 
+0000213176 00000 n 
+0000217650 00000 n 
+0000217806 00000 n 
+0000222428 00000 n 
+0000222584 00000 n 
+0000227017 00000 n 
+0000227173 00000 n 
+0000231939 00000 n 
+0000232095 00000 n 
 trailer
-<< /Size 93 /Root 1 0 R /Info 92 0 R >>
+<< /Size 129 /Root 1 0 R /Info 128 0 R >>
 startxref
-173077
+232262
 %%EOF

@@ -1,13 +1,43 @@
 {
-  "edition": "2026-12",
+  "edition": "2026-12-revised",
   "chapters": [
     [
       "ESP32 e ambiente Ubuntu",
       "ESP32 and Ubuntu environment",
       [
         [
-          "Da placa à comunicação",
-          "From board to communication",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "O ESP32 é um pequeno computador que executa um programa gravado em sua memória. Ele não precisa de um sistema operacional de desktop para piscar um LED ou ler um sensor. O computador Ubuntu serve para escrever e compilar o programa e enviá-lo por USB. Depois da gravação, a placa executa o firmware; abrir o monitor serial apenas permite observar ou enviar mensagens. Primeiro identifique a placa, depois instale a ferramenta, grave um programa mínimo e confirme a saída. Não conecte componentes externos ainda.",
+              "An ESP32 is a small computer that executes a program stored in its memory. It does not need a desktop operating system to blink an LED or read a sensor. The Ubuntu computer edits and compiles the program and sends it over USB. After flashing, the board executes firmware; the serial monitor merely lets you observe or send messages. First identify the board, then install the tools, upload a minimal program and verify output. Do not connect external components yet."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine uma oficina: o PC é o projetista, o firmware é o manual de trabalho entregue à oficina, e o ESP32 é o funcionário que o executa. Um pino GPIO é uma saída ou entrada de informação elétrica; a UART é o balcão por onde chegam mensagens. Um cabo que só fornece energia é como uma entrega sem canal de comunicação.",
+              "Imagine a workshop: the PC is the designer, firmware is the work manual delivered to the workshop, and the ESP32 is the worker carrying it out. A GPIO pin is an electrical input or output; UART is the counter through which messages arrive. A charge-only cable is like a delivery without a communication channel."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Observe o conector USB, o módulo metálico e os botões BOOT/EN, se existirem. No Ubuntu, execute lsusb antes e depois de conectar a placa. Identifique a nova interface, sem adivinhar a porta. Pense no resultado esperado: a cada segundo, uma mensagem alternada HIGH/LOW. Se a porta aparece mas o LED não pisca, o problema pode ser a escolha do pino, não a gravação.",
+              "Inspect the USB connector, metal module and BOOT/EN buttons if present. On Ubuntu, run lsusb before and after connecting the board. Identify the new interface rather than guessing the port. Predict the result: an alternating HIGH/LOW message every second. If the port appears but the LED does not blink, the problem may be pin selection, not upload."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Você estará pronto para a etapa técnica quando distinguir 5 V de alimentação, lógica de 3,3 V, flash e SRAM, e souber explicar por que firmware não é o mesmo que o programa Go do host. A seguir, aprenderá a configurar o ambiente, gravar e depurar a primeira aplicação.",
+              "You are ready for the technical stage when you distinguish 5 V supply, 3.3 V logic, flash and SRAM, and can explain why firmware is not the same as the host Go program. Next, configure the environment, flash and debug the first application."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Da placa à comunicação",
+          "Intermediate: From board to communication",
           [
             [
               "Arquitetura e energia",
@@ -36,8 +66,8 @@
           ]
         ],
         [
-          "Laboratório 01: primeira gravação",
-          "Lab 01: first upload",
+          "Aprofundamento: Laboratório 01: primeira gravação",
+          "In depth: Lab 01: first upload",
           [
             [
               "Instalação passo a passo",
@@ -72,8 +102,38 @@
       "Computational mathematics",
       [
         [
-          "Vetores, matrizes e tensores",
-          "Vectors, matrices and tensors",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "A matemática de IA transforma informações em números organizados. Uma temperatura é um escalar; três leituras de sensor formam um vetor; várias leituras de três sensores formam uma matriz. Uma função transforma esses números e uma derivada informa como sua saída muda quando uma entrada muda um pouco. Não é preciso memorizar todas as fórmulas: acompanhe quais números entram, suas dimensões e quais números saem.",
+              "AI mathematics transforms information into organized numbers. A temperature is a scalar; three sensor readings form a vector; repeated readings of three sensors form a matrix. A function transforms those numbers and a derivative tells how its output changes when an input changes slightly. You need not memorize every formula: track the numbers going in, their dimensions and the numbers coming out."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Uma planilha de notas tem alunos nas linhas e matérias nas colunas. Um vetor de pesos informa a importância de cada matéria. Multiplicar cada nota pelo peso e somar gera uma nota final: essa é a ideia do produto escalar. O gradiente é como a indicação de quanto a nota final muda ao ajustar cada peso.",
+              "A grade spreadsheet has students in rows and subjects in columns. A weight vector describes each subject's importance. Multiplying each grade by its weight and adding gives a final grade: this is the dot product. A gradient is like an indication of how much the final grade changes as each weight is adjusted."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "No papel, use x=[2,4] e w=[0.5,0.25]. Multiplique pares: 1 e 1; some para obter 2. Com bias 0.5, a saída é 2.5. Se aumentar somente w[0] em 0.1, a saída aumenta 0.2. Repita no Go com dois arrays; teste também comprimentos diferentes para observar por que precisamos conferir shapes.",
+              "On paper, use x=[2,4] and w=[0.5,0.25]. Multiply pairs: 1 and 1; sum to obtain 2. Add bias 0.5 to get 2.5. Increasing only w[0] by 0.1 increases output by 0.2. Repeat in Go using two arrays; also test unequal lengths to see why shape validation matters."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Agora generalize de um vetor para um lote e de uma variação para o gradiente de uma função de perda. Na etapa intermediária, deduza operações matriciais; no aprofundamento, compare derivadas analíticas e numéricas, probabilidades, entropia e estabilidade de ponto flutuante.",
+              "Now generalize from one vector to a batch and from one change to the gradient of a loss. At the intermediate stage derive matrix operations; in the deeper stage compare analytic and numerical derivatives, probabilities, entropy and floating-point stability."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Vetores, matrizes e tensores",
+          "Intermediate: Vectors, matrices and tensors",
           [
             [
               "Operações e dimensões",
@@ -102,8 +162,8 @@
           ]
         ],
         [
-          "Cálculo, probabilidade e estabilidade",
-          "Calculus, probability and stability",
+          "Aprofundamento: Cálculo, probabilidade e estabilidade",
+          "In depth: Calculus, probability and stability",
           [
             [
               "Gradientes e diferenças finitas",
@@ -144,8 +204,38 @@
       "Machine learning and regression",
       [
         [
-          "Da hipótese ao risco",
-          "From hypothesis to risk",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Machine learning é ajustar um modelo a exemplos, em vez de programar manualmente cada resposta. Uma regressão prevê um número contínuo, como temperatura ou consumo. O modelo inicial pode errar; mede-se a diferença entre previsão e alvo, calcula-se uma direção de ajuste e repete-se o processo. Treino ajusta parâmetros; inferência usa os parâmetros já ajustados. Um erro baixo nos dados conhecidos não garante que o modelo funcione amanhã.",
+              "Machine learning fits a model to examples instead of manually programming each response. Regression predicts a continuous number such as temperature or consumption. An initial model may be wrong; measure the difference between prediction and target, calculate an adjustment direction and repeat. Training fits parameters; inference uses those fitted parameters. Low error on familiar data does not guarantee the model works tomorrow."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Pense numa régua sobre pontos desenhados em um gráfico. Você pode girá-la e deslocá-la para reduzir as distâncias aos pontos. A inclinação é o peso, a altura inicial é o bias, e a distância quadrática média é a perda. Aprender significa encontrar uma posição útil da régua, não decorar cada ponto.",
+              "Imagine a ruler over dots on a graph. Rotate and shift it to reduce distances to the dots. Its slope is the weight, starting height is the bias, and mean squared distance is the loss. Learning means finding a useful ruler position, not memorizing each dot."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Use os pares (0,1), (1,3), (2,5). Experimente yhat=x+1: as previsões são 1,2,3; erros 0,-1,-2; MSE=5/3. Tente yhat=2x+1: MSE=0. Reserve x=3 para teste; previsão=7. Este exemplo é perfeito por construção e não representa ruído real. Depois execute o Lab 03 e acompanhe os pesos.",
+              "Use pairs (0,1), (1,3), (2,5). Try yhat=x+1: predictions 1,2,3; errors 0,-1,-2; MSE=5/3. Try yhat=2x+1: MSE=0. Hold out x=3 for testing; prediction=7. This example is perfect by construction and does not represent real noise. Then run Lab 03 and track the weights."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "O próximo passo é substituir tentativa manual por gradientes, usando o capítulo 2. Aprenda a derivar mínimos quadrados, escolher taxa de aprendizado e separar treino, validação e teste. A parte avançada discute posto, condicionamento, regularização e viés-variância.",
+              "The next step replaces manual trial with gradients using chapter 2. Derive least squares, choose learning rates and split training, validation and test. Advanced material discusses rank, conditioning, regularization and bias-variance."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Da hipótese ao risco",
+          "Intermediate: From hypothesis to risk",
           [
             [
               "Formulação do aprendizado",
@@ -168,8 +258,8 @@
           ]
         ],
         [
-          "Experimentos e avaliação",
-          "Experiments and evaluation",
+          "Aprofundamento: Experimentos e avaliação",
+          "In depth: Experiments and evaluation",
           [
             [
               "Validação realista",
@@ -210,8 +300,38 @@
       "Classification and metrics",
       [
         [
-          "Probabilidade, logit e decisão",
-          "Probability, logits and decisions",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Classificar é escolher uma categoria, não estimar um valor contínuo. Um detector de falhas pode dizer normal ou anômalo. Em vez de emitir diretamente um rótulo, muitos classificadores calculam um escore, convertem-no em probabilidade estimada e aplicam um limiar. O limiar é uma escolha operacional; o modelo e a política de ação são coisas diferentes.",
+              "Classification chooses a category rather than estimating a continuous value. A fault detector can say normal or anomalous. Rather than outputting a label directly, many classifiers compute a score, convert it into an estimated probability and apply a threshold. The threshold is an operational choice; the model and action policy are different things."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um filtro de spam. Se for muito rigoroso, bloqueia mensagens legítimas; se for permissivo, deixa passar spam. O filtro pode ter boa acurácia geral e mesmo assim falhar justamente no tipo de mensagem que mais importa. Precisão mede a qualidade dos alertas; recall mede quantos casos reais foram encontrados.",
+              "Imagine a spam filter. If too strict, it blocks legitimate messages; if permissive, it lets spam through. It may have high overall accuracy yet fail on the cases that matter most. Precision measures alert quality; recall measures how many actual cases were found."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Em dez mensagens há três spams. O modelo marca quatro como spam, duas corretamente. Então TP=2, FP=2, FN=1 e TN=5. Acurácia=7/10, precisão=2/4, recall=2/3. Se aumentar o limiar, alguns alertas podem desaparecer, inclusive alertas verdadeiros. Monte uma matriz 2x2 e identifique seus eixos antes de rodar o Lab 04.",
+              "Among ten messages, three are spam. The model marks four as spam, two correctly. Thus TP=2, FP=2, FN=1 and TN=5. Accuracy=7/10, precision=2/4, recall=2/3. Raising the threshold may remove some alerts, including true alerts. Build a 2x2 matrix and identify its axes before running Lab 04."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "A regressão logística combina a transformação afim do capítulo 2 com a sigmoide. A seguir, derive a perda binária e seu gradiente, compare classes e limiares e estude calibração e decisões de custo desigual. Não interprete toda probabilidade como confiança calibrada.",
+              "Logistic regression combines chapter 2's affine map with sigmoid. Next derive binary loss and its gradient, compare classes and thresholds, and study calibration and unequal-cost decisions. Do not interpret every probability as calibrated confidence."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Probabilidade, logit e decisão",
+          "Intermediate: Probability, logits and decisions",
           [
             [
               "Modelo logístico",
@@ -234,8 +354,8 @@
           ]
         ],
         [
-          "Matriz de confusão e confiabilidade",
-          "Confusion matrix and reliability",
+          "Aprofundamento: Matriz de confusão e confiabilidade",
+          "In depth: Confusion matrix and reliability",
           [
             [
               "Métricas derivadas",
@@ -270,8 +390,38 @@
       "Neural networks and backpropagation",
       [
         [
-          "Representação não linear",
-          "Nonlinear representation",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Uma rede neural é uma composição de operações numéricas com parâmetros aprendidos. Um neurônio recebe números, multiplica por pesos, soma um bias e aplica uma função de ativação. Uma camada agrupa neurônios; camadas seguintes usam suas saídas. A previsão é o forward; o backward calcula a contribuição de cada peso para o erro. A atualização dos pesos é uma etapa separada.",
+              "A neural network is a composition of numerical operations with learned parameters. A neuron receives numbers, multiplies by weights, adds a bias and applies an activation. A layer groups neurons; later layers use their outputs. Prediction is the forward pass; backward computes each weight's contribution to error. Updating weights is a separate step."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine uma fábrica com duas estações: uma identifica características das peças e outra combina as características para decidir se uma peça passa. As estações não precisam ter regras escritas à mão: no treino, o resultado final orienta o ajuste de cada estação. A analogia não significa que neurônios de software funcionem como um cérebro biológico.",
+              "Imagine a factory with two stations: one identifies features of parts, another combines features to decide whether a part passes. The stations need not have handwritten rules: during training, the final result guides adjustment of each station. The analogy does not mean software neurons work like a biological brain."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Faça um neurônio com x=[1,2], w=[0.5,-0.25] e b=0.1. A soma é 0.5-0.5+0.1=0.1; ReLU retorna 0.1, sigmoide retorna cerca de 0.525. Faça uma segunda unidade com outros pesos. Suas duas saídas são um novo vetor que alimenta a próxima camada. Escreva os shapes de cada passo; depois desenhe a tabela XOR.",
+              "Build a neuron with x=[1,2], w=[0.5,-0.25] and b=0.1. The sum is 0.5-0.5+0.1=0.1; ReLU returns 0.1, sigmoid about 0.525. Build another unit with different weights. Their two outputs form a new vector that feeds the next layer. Write each step's shapes, then draw the XOR truth table."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Por que não empilhar somente somas e produtos? Porque mapas afins compostos continuam afins. A ativação não linear permite representar XOR. Em seguida prove essa limitação, calcule forward e backward com a regra da cadeia e exporte os nove parâmetros do Lab 05.",
+              "Why not stack only sums and products? Composed affine maps remain affine. Nonlinear activation makes XOR representable. Next prove this limitation, calculate forward and backward using the chain rule, and export Lab 05's nine parameters."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Representação não linear",
+          "Intermediate: Nonlinear representation",
           [
             [
               "Do perceptron ao MLP",
@@ -294,8 +444,8 @@
           ]
         ],
         [
-          "Regra da cadeia e treinamento",
-          "Chain rule and training",
+          "Aprofundamento: Regra da cadeia e treinamento",
+          "In depth: Chain rule and training",
           [
             [
               "Derivação de trás para frente",
@@ -330,8 +480,38 @@
       "Deep learning and optimization",
       [
         [
-          "Profundidade, inicialização e gradientes",
-          "Depth, initialization and gradients",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Deep learning usa redes com várias camadas de transformações aprendidas. Aumentar profundidade pode criar representações mais complexas, mas também dificulta o treino. O otimizador é o algoritmo que decide como modificar pesos depois de receber gradientes. Ele não muda o objetivo de aprendizagem; muda o caminho percorrido para tentar minimizá-lo.",
+              "Deep learning uses networks with multiple layers of learned transformations. Increasing depth can create richer representations but also makes training harder. The optimizer is the algorithm deciding how to modify weights after receiving gradients. It does not change the learning objective; it changes the path taken to minimize it."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine descer uma serra por uma estrada sinuosa. Um passo curto é seguro mas lento; um passo longo pode ultrapassar a curva. Momentum aproveita a direção de passos anteriores. Adam ajusta passos por coordenada conforme o histórico de gradientes. A estrada representa a superfície de perda, não necessariamente um vale simples.",
+              "Imagine descending a winding mountain road. Short steps are safe but slow; long ones may overshoot a bend. Momentum uses the direction of previous steps. Adam adjusts steps per coordinate based on gradient history. The road represents the loss surface, not necessarily a simple valley."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Considere J(w)=w*w e w=4. O gradiente é 8. Com taxa 0.1, w passa a 3.2 e J cai de 16 para 10.24. Com taxa 1.1, w passa a -4.8 e J sobe a 23.04. Repita dois passos e observe que o sinal pode alternar enquanto a magnitude cresce. Compare a ideia ao gradiente do Lab 05.",
+              "Consider J(w)=w*w and w=4. The gradient is 8. At learning rate 0.1, w becomes 3.2 and J falls from 16 to 10.24. At rate 1.1, w becomes -4.8 and J rises to 23.04. Repeat two steps and observe that signs may alternate while magnitude grows. Compare with Lab 05's gradient."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "O aprofundamento explica por que gradientes se tornam pequenos ou grandes ao atravessar camadas, como inicialização, normalização e residuals ajudam, e como SGD, momentum e Adam se comportam em uma função mal condicionada. Antes de otimizar, verifique o gradiente.",
+              "The deeper material explains why gradients become small or large across layers, how initialization, normalization and residuals help, and how SGD, momentum and Adam behave on an ill-conditioned function. Before optimizing, check the gradient."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Profundidade, inicialização e gradientes",
+          "Intermediate: Depth, initialization and gradients",
           [
             [
               "Gradiente em redes profundas",
@@ -354,8 +534,8 @@
           ]
         ],
         [
-          "SGD, momentum, Adam e diagnóstico",
-          "SGD, momentum, Adam and diagnosis",
+          "Aprofundamento: SGD, momentum, Adam e diagnóstico",
+          "In depth: SGD, momentum, Adam and diagnosis",
           [
             [
               "Otimização além da descida simples",
@@ -390,8 +570,38 @@
       "Signals, sampling and convolution",
       [
         [
-          "Representação temporal e espectral",
-          "Time and frequency representations",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "O mundo físico varia continuamente, mas um computador recebe números separados no tempo. Amostrar é medir um sinal a intervalos definidos. Uma janela agrupa amostras; uma feature resume alguma propriedade útil, como intensidade ou frequência. Convolução examina regiões vizinhas com um conjunto de pesos que se repete. Esse capítulo liga sensores à matemática de redes neurais.",
+              "The physical world varies continuously, but computers receive numbers separated in time. Sampling means measuring at fixed intervals. A window groups samples; a feature summarizes a useful property such as intensity or frequency. Convolution examines neighboring regions with a repeated set of weights. This chapter connects sensors to neural network mathematics."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Uma câmera tira fotos de uma roda em movimento. Se tirar poucas fotos por segundo, pode parecer que a roda gira para trás. O mesmo acontece com sinais amostrados lentamente. Uma janela é um trecho de filme; uma feature é uma descrição numérica do trecho. Um filtro de convolução funciona como um pequeno molde que percorre os quadros.",
+              "A camera takes pictures of a moving wheel. If it takes too few pictures per second, the wheel may appear to turn backward. The same occurs with undersampled signals. A window is a film excerpt; a feature is its numeric description. A convolution filter works like a small template scanning the frames."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Para x=[0,2,0,-2], calcule média=0 e RMS=sqrt(8/4)=1.414. Um sinal todo zero também tem média zero, mas RMS zero. Logo a média não distingue os dois. Aplique o kernel [-1,1] ao vetor: [2,-2,-2]. Ele destaca mudanças entre amostras consecutivas. Reproduza os cálculos em Go.",
+              "For x=[0,2,0,-2], calculate mean=0 and RMS=sqrt(8/4)=1.414. An all-zero signal also has mean zero but RMS zero. Mean therefore does not distinguish them. Apply kernel [-1,1] to the vector: [2,-2,-2]. It highlights changes between consecutive samples. Reproduce these calculations in Go."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Em seguida calcule taxa de amostragem, duração e bins de frequência; derive DFT, aliasing e dimensões de convolução. Relacione o número de operações e a memória de ativações aos limites do ESP32, retomando os capítulos 1 e 2.",
+              "Next calculate sample rate, duration and frequency bins; derive DFT, aliasing and convolution dimensions. Relate operation counts and activation memory to ESP32 limits, revisiting chapters 1 and 2."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Representação temporal e espectral",
+          "Intermediate: Time and frequency representations",
           [
             [
               "Da realidade ao vetor",
@@ -414,8 +624,8 @@
           ]
         ],
         [
-          "Convolução e laboratório 07",
-          "Convolution and Lab 07",
+          "Aprofundamento: Convolução e laboratório 07",
+          "In depth: Convolution and Lab 07",
           [
             [
               "Operação local com pesos compartilhados",
@@ -450,8 +660,38 @@
       "TinyML and gesture recognition",
       [
         [
-          "Pipeline de sensores inerciais",
-          "Inertial sensor pipeline",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "TinyML é aplicar modelos pequenos em dispositivos de recursos limitados. Para reconhecer um gesto, o sistema precisa observar movimento, não apenas receber o nome do gesto. Um sensor inercial produz séries de aceleração; o processamento agrupa amostras, extrai características e classifica uma janela. O primeiro experimento usa dados simulados para aprender o fluxo sem comprar componentes.",
+              "TinyML applies small models on resource-constrained devices. To recognize a gesture, a system must observe motion, not just receive its name. An inertial sensor produces acceleration series; processing groups samples, extracts features and classifies a window. The first experiment uses simulated data to learn the flow without buying components."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um controle de videogame que distingue acenar para cima de acenar para o lado. Ele não observa sua intenção diretamente; mede movimento em eixos. Se você girar o controle, a mesma ação pode produzir leituras diferentes. A rede deve aprender as variações relevantes, e os dados precisam representá-las.",
+              "Imagine a game controller distinguishing an upward wave from a sideways wave. It does not directly observe your intention; it measures motion along axes. Rotate the controller and the same action may produce different readings. The network must learn relevant variations, and the data must represent them."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Desenhe três séries: ax=[2,-2,2,-2], ay=[0,0,0,0], az=[0,0,0,0]. RMS por eixo=[2,0,0]. Troque ax e ay: [0,2,0]. Uma regra simples pode distinguir as duas classes. Adicione ruído e pense em um gesto diagonal ou repouso: uma classificação binária sempre dará alguma classe, por isso um estado desconhecido é útil.",
+              "Draw three series: ax=[2,-2,2,-2], ay=[0,0,0,0], az=[0,0,0,0]. Per-axis RMS=[2,0,0]. Swap ax and ay: [0,2,0]. A simple rule can distinguish the two classes. Add noise and consider diagonal motion or rest: a binary classifier always returns some class, so an unknown state is useful."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "No aprofundamento, compare features manuais e Conv1D, estime latência e memória e separe sessões de treino e teste. O Lab 08 comprova apenas comportamento em simulação. A aquisição real exige sensor compatível, dados de diferentes orientações e testes independentes.",
+              "In the deeper material compare hand-engineered features with Conv1D, estimate latency and memory, and separate training and test sessions. Lab 08 demonstrates only simulated behavior. Real acquisition needs a compatible sensor, data from different orientations and independent tests."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Pipeline de sensores inerciais",
+          "Intermediate: Inertial sensor pipeline",
           [
             [
               "Modelo do problema",
@@ -474,8 +714,8 @@
           ]
         ],
         [
-          "Laboratório e coleta real",
-          "Lab and real data collection",
+          "Aprofundamento: Laboratório e coleta real",
+          "In depth: Lab and real data collection",
           [
             [
               "Sem acessórios: experimento controlado",
@@ -510,8 +750,38 @@
       "Computer vision",
       [
         [
-          "Pixels, features e CNN",
-          "Pixels, features and CNNs",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Uma imagem digital é uma grade de números: pixels de intensidade ou canais de cor. Para um modelo, reconhecer uma imagem significa encontrar regularidades nesses números. Classificação responde o que está na imagem; detecção também localiza objetos; segmentação marca pixels. O primeiro laboratório usa imagens pequenas sintéticas para tornar cada operação visível.",
+              "A digital image is a grid of numbers: intensity pixels or color channels. For a model, recognizing an image means finding regularities in these numbers. Classification answers what is present; detection also locates objects; segmentation labels pixels. The first lab uses small synthetic images to make every operation visible."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine identificar uma letra numa folha quadriculada. Primeiro veja contrastes entre quadrados vizinhos, depois combine linhas e curvas. Uma CNN aprende filtros locais e combina seus resultados. Ela pode reconhecer padrões parecidos em posições diferentes porque reutiliza os mesmos pesos, mas não é automaticamente imune a mudanças de tamanho, luz ou perspectiva.",
+              "Imagine identifying a letter on graph paper. First inspect contrasts between neighboring squares, then combine lines and curves. A CNN learns local filters and combines their results. It can recognize similar patterns at different positions because it reuses weights, but is not automatically immune to size, light or perspective changes."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Desenhe uma matriz 3x3 cujas linhas são [0,1,0]. Calcule diferenças horizontais absolutas: cada linha soma 2, total 6. Diferenças verticais somam 0. Agora gire a imagem 90 graus: o padrão se inverte. Esse é um classificador simples de orientação, não uma rede capaz de reconhecer objetos em fotos.",
+              "Draw a 3x3 matrix with rows [0,1,0]. Calculate absolute horizontal differences: each row sums to 2, total 6. Vertical differences sum to 0. Now rotate the image 90 degrees: the pattern reverses. This is a simple orientation classifier, not a network capable of recognizing objects in photographs."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Use a convolução do capítulo 7 para calcular mapas e parâmetros de CNN. Compare filtros densos e separáveis e contabilize memória de pixels e ativações. Só depois avance para câmeras e validação real, distinguindo o baseline sintético de detecção ou segmentação.",
+              "Use chapter 7's convolution to calculate CNN maps and parameters. Compare dense and separable filters and account for pixel and activation memory. Only then move to cameras and real validation, distinguishing the synthetic baseline from detection or segmentation."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Pixels, features e CNN",
+          "Intermediate: Pixels, features and CNNs",
           [
             [
               "Representação e arquitetura",
@@ -534,8 +804,8 @@
           ]
         ],
         [
-          "Laboratório de imagem e validação",
-          "Image lab and validation",
+          "Aprofundamento: Laboratório de imagem e validação",
+          "In depth: Image lab and validation",
           [
             [
               "Classificação sintética no Lab 08",
@@ -570,8 +840,38 @@
       "Anomaly detection",
       [
         [
-          "Estatística e comportamento normal",
-          "Statistics and normal behavior",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Detectar anomalias significa identificar uma observação que se afasta do comportamento esperado. Não é necessariamente uma falha: um servidor pode usar mais CPU porque recebeu mais tráfego. Primeiro defina o que significa normal em cada contexto, depois calcule uma medida de desvio e um limiar. O resultado é um sinal para investigação, não um diagnóstico automático.",
+              "Anomaly detection identifies an observation departing from expected behavior. It is not necessarily a fault: a server may use more CPU because traffic increased. First define normal in context, then calculate a deviation score and threshold. The result is a signal for investigation, not an automatic diagnosis."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um alarme de fumaça. Ele procura um padrão suspeito, mas vapor de cozinha também pode acioná-lo. Ajustar o alarme para evitar todos os falsos positivos pode fazê-lo perder eventos verdadeiros. Em observabilidade, vale o mesmo: um alerta precisa de contexto e de uma política que considere o custo de errar.",
+              "Imagine a smoke alarm. It detects a suspicious pattern, but cooking steam may also trigger it. Adjusting it to eliminate all false positives may make it miss real events. Observability works similarly: an alert needs context and a policy considering error costs."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Use uma série normal de latência de 95, 100 e 105 ms, com média 100. Compare 102 ms e 150 ms; o segundo desvio é muito maior. Se o serviço normalmente responde em 150 ms durante backup, entretanto, o contexto muda. Anote estado operacional, unidade e hora antes de classificar. Teste um limiar e conte alertas falsos.",
+              "Use a normal latency series of 95, 100 and 105 ms, mean 100. Compare 102 ms and 150 ms; the second deviation is much larger. If the service normally responds in 150 ms during backups, however, context changes. Record operational state, unit and time before classification. Test a threshold and count false alarms."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "A etapa técnica formaliza z-score, estatísticas robustas, covariância, autoencoders e modelos temporais. Reutilize a matriz de confusão do capítulo 4 e compare frequência de alertas por janela e por evento; considere drift e prevalência rara.",
+              "The technical stage formalizes z-scores, robust statistics, covariance, autoencoders and temporal models. Reuse chapter 4's confusion matrix and compare alert frequency per window and per event; consider drift and rare prevalence."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Estatística e comportamento normal",
+          "Intermediate: Statistics and normal behavior",
           [
             [
               "Supervisionado versus não supervisionado",
@@ -594,8 +894,8 @@
           ]
         ],
         [
-          "Laboratório 08 e avaliação temporal",
-          "Lab 08 and temporal evaluation",
+          "Aprofundamento: Laboratório 08 e avaliação temporal",
+          "In depth: Lab 08 and temporal evaluation",
           [
             [
               "Experimento e variações",
@@ -630,8 +930,38 @@
       "Audio and speech recognition",
       [
         [
-          "Da onda acústica ao classificador",
-          "From waveform to classifier",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Um microfone converte variações de pressão em sinal elétrico; a captura digital o transforma em amostras. Reconhecer voz envolve encontrar padrões de fala nessas amostras. Detectar uma palavra-chave, transcrever uma frase e identificar o locutor são problemas diferentes. Neste curso, primeiro estudamos tons simples para compreender frequência; depois discutimos como estender para fala real.",
+              "A microphone converts pressure variations into an electrical signal; digital capture transforms it into samples. Speech recognition involves finding speech patterns in those samples. Detecting a keyword, transcribing a sentence and identifying a speaker are different problems. In this course we first study simple tones to understand frequency, then discuss extensions to real speech."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um equalizador que mostra quanto som existe em graves e agudos. Uma palavra muda de frequências ao longo do tempo, então precisamos de uma sequência de pequenos equalizadores, formando um espectrograma. Uma única barra de frequência pode distinguir dois apitos, mas não contém informação suficiente para transcrever uma conversa.",
+              "Imagine an equalizer showing how much sound exists in low and high frequencies. A word changes frequencies over time, so we need a sequence of small equalizers, forming a spectrogram. A single frequency bar can distinguish two whistles but does not contain enough information to transcribe a conversation."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "A 8000 amostras por segundo, 256 amostras duram 32 ms. Compare uma senoide com 8 ciclos na janela e outra com 32 ciclos: correspondem a 250 e 1000 Hz. No Lab 13, a energia dessas duas frequências permite distinguir classes. Pense no que aconteceria se ambas tocassem ao mesmo tempo ou se houvesse silêncio.",
+              "At 8000 samples per second, 256 samples last 32 ms. Compare a sine with 8 cycles in the window and another with 32 cycles: they correspond to 250 and 1000 Hz. In Lab 13, energy at these frequencies distinguishes classes. Consider what happens when both play together or when there is silence."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Aprofunde janelas Hann, DFT, log-mel, MFCC, datasets por locutor e rejeição de comandos desconhecidos. A captura de voz real e ASR não estão implementados no laboratório; não confunda as métricas de tons sintéticos com qualidade de reconhecimento de fala.",
+              "Study Hann windows, DFT, log-mel, MFCC, speaker-separated datasets and rejection of unknown commands. Real voice capture and ASR are not implemented in the lab; do not confuse synthetic-tone metrics with speech recognition quality."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Da onda acústica ao classificador",
+          "Intermediate: From waveform to classifier",
           [
             [
               "Três tarefas distintas",
@@ -654,8 +984,8 @@
           ]
         ],
         [
-          "Laboratório 13 e voz real",
-          "Lab 13 and real speech",
+          "Aprofundamento: Laboratório 13 e voz real",
+          "In depth: Lab 13 and real speech",
           [
             [
               "!code",
@@ -690,8 +1020,38 @@
       "NLP, tokenization and embeddings",
       [
         [
-          "Da string ao espaço vetorial",
-          "From string to vector space",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Um modelo de linguagem não recebe palavras como uma pessoa as entende. Ele recebe números. Tokenização divide uma string em unidades e converte cada unidade em um ID. Embeddings transformam IDs em vetores treináveis. O modelo aprende relações estatísticas entre tokens; uma primeira tarefa é estimar qual token provavelmente vem a seguir.",
+              "A language model does not receive words as a person understands them. It receives numbers. Tokenization splits a string into units and converts each unit to an ID. Embeddings turn IDs into trainable vectors. The model learns statistical relationships between tokens; a first task is estimating which token likely comes next."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um catálogo de peças: cada peça recebe um código, mas o código por si só não diz se duas peças são parecidas. Uma ficha numérica descreve características aprendidas; peças usadas em contextos semelhantes podem ter fichas próximas. O token ID é o código, o embedding é a ficha. Similaridade não comprova verdade factual.",
+              "Imagine a parts catalog: each part receives a code, but the code alone does not reveal whether two parts are similar. A numeric record describes learned features; parts used in similar contexts may have nearby records. Token ID is the code, embedding is the record. Similarity does not establish factual truth."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Escreva 'ligar luz' e 'desligar luz'. Atribua IDs ligar=0, desligar=1, luz=2. Cada frase vira dois inteiros; uma tabela 3x2 pode mapear cada ID para um vetor com dois componentes. Observe que luz segue os dois verbos no corpus. Conte transições antes de programar o bigrama no Lab 09.",
+              "Write 'ligar luz' and 'desligar luz'. Assign IDs ligar=0, desligar=1, luz=2. Each sentence becomes two integers; a 3x2 table can map each ID to a two-component vector. Notice that luz follows both verbs in the corpus. Count transitions before coding Lab 09's bigram."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Em seguida compare palavras, bytes e BPE, calcule tamanho de tabelas, similaridade e entropia cruzada, e aprenda por que um bigrama perde contexto distante. Isso prepara os tensores e o objetivo de próximo token usados no Transformer.",
+              "Next compare words, bytes and BPE, calculate table sizes, similarity and cross-entropy, and learn why bigrams lose distant context. This prepares the tensors and next-token objective used in Transformers."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Da string ao espaço vetorial",
+          "Intermediate: From string to vector space",
           [
             [
               "Tokenização e vocabulário",
@@ -714,8 +1074,8 @@
           ]
         ],
         [
-          "Modelos n-gram e linguagem",
-          "N-gram models and language",
+          "Aprofundamento: Modelos n-gram e linguagem",
+          "In depth: N-gram models and language",
           [
             [
               "Distribuição de próximo token",
@@ -750,8 +1110,38 @@
       "Transformers: attention and architecture",
       [
         [
-          "Atenção escalada",
-          "Scaled attention",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Um Transformer é uma arquitetura neural que combina informações de diferentes posições de uma sequência. Sua operação central, atenção, calcula quanto cada posição deve contribuir para uma representação. Em modelos causais, a previsão usa apenas tokens disponíveis até aquele ponto. O bloco também possui transformações por posição e caminhos residuais. Não é uma busca textual literal nem uma coleção de regras.",
+              "A Transformer is a neural architecture that combines information from different sequence positions. Its central operation, attention, calculates how much each position should contribute to a representation. In causal models, prediction uses only tokens available up to that point. The block also includes per-position transformations and residual paths. It is not literal text search or a collection of rules."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine organizar documentos: a pergunta é uma query, os índices das páginas são keys e o conteúdo das páginas são values. Você avalia os índices e combina o conteúdo mais relevante. Na atenção, essas três representações são vetores aprendidos, e a combinação é uma soma ponderada. Diferentes cabeças podem aprender maneiras diferentes de relacionar posições.",
+              "Imagine organizing documents: the question is a query, page indexes are keys and page contents are values. You score the indexes and combine the most relevant contents. In attention, these three representations are learned vectors, and the combination is a weighted sum. Different heads may learn different ways to relate positions."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Suponha que duas posições recebam pesos de atenção 0.75 e 0.25 e tenham valores [4,0] e [0,8]. A mistura é [3,2]. Os pesos somam 1; mudar os pesos muda a mistura. Na primeira posição causal, apenas o primeiro valor pode ser usado. Desenhe uma matriz 3x3 e risque as células acima da diagonal para representar o futuro bloqueado.",
+              "Suppose two positions receive attention weights 0.75 and 0.25 and have values [4,0] and [0,8]. The mixture is [3,2]. Weights sum to 1; changing them changes the mixture. At the first causal position only the first value may be used. Draw a 3x3 matrix and cross out cells above the diagonal to represent the blocked future."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Agora derive Q, K, V, produto escalar escalado, softmax, máscara, multi-head e FFN. Na parte avançada calcule custo quadrático, parâmetros e gradientes da atenção. O Lab 10 usa um modelo minúsculo com diferenças finitas; Lab 14 aplica backward analítico.",
+              "Now derive Q, K, V, scaled dot products, softmax, masking, multi-head and FFN. In advanced material calculate quadratic cost, parameters and attention gradients. Lab 10 uses a tiny finite-difference model; Lab 14 applies analytic backward."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Atenção escalada",
+          "Intermediate: Scaled attention",
           [
             [
               "Derivação matricial",
@@ -774,8 +1164,8 @@
           ]
         ],
         [
-          "Bloco decoder e custo",
-          "Decoder block and cost",
+          "Aprofundamento: Bloco decoder e custo",
+          "In depth: Decoder block and cost",
           [
             [
               "Multi-head, FFN e residual",
@@ -798,8 +1188,8 @@
           ]
         ],
         [
-          "Derivação do backward e laboratório 10",
-          "Backward derivation and Lab 10",
+          "Aprofundamento: Derivação do backward e laboratório 10",
+          "In depth: Backward derivation and Lab 10",
           [
             [
               "Gradiente da atenção",
@@ -834,8 +1224,38 @@
       "Training language models",
       [
         [
-          "Corpus, objetivo e processamento",
-          "Corpus, objective and processing",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Treinar um modelo de linguagem é fornecer exemplos de sequências e ajustar pesos para aumentar a probabilidade dos tokens-alvo. O processo não precisa de um humano escrevendo a resposta para cada previsão: no pré-treinamento causal, o token seguinte da própria sequência é o alvo. Corpus, tokenizador, arquitetura, loss e otimizador formam um sistema. A qualidade depende de dados e avaliação, não apenas de tamanho.",
+              "Training a language model means supplying sequence examples and fitting weights to increase target-token probabilities. A human need not write each prediction's answer: in causal pretraining the next token of the sequence itself is the target. Corpus, tokenizer, architecture, loss and optimizer form a system. Quality depends on data and evaluation, not only size."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Pense em um exercício de completar frases de um livro. No treino, o professor mostra a continuação correta; na geração, o estudante precisa seguir escrevendo a partir do que ele mesmo produziu. Acertar frases de um livro decorado não garante desempenho em um texto inédito. Por isso é necessário reservar documentos de teste.",
+              "Think of a book's fill-in-the-blank exercise. During training the teacher shows the correct continuation; during generation the student must keep writing from their own output. Correctly completing a memorized book does not guarantee success on unseen text. That is why we hold out test documents."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Use [BOS,ligar,luz,EOS]. Entradas=[BOS,ligar,luz]; alvos=[ligar,luz,EOS]. Se as probabilidades corretas forem 0.5, 0.5 e 0.5, a perda média é -ln(0.5)=0.693 e perplexity=2. Atribuir mais probabilidade aos alvos reduz a loss. Compare com o bigrama do capítulo 12 antes de pensar em bilhões de parâmetros.",
+              "Use [BOS,ligar,luz,EOS]. Inputs=[BOS,ligar,luz]; targets=[ligar,luz,EOS]. If correct-token probabilities are 0.5, 0.5 and 0.5, mean loss is -ln(0.5)=0.693 and perplexity=2. Assigning higher target probabilities reduces loss. Compare with chapter 12's bigram before considering billions of parameters."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "A seguir aprofunde teacher forcing, splits, batches, mixed precision, checkpoints, custo em FLOPs, estados do Adam, paralelismo, SFT, LoRA e RAG. O Lab 14 treina um pequeno preditor de ações; não é pré-treinamento de um LLM geral.",
+              "Next study teacher forcing, splits, batches, mixed precision, checkpoints, FLOP cost, Adam states, parallelism, SFT, LoRA and RAG. Lab 14 trains a small action predictor; it is not pretraining a general LLM."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Corpus, objetivo e processamento",
+          "Intermediate: Corpus, objective and processing",
           [
             [
               "Pré-treinamento autorregressivo",
@@ -858,8 +1278,8 @@
           ]
         ],
         [
-          "Escala, memória e alinhamento",
-          "Scale, memory and alignment",
+          "Aprofundamento: Escala, memória e alinhamento",
+          "In depth: Scale, memory and alignment",
           [
             [
               "Quanto custa treinar?",
@@ -888,8 +1308,38 @@
       "Inference and execution engineering",
       [
         [
-          "Geração token a token",
-          "Token-by-token generation",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Inferência usa um modelo treinado para produzir uma saída a partir de uma entrada nova. Os pesos ficam fixos. Em uma aplicação real, ainda há tokenização, validação, transporte e tratamento de erros. Em um gerador de texto, cada token previsto pode ser colocado na entrada para gerar o próximo. A qualidade e o desempenho devem ser medidos separadamente.",
+              "Inference uses a trained model to produce output from a new input. Weights stay fixed. A real application also needs tokenization, validation, transport and error handling. In a text generator each predicted token may be appended to generate the next one. Quality and performance should be measured separately."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine uma cozinha que já conhece a receita. Preparar um prato é inferência; aprender e modificar a receita é treino. Para servir vários pratos, a cozinha pode reaproveitar ingredientes já preparados. O cache KV reaproveita representações anteriores de uma sequência; não é uma atualização dos pesos nem memória permanente.",
+              "Imagine a kitchen that already knows a recipe. Preparing a dish is inference; learning and changing the recipe is training. To serve several dishes the kitchen may reuse prepared ingredients. KV cache reuses previous sequence representations; it is not a weight update or permanent memory."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Se um modelo retorna probabilidades [0.6,0.3,0.1], greedy escolhe o primeiro token. Amostragem pode escolher qualquer um dos três com suas respectivas probabilidades. Para controlar um LED, não sorteie comandos físicos: escolha uma ação permitida ou rejeite. Se inferência demora 5 ms e comunicação demora 45 ms, o total é 50 ms antes de outros custos.",
+              "If a model returns probabilities [0.6,0.3,0.1], greedy picks the first token. Sampling may select any of the three with their respective probabilities. To control an LED, do not randomly sample physical commands: choose an allowed action or reject. If inference takes 5 ms and communication takes 45 ms, total is 50 ms before other costs."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Aprofunde prefill, decode, cache KV, temperatura, top-k/top-p, contratos de artefato, latência de cauda e throughput. Retome a separação treino/inferência do capítulo 3 e a atenção do capítulo 13. Meça gargalos antes de escolher otimizações.",
+              "Study prefill, decode, KV cache, temperature, top-k/top-p, artifact contracts, tail latency and throughput. Revisit chapter 3's training/inference distinction and chapter 13's attention. Measure bottlenecks before choosing optimizations."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Geração token a token",
+          "Intermediate: Token-by-token generation",
           [
             [
               "Prefill, decode e cache KV",
@@ -912,8 +1362,8 @@
           ]
         ],
         [
-          "Implantação, observabilidade e testes",
-          "Deployment, observability and tests",
+          "Aprofundamento: Implantação, observabilidade e testes",
+          "In depth: Deployment, observability and tests",
           [
             [
               "Modelo como artefato",
@@ -942,8 +1392,38 @@
       "Quantization and AI hardware",
       [
         [
-          "Representação numérica e kernels",
-          "Numeric representation and kernels",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Modelos armazenam números e executam operações com eles. A precisão numérica determina quantos bits representam cada número. Quantização aproxima valores usando menos bits para reduzir armazenamento e, com kernels adequados, custo de execução. CPU, GPU e NPU executam operações de maneiras diferentes; ter um acelerador não implica que qualquer modelo rodará mais rápido.",
+              "Models store numbers and perform operations on them. Numeric precision determines how many bits represent each number. Quantization approximates values using fewer bits to reduce storage and, with appropriate kernels, execution cost. CPUs, GPUs and NPUs execute operations differently; having an accelerator does not mean every model runs faster."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Pense em uma régua que mede milímetros e outra que só mede centímetros. A segunda descreve a mesma distância de forma aproximada, com menos detalhes. Quantizar pesos é parecido: valores muito próximos podem virar o mesmo inteiro. Um erro pequeno em cada peso pode se acumular, então precisamos testar a saída do modelo.",
+              "Think of a ruler measuring millimeters and another measuring only centimeters. The second describes the same distance approximately, with less detail. Quantizing weights is similar: nearby values may become the same integer. Small errors in individual weights may accumulate, so test model outputs."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Com escala 0.1 e zero point 0, o peso 0.34 vira inteiro 3 e volta como 0.30; erro=-0.04. Peso -0.66 vira -7 e volta como -0.70. Um vetor com 1000 pesos ocupa 4000 bytes em FP32 e 1000 bytes em int8, sem escalas. Isso não prova que a execução será quatro vezes mais rápida.",
+              "With scale 0.1 and zero point 0, weight 0.34 becomes integer 3 and reconstructs as 0.30; error=-0.04. Weight -0.66 becomes -7 and reconstructs as -0.70. A vector of 1000 weights takes 4000 bytes in FP32 and 1000 bytes in int8, excluding scales. This does not prove execution becomes four times faster."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "Na etapa técnica derive escala, zero point, acumulação e requantização, compare PTQ e QAT e calcule limites de overflow. Depois use roofline para compreender banda, compute e escolha de CPU/GPU/NPU. Lab 11 demonstra reconstrução de pesos, não inferência inteira completa.",
+              "In the technical stage derive scale, zero point, accumulation and requantization, compare PTQ and QAT, and calculate overflow limits. Then use roofline to understand bandwidth, compute and CPU/GPU/NPU choice. Lab 11 demonstrates weight reconstruction, not full integer inference."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Representação numérica e kernels",
+          "Intermediate: Numeric representation and kernels",
           [
             [
               "FP32, FP16, BF16, INT8 e INT4",
@@ -966,8 +1446,8 @@
           ]
         ],
         [
-          "CPU, GPU, NPU, ASIC e largura de banda",
-          "CPU, GPU, NPU, ASIC and bandwidth",
+          "Aprofundamento: CPU, GPU, NPU, ASIC e largura de banda",
+          "In depth: CPU, GPU, NPU, ASIC and bandwidth",
           [
             [
               "O que o hardware acelera",
@@ -1002,8 +1482,38 @@
       "TinyML: inference on ESP32",
       [
         [
-          "Exportação de pesos e firmware",
-          "Weight export and firmware",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "Executar IA no ESP32 não exige treinar a rede nele. Podemos treinar no computador, exportar os pesos e gravar um programa que implemente a mesma passagem direta. O dispositivo recebe dados, calcula a saída e responde. Um modelo pequeno como XOR serve para comprovar que os mesmos parâmetros e operações funcionam em dois ambientes.",
+              "Running AI on ESP32 does not require training the network on it. We can train on the computer, export weights and flash a program implementing the same forward pass. The device receives data, computes output and responds. A small XOR model lets us verify that the same parameters and operations work in two environments."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine preparar uma receita em um laboratório e enviar as medidas e instruções para uma cozinha pequena. A cozinha não precisa repetir todos os experimentos para encontrar as medidas ideais; só precisa seguir a receita. Pesos são as medidas, código C++ é o procedimento e o LED é a saída observável.",
+              "Imagine developing a recipe in a lab and sending measurements and instructions to a small kitchen. The kitchen need not repeat all experiments to find the ideal measurements; it just follows the recipe. Weights are the measurements, C++ code is the procedure and the LED is the observable output."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Execute o Lab 05 no computador; anote as quatro probabilidades XOR. Antes de conectar a placa, inspecione weights.h: duas linhas de dois pesos, dois biases ocultos, dois pesos de saída e um bias final. São nove números. A seguir grave o Lab 12 e envie 00, 01, 10, 11. Compare probabilidades, não somente classes, aceitando diferenças pequenas de precisão.",
+              "Run Lab 05 on the computer; record the four XOR probabilities. Before connecting the board, inspect weights.h: two rows of two weights, two hidden biases, two output weights and a final bias. Nine numbers. Then flash Lab 12 and send 00, 01, 10, 11. Compare probabilities, not only classes, allowing small precision differences."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "O aprofundamento trata shapes, contrato de exportação, buffers, heap, tempo de inferência e testes Go/C++. A placa física ainda precisa ser validada pelo estudante. Use somente USB e LED integrado; o projeto seguinte separa o modelo textual no host do atuador.",
+              "Deeper material covers shapes, export contracts, buffers, heap, inference time and Go/C++ tests. The physical board still needs learner validation. Use only USB and onboard LED; the next project separates the host text model from the actuator."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Exportação de pesos e firmware",
+          "Intermediate: Weight export and firmware",
           [
             [
               "Contrato entre Go e C++",
@@ -1032,8 +1542,8 @@
           ]
         ],
         [
-          "Memória, tempos e teste embarcado",
-          "Memory, timing and embedded testing",
+          "Aprofundamento: Memória, tempos e teste embarcado",
+          "In depth: Memory, timing and embedded testing",
           [
             [
               "Arquitetura de execução",
@@ -1062,8 +1572,38 @@
       "Capstone: local home automation assistant",
       [
         [
-          "Arquitetura e limites do modelo",
-          "Architecture and model limits",
+          "Comece aqui: fundamentos e intuição",
+          "Start here: foundations and intuition",
+          [
+            [
+              "Fundamentos: o que é e para que serve",
+              "Foundations: what it is and why it matters",
+              "O projeto final reúne o que você estudou: entrada textual, tokenização, embeddings, atenção, treinamento, inferência e integração serial. O objetivo é interpretar frases em português e produzir uma entre quatro ações: ON, OFF, STATUS e UNKNOWN. O modelo roda no computador, e o ESP32 executa somente comandos permitidos para o LED. Não é um assistente de conversa livre, nem reconhecimento de voz.",
+              "The capstone combines what you studied: text input, tokenization, embeddings, attention, training, inference and serial integration. The goal is interpreting Portuguese sentences and producing one of four actions: ON, OFF, STATUS and UNKNOWN. The model runs on the computer, and the ESP32 executes only allowed LED commands. It is not a free-conversation assistant or speech recognition."
+            ],
+            [
+              "Analogia para construir a intuição",
+              "Analogy to build intuition",
+              "Imagine um atendente e um operador. O atendente interpreta o pedido 'acenda a luz' e propõe uma ação. O operador verifica a autorização e o comando permitido; somente então atua e responde o estado. Se o pedido for ambíguo ou contiver negação, o sistema deve preferir não agir. O modelo não recebe controle direto do hardware.",
+              "Imagine a clerk and an operator. The clerk interprets 'turn on the light' and proposes an action. The operator checks authorization and allowed commands, only then acts and returns state. If a request is ambiguous or contains negation, the system should prefer not to act. The model does not receive direct hardware control."
+            ],
+            [
+              "Primeiro exercício guiado",
+              "First guided exercise",
+              "Antes de treinar, desenhe quatro caixas: texto, modelo, validador, dispositivo. Trace 'acenda a luz' até ON; trace 'nao ligue a luz' até UNKNOWN, sem comando serial. Execute o Lab 14 primeiro com simulador: treino, recarga do JSON, avaliação e chat. Observe como STATUS consulta estado em vez de inventá-lo. Teste frases inéditas e registre falhas.",
+              "Before training, draw four boxes: text, model, validator, device. Trace 'acenda a luz' to ON; trace 'nao ligue a luz' to UNKNOWN with no serial command. Run Lab 14 using the simulator first: training, JSON reload, evaluation and chat. Observe how STATUS queries state instead of inventing it. Test unseen sentences and record failures."
+            ],
+            [
+              "Ponte para o conteúdo intermediário e avançado",
+              "Bridge to intermediate and advanced material",
+              "A seguir acompanhe o cálculo de parâmetros, SEP, atenção e backward analítico, critérios de rejeição e protocolo USB. Compare com um baseline simples e só então conecte a placa. O resultado de dez exemplos de desenvolvimento não mede robustez geral; voz, REST e hardware de automação real permanecem extensões.",
+              "Next follow parameter counts, SEP, attention and analytic backward, rejection criteria and USB protocol. Compare with a simple baseline and only then connect the board. Ten development examples do not measure general robustness; voice, REST and real automation hardware remain extensions."
+            ]
+          ]
+        ],
+        [
+          "Intermediário: Arquitetura e limites do modelo",
+          "Intermediate: Architecture and model limits",
           [
             [
               "O que será construído",
@@ -1092,8 +1632,8 @@
           ]
         ],
         [
-          "Execução do laboratório 14",
-          "Running Lab 14",
+          "Aprofundamento: Execução do laboratório 14",
+          "In depth: Running Lab 14",
           [
             [
               "Treine e avalie no computador",
@@ -1122,8 +1662,8 @@
           ]
         ],
         [
-          "Integração física, segurança e evolução",
-          "Physical integration, safety and evolution",
+          "Aprofundamento: Integração física, segurança e evolução",
+          "In depth: Physical integration, safety and evolution",
           [
             [
               "Grave e conecte o dispositivo",
